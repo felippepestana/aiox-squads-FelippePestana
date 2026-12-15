@@ -1,10 +1,10 @@
 # APEX — Plataforma de Cursos Livres
 
 > Pacote de documentação para projetar e desenvolver uma plataforma EAD brasileira que **ensina, vende e opera quase sozinha**, com IA, automação operacional e vendas automáticas.
-> Versão 1.0 · 21/10/2026 · Status: **rascunho para decisão do patrocinador**
+> Versão 1.1 · 15/12/2026 (v1.0: 21/10/2026) · Status: **rascunho para decisão do patrocinador**
 > Comece pelo [**Resumo Executivo**](00-resumo-executivo.md).
 
-> ⛔ **O site de referência `juntosnaescola.com.br` não foi analisado** (acesso bloqueado pelo ambiente de execução). Nenhum documento descreve esse site. O roteiro de levantamento está pronto em [`02-juntos-na-escola-levantamento.md`](02-juntos-na-escola-levantamento.md); ao concluí-lo, revisar os Docs 04 e 05.
+> 🟡 **O site de referência `juntosnaescola.com.br` foi analisado só em parte** (15/12/2026, somente leitura): o domínio serve o app de um fornecedor de SaaS white-label, **não** a vitrine do *tenant* "Juntos na Escola", que **não foi observada**. O que se leu são alegações de marketing, **não verificadas**. Detalhes, limites e candidatos a requisito em [`02-juntos-na-escola-levantamento.md`](02-juntos-na-escola-levantamento.md).
 
 ---
 
@@ -14,7 +14,7 @@
 |---|---|---|
 | 00 | [Resumo executivo](00-resumo-executivo.md) | Visão geral, achados, o que foi verificado, decisões pendentes |
 | 01 | [Pesquisa e benchmark](01-pesquisa-benchmark.md) | Plataformas analisadas, mapa de capacidades C-01…C-19, lacunas de mercado |
-| 02 | [Levantamento do site de referência](02-juntos-na-escola-levantamento.md) | **Pendente** — checklist, formas de destravar, matriz de rastreabilidade |
+| 02 | [Levantamento do site de referência](02-juntos-na-escola-levantamento.md) | **Parcial (v1.1)** — app do fornecedor lido; falta a vitrine do *tenant*; matriz declarado × APEX |
 | 03 | [Visão de produto e estratégia](03-visao-produto-estrategia.md) | Visão, pilares, personas, módulos, hipóteses |
 | 04 | [PRD](04-prd.md) | Objetivos, KPIs, épicos, fases, riscos, questões abertas |
 | 05 | [Requisitos funcionais](05-requisitos-funcionais.md) | 357 requisitos por módulo, com critérios de aceite (Gherkin) |
@@ -97,11 +97,11 @@ Execute a partir de `docs/apex-cursos-livres/`. Scripts em Python usam só a bib
 | Textos legais, prazos e alíquotas | 🟡/⬜ | Pesquisa em fontes públicas, **sem parecer de advogado ou contador** |
 | Anterioridade da marca no INPI | ⬜ | Não realizada (B-02) |
 | Preços de fornecedores, salários, CPL/conversão | ⬜ | Hipóteses; validar na Fase 0 (B-09, B-14) |
-| Site `juntosnaescola.com.br` | ⛔ | Não acessado (B-01) |
+| Site `juntosnaescola.com.br` | 🟡 | Parcial: app do fornecedor lido (somente leitura); vitrine do *tenant* não observada; nada testado (B-01) |
 
 ## 6. Pendências e decisões
 
-1. **Destravar a análise do site de referência** (B-01/Q-07): liberar `juntosnaescola.com.br` e `www.` em *Allowed domains* do ambiente, ou enviar prints/PDF/texto (Doc 02 §2).
+1. **Concluir a análise do site de referência** (B-01/Q-07): informar a **URL pública da vitrine** do *Juntos na Escola* (ou enviar prints/PDF/texto — Doc 02 §8) e decidir os candidatos a RF (Doc 02 §5).
 2. **Decidir** Q-01 a Q-09 (lista completa no [Doc 04](04-prd.md) §10 e no [Resumo executivo](00-resumo-executivo.md) §7).
 3. **Contratar** busca INPI (B-02), parecer sobre ECA Digital/público 18+ (B-03) e parecer fiscal (B-10) antes de investir em marca, checkout e emissão de notas.
 4. **Escolher** entre as opções de prazo × equipe × escopo da Fase 1 (Q-09; Doc 19 §5).
@@ -110,3 +110,10 @@ Execute a partir de `docs/apex-cursos-livres/`. Scripts em Python usam só a bib
 ## 7. Relação com o restante do repositório
 
 Esta pasta é independente dos squads. O Doc 08 propõe reaproveitar o squad [`squads/education`](../../squads/education) (frameworks pedagógicos e o checklist `mec-curso-livre-check.md`) como base de regras do APEX Studio e do Guardião, **copiando e versionando as regras dentro do produto** (ADR-016) em vez de depender deste repositório em produção.
+
+## 8. Histórico de revisões
+
+| Versão | Data | Mudança |
+|---|---|---|
+| 1.0 | 21/10/2026 | Pacote inicial (Docs 00–21, `sql/`, `api/`, `brand/`, `modelo-financeiro/`, `backlog/`, `scripts/`). Site de referência **não acessado** |
+| 1.1 | 15/12/2026 | Site de referência **analisado em parte** (somente leitura): Doc 02 reescrito (v1.1); Doc 01 §2.12; Docs 00, 04, 16, 19 e README ajustados. **Nenhum requisito alterado** (357 RFs); 5 candidatos a RF aguardam decisão do PM |

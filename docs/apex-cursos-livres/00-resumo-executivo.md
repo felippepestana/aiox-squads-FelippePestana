@@ -1,6 +1,6 @@
 # 00 — Resumo Executivo
 
-> **APEX Plataforma de Cursos Livres** · Documento 00 · v1.0 · 21/10/2026 · Status: **Rascunho para decisão do patrocinador**
+> **APEX Plataforma de Cursos Livres** · Documento 00 · v1.1 · 15/12/2026 (v1.0: 21/10/2026) · Status: **Rascunho para decisão do patrocinador**
 > Índice completo e comandos de regeneração: [README](README.md)
 
 ## 1. Em uma frase
@@ -9,9 +9,11 @@ A **APEX** é uma plataforma brasileira de educação livre que **ensina, vende 
 
 ## 2. Aviso sobre o site de referência
 
-> ⛔ **O site `juntosnaescola.com.br` NÃO foi analisado.** O ambiente em que este trabalho foi feito bloqueou o acesso ao domínio (resolução de DNS e túnel do proxy recusados; sem cópia arquivada; sem resultados em busca). **Nenhum documento afirma qualquer coisa sobre esse site.** O levantamento está estruturado e pronto para ser preenchido no [Doc 02](02-juntos-na-escola-levantamento.md) (checklist de ~80 itens, matriz de rastreabilidade e quatro formas de destravar).
+> 🟡 **O site `juntosnaescola.com.br` foi analisado só em parte (15/12/2026).** Em 21/10/2026 o ambiente bloqueou o domínio; depois de liberado, o levantamento (somente leitura, sem login, sem credenciais) mostrou que **o domínio serve o aplicativo de um fornecedor de SaaS white-label ("Franquia SaaS"), e não uma vitrine de cursos**. **A vitrine, o catálogo, os preços e os textos legais do *tenant* "Juntos na Escola" não foram observados.** Quase tudo o que se sabe são **alegações de marketing do fornecedor, não verificadas** ([Doc 02](02-juntos-na-escola-levantamento.md)).
 >
-> O escopo foi ampliado, como pedido, com base em **pesquisa de outras plataformas** (Doc 01), com nível de evidência indicado por item. Quando o Doc 02 for concluído, ele pode **acrescentar ou alterar requisitos** — essa é a pendência B-01 da Fase 0.
+> **O que mudou:** o benchmark ganhou um concorrente white-label com IA e CRM (Doc 01 §2.12); a pergunta Q-01 (operação própria × marketplace × white-label) ficou concreta; surgiram **5 candidatos a requisito** (audiobook, exportação SCORM, *embed*/link público de curso, jogos por IA, *feeds* de catálogo) e uma lista de **alegações que a APEX não reproduz** (MEC, superlativos, números sem fonte). **Nenhum requisito foi alterado** — a contagem de 357 RFs não mudou; a decisão é do PM (B-01/Q-07).
+>
+> O escopo da APEX segue baseado na **pesquisa de outras plataformas** (Doc 01), com nível de evidência por item.
 
 ## 3. O que foi produzido
 
@@ -59,7 +61,7 @@ A **APEX** é uma plataforma brasileira de educação livre que **ensina, vende 
 | Textos legais e prazos regulatórios | 🟡/⬜ Pesquisados em fontes públicas, **sem parecer de advogado** — nível por item no Doc 16 |
 | Anterioridade da marca (INPI) | ⬜ Não realizada |
 | Preços de fornecedores e salários | ⬜ Hipóteses; exigem cotação |
-| Site de referência | ⛔ Não acessado |
+| Site de referência | 🟡 Parcial: app do fornecedor lido (somente leitura); vitrine do *tenant* **não** observada; nada testado |
 
 ## 7. Decisões que dependem de você
 
@@ -71,12 +73,12 @@ A **APEX** é uma plataforma brasileira de educação livre que **ensina, vende 
 | Q-04 | Regime tributário e CNAE da operadora | Fiscal | Fase 0 |
 | Q-05 / Q-09 | Orçamento, equipe, prazo e escopo da Fase 1 (opções a/b/c no Doc 04) | Cronograma e caixa | Fase 0 |
 | Q-06 | Ligar a APEX à marca/ecossistema "ApeX" existente? | Identidade, domínio, INPI | Fase 0 |
-| Q-07 | Liberar o site de referência (ou enviar prints/PDF/texto) | Escopo | Fase 0 |
+| Q-07 | Informar a **URL pública da vitrine** do *Juntos na Escola* (ou prints/PDF/texto) e decidir os candidatos a RF do Doc 02 §5 | Escopo | Fase 0 |
 | Q-08 | Outros idiomas/moedas no curto prazo? | Arquitetura | Fase 0 |
 
 ## 8. Próximos passos (primeiras semanas)
 
-1. **Destravar o Doc 02** (B-01): liberar `juntosnaescola.com.br` e `www.` em *Allowed domains* ou enviar material.
+1. **Concluir o Doc 02** (B-01): informar a URL pública da vitrine do *tenant* (ou enviar prints/texto) e decidir os candidatos a RF.
 2. **Encomendar** busca INPI (B-02), parecer ECA Digital/18+ (B-03) e parecer fiscal (B-10).
 3. **Decidir** Q-05/Q-09 e montar a equipe (B-13); sem isso, as datas do roadmap não são compromisso.
 4. **Executar os *spikes*** S-01…S-10 e fechar os ADRs "a decidir" (B-08).

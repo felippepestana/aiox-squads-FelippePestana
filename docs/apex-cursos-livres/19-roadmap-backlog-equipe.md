@@ -44,7 +44,7 @@ gantt
 
 | ID | Ação | Entregável | Responsável | Relação |
 |---|---|---|---|---|
-| B-01 | **Concluir a análise do site de referência** (liberar acesso ou enviar material) | Doc 02 preenchido; matriz de rastreabilidade | Produto | Q-07, R-12 |
+| B-01 | **Concluir a análise do site de referência**: informar a URL/material da **vitrine do *tenant*** (o domínio serve o app de um SaaS white-label) e decidir os candidatos a RF | Doc 02 §10 completo; decisão sobre os candidatos | Produto | Q-07, R-12 |
 | B-02 | **Busca de anterioridade no INPI** (classes 9, 35, 41, 42) e checagem de domínio/perfis | Relatório e decisão de nome | Jurídico | R-10, Q-06 |
 | B-03 | **Parecer sobre ECA Digital e público 18+** (verificação etária proporcional) | Parecer e decisão ADR-010 | Jurídico/DPO | Q-02 |
 | B-04 | **Benchmark por conta de teste** (checkout, recuperação, *order bump*, afiliados, certificado, app) de Hotmart, Kiwify e outras | Relatório comparativo | Produto | Doc 01 §5 |

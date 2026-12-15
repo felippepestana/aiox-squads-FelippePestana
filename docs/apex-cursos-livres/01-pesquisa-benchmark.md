@@ -1,6 +1,6 @@
 # 01 — Pesquisa e Benchmark de Plataformas
 
-> **APEX Plataforma de Cursos Livres** · Documento 01 · v1.0 · 21/10/2026 · Status: **Rascunho para validação**
+> **APEX Plataforma de Cursos Livres** · Documento 01 · v1.1 · 15/12/2026 (v1.0: 21/10/2026) · Status: **Rascunho para validação** · v1.1 acrescenta a §2.12
 
 ## 0. Como ler este documento
 
@@ -10,7 +10,7 @@ Este benchmark responde à pergunta: *"que plataformas, brasileiras e globais, t
 
 1. Toda afirmação sobre terceiros traz o **nível de evidência**: 🟢 fonte oficial do fornecedor · 🟡 imprensa/review independente · 🔴 blog de concorrente ou afiliado (indício, não prova).
 2. Preços e taxas mudam com frequência; os valores abaixo são **fotografias de pesquisa (out/2026)** e devem ser reconfirmados nas páginas oficiais antes de qualquer decisão.
-3. **O site de referência `juntosnaescola.com.br` não pôde ser acessado** nesta sessão (rede bloqueada; ver [Doc 02](02-juntos-na-escola-levantamento.md)). Nada neste benchmark descreve esse site. Onde o texto fala em "plataforma de referência", leia-se *"o conjunto de funcionalidades típicas de LMS/EAD de cursos livres observado nas plataformas abaixo"*.
+3. **O site de referência `juntosnaescola.com.br` foi analisado só em parte** (ver [Doc 02](02-juntos-na-escola-levantamento.md) v1.1): o domínio serve o aplicativo de um fornecedor de SaaS white-label (§2.12), **não** a vitrine do *tenant* "Juntos na Escola". As §2.1–2.11 **não** descrevem esse site; onde o texto fala em "plataforma de referência", leia-se *"o conjunto de funcionalidades típicas de LMS/EAD de cursos livres observado nas plataformas abaixo"*.
 4. Funcionalidades marcadas **"não verificado"** não foram confirmadas pela pesquisa — não significa que não existam.
 
 ---
@@ -157,6 +157,26 @@ Este benchmark responde à pergunta: *"que plataformas, brasileiras e globais, t
 
 **Lição APEX:** distinguir **"Certificado de Conclusão"** (nota mínima + frequência) de **"Certificado de Participação"** (presença), como a prática de mercado; e **nunca** sugerir equivalência com ensino regulado.
 
+### 2.12 Franquia SaaS — white-label com IA, CRM e WhatsApp (servido em `juntosnaescola.com.br`)
+
+> **Evidência:** 🟢 *fonte do próprio fornecedor* (páginas comerciais públicas, lidas em 15/12/2026, somente leitura) — mas **toda alegação é de marketing e não foi verificada**: nenhum login, nenhuma compra, nenhum teste. Detalhes e limites no [Doc 02](02-juntos-na-escola-levantamento.md).
+
+| Aspecto | Achado |
+|---|---|
+| Posicionamento | SaaS **white-label multi-tenant** para criar plataformas EAD ("tudo-em-um"): LMS, biblioteca digital, comunidade, checkout, CRM, WhatsApp, agentes de IA e produção de conteúdo por IA. Modelo **B2B** (o cliente é quem monta a plataforma), não B2C |
+| Pacote de vendas e marketing | Declara funis prontos, criação de campanhas Meta/Google, cópias e artes para redes, quiz de captação com recomendação por IA, CRM com *lead scoring* e *feeds* XML de catálogo para Google/Meta/TikTok/Pinterest |
+| IA | Geração de curso, tutor com RAG, clonagem de voz, avatares e *lip sync*, e-books/audiobooks por IA, jogos educacionais gerados por IA, créditos de IA com cobrança por uso |
+| Operação | Hierarquia de 5 níveis de administração, polos/franquias com repasses automáticos, painéis MRR/ARR/*churn*, API de 80+ endpoints, *webhooks*, SCORM |
+| Pontos fracos **observados** | Alegações de "autorização do MEC" e "certificado reconhecido", categorias de graduação/pós/mestrado/EJA, superlativos ("líder absoluta"), números e depoimentos sem fonte, escassez declarada. **Não** foram vistos nas páginas lidas: política de privacidade, consentimento para voz/imagem, governança de IA ou operação fiscal |
+| Pontos que **não** sabemos | Preços (do SaaS e dos cursos), qualidade real das funções, o que o *tenant* "Juntos na Escola" vende e a quem |
+
+**Lições para a APEX** (hipóteses a validar, não conclusões):
+
+1. O "tudo-em-um com IA, CRM e WhatsApp" **já é prometido** por white-labels; vender só "mais IA" não diferencia. O diferencial defensável segue sendo **governança + compliance Brasil + operação automatizada** (§4).
+2. Há **funcionalidades sem RF na APEX** — audiobook, exportação SCORM, *embed*/link público de curso, jogos por IA e *feeds* de catálogo — registradas como **candidatas** em [Doc 02 §5](02-juntos-na-escola-levantamento.md); a decisão é do PM.
+3. As alegações de MEC e de resultado **confirmam o risco** que o Guardião de Compliance trata (RF-CAT-021): a APEX deve ser a plataforma que **não** faz esse tipo de promessa.
+4. O modelo **white-label** é concorrente direto da opção de Fase 4 do ADR-001 — reforça a necessidade de decidir **Q-01** com dados.
+
 ---
 
 ## 3. Mapa de capacidades: o que adotar
@@ -195,6 +215,8 @@ Nenhuma plataforma analisada, **com base nas evidências coletadas**, reúne tod
 4. **Compliance Brasil nativo** (CDC art. 49, LGPD, ECA Digital, NFS-e nacional, Pix Automático, regras de nomenclatura para cursos livres).
 5. **Todos os formatos de produto educacional** (curso, e-book, webinar, workshop, mentoria, assinatura, trilha, evento) sob um catálogo e um checkout.
 
+> **Nota (v1.1):** a Franquia SaaS (§2.12) *alega* parte dos pilares 1 e 2 (LMS + checkout + CRM no mesmo produto; IA que gera conteúdo e atende), mas, **nas páginas lidas**, sem governança, compliance Brasil nem operação fiscal visíveis. São alegações **não verificadas**; a conclusão acima vale "com base nas evidências coletadas".
+
 > **Posicionamento resultante:** *"A plataforma de cursos livres que ensina, vende e opera sozinha — com IA em cada etapa e feita para o Brasil."*
 
 ---
@@ -205,7 +227,7 @@ Nenhuma plataforma analisada, **com base nas evidências coletadas**, reúne tod
 - Muitas fontes são **reviews de afiliados ou comparativos de concorrentes** (🔴). Servem como indício; **não** como base para promessas comerciais.
 - Não foi possível obter dados de **tamanho de mercado de cursos livres/infoprodutos**; o Censo EAD.BR da ABED existe e deve ser baixado integralmente (ação B-05, Doc 19). Dado antigo (Censo 2014): 79% da oferta de cursos EAD era de cursos livres — **ilustrativo apenas**.
 - Itens a **benchmarkar por conta de teste** antes do detalhamento final: checkout/recuperação/order bump da Hotmart e Kiwify; afiliados (cookie, comissão, split); app mobile; certificados; relatórios.
-- **O site `juntosnaescola.com.br` não foi analisado.** Ver Doc 02.
+- **O site `juntosnaescola.com.br` foi analisado só em parte** (Doc 02 v1.1): lido o app do fornecedor white-label servido no domínio; a vitrine do *tenant* e o backend **não** foram observados, e nada foi testado (sem login, sem compra).
 
 ---
 

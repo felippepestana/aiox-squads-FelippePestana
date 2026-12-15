@@ -206,7 +206,9 @@ Ver Doc 12 §6.3: manter o **mínimo necessário** quando houver fundamento lega
 
 ### 9.3 Análise de concorrentes
 
-Usar **apenas informação pública**; não burlar controles de acesso; **não copiar conteúdo, identidade visual ou cursos** (Lei 9.610/1998; concorrência desleal). Ver Doc 02 §2.
+Usar **apenas informação pública**; não burlar controles de acesso; **não copiar conteúdo, identidade visual ou cursos** (Lei 9.610/1998; concorrência desleal); **não registrar credenciais**, nem as de demonstração de terceiros. Ver Doc 02 §2 e §8.
+
+**Alegações observadas no material de um concorrente white-label** (Doc 02 §6, 15/12/2026; lista para o revisor, **não** é parecer): "autorização do MEC" e "certificado reconhecido" para cursos livres, categorias de graduação/pós/mestrado/EJA, superlativos ("líder absoluta"), promessa de resultado ("fature alto desde o primeiro mês"), escassez declarada e números/depoimentos sem fonte. A APEX **não reproduz** nenhuma delas: o Guardião (RF-CAT-021, RF-MKT-021) deve barrá-las, e esses *claims* devem entrar na lista de termos de teste T-CAT-02 ([Doc 20](20-qa-testes-aceite.md)).
 
 ## 10. Documentos legais a produzir
 

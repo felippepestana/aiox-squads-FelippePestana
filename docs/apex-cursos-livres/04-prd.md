@@ -113,7 +113,7 @@ gantt
 
 | Fase | Critérios de saída (resumo) |
 |---|---|
-| **0** | Marca consultada no INPI · contas de PSP/vídeo/e-mail abertas · design system v0 · arquitetura e ADRs aprovados · análise do site de referência concluída (Doc 02) · política de reembolso e termos revisados por advogado |
+| **0** | Marca consultada no INPI · contas de PSP/vídeo/e-mail abertas · design system v0 · arquitetura e ADRs aprovados · análise do site de referência concluída (Doc 02: parcial desde 15/12/2026 — falta a vitrine do *tenant*) · política de reembolso e termos revisados por advogado |
 | **1** | Fluxo ponta a ponta (cadastro → compra → acesso → aula → avaliação → certificado → NFS-e) em produção com ≥ 3 cursos reais · tutor IA com *golden set* ≥ meta · testes de segurança concluídos · LGPD operacional (DSAR, consentimentos) |
 | **2** | Primeiro webinar/workshop ao vivo com ≥ 200 participantes sem incidentes · funil evergreen rodando · assinatura com Pix Automático/cartão · afiliados com pagamento automático |
 | **3** | ≥ 60% dos tickets resolvidos por IA · ≥ 5 fluxos operacionais no workflow engine · piloto B2B concluído |
@@ -177,7 +177,7 @@ gantt
 | R-09 | Mudanças regulatórias (IA, ECA Digital, reforma tributária) | Alta | Médio | Monitor regulatório (agente + jurídico), arquitetura configurável |
 | R-10 | Colisão de marca "APEX" | Média | Alto | Busca de anterioridade INPI (classes 9, 35, 41, 42) antes de investir |
 | R-11 | Escopo excessivo: o backlog da Fase 1 já excede a capacidade prevista (619 pessoas-dia; ~32 semanas com 6 engenheiros) | **Alta (confirmada)** | Alto | Núcleo × complemento; *buy-over-build*; portões de decisão (Doc 17 §6); decisão Q-09 |
-| R-12 | Aderência ao site de referência não verificada | Média | Médio | Concluir Doc 02 na Fase 0 |
+| R-12 | Aderência ao site de referência verificada **só em parte**: o domínio serve um SaaS white-label; a vitrine do *tenant* não foi observada | Média | Médio | Obter a URL/material da vitrine e concluir o Doc 02 na Fase 0 |
 
 ## 9. Critérios de lançamento (Go/No-Go da Fase 1)
 
@@ -195,12 +195,12 @@ gantt
 
 | ID | Pergunta | Impacto | Responsável | Prazo sugerido |
 |---|---|---|---|---|
-| Q-01 | A APEX será operação própria, marketplace ou white-label? (ADR-001) | Escopo e arquitetura | Patrocinador | Fim da Fase 0 |
+| Q-01 | A APEX será operação própria, marketplace ou white-label? (ADR-001) — *o Doc 02 mostra que há concorrentes white-label com IA e CRM; a decisão segue em aberto* | Escopo e arquitetura | Patrocinador | Fim da Fase 0 |
 | Q-02 | Público inicial: 18+ ou inclui menores? (ADR-010) | EP-17, jurídico | Patrocinador + jurídico | Início da Fase 0 |
 | Q-03 | Quais áreas/cursos iniciais? | Catálogo e GTM | Produto + pedagógico | Fase 0 |
 | Q-04 | Regime tributário e CNAE da operadora | Fiscal | Contador | Fase 0 |
 | Q-05 | Orçamento e equipe disponíveis | Cronograma | Patrocinador | Fase 0 |
 | Q-06 | A APEX se ligará à marca/ecossistema "ApeX" já existente no repositório? | Identidade, domínio | Patrocinador | Fase 0 |
-| Q-07 | Resultado da análise do site de referência (Doc 02) | Escopo | Produto | Fase 0 |
+| Q-07 | Concluir a análise do site de referência (Doc 02 v1.1 é parcial) e decidir os **candidatos a RF** da §5 (audiobook, exportação SCORM, *embed*/link público, jogos por IA, *feeds* de catálogo) | Escopo | Produto | Fase 0 |
 | Q-08 | Idiomas/moedas fora do pt-BR/BRL são requisito de curto prazo? | Arquitetura | Patrocinador | Fase 0 |
 | Q-09 | Como equilibrar prazo, equipe e escopo da Fase 1? Opções: **(a)** aceitar ~32 semanas com 6 engenheiros; **(b)** ampliar a equipe (~11 engenheiros para 17 semanas); **(c)** cortar escopo e comprar mais componentes (Doc 19 §5) | Cronograma, caixa (Doc 17), risco | Patrocinador + TL | Fase 0 |
