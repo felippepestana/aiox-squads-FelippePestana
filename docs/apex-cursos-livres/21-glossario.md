@@ -1,6 +1,6 @@
 # 21 · Glossário
 
-> **Escopo:** termos de negócio, produto, jurídico e técnico usados nos documentos 00–20 da APEX Plataforma de Cursos Livres.
+> **Escopo:** termos de negócio, produto, jurídico e técnico usados nos documentos 00–20 da ApeX Plataforma de Cursos Livres.
 > **Convenção:** termos em inglês aparecem como são usados no código e na equipe técnica; a explicação é em português. Quando um termo tem decisão própria (ADR, requisito, política), o documento de origem vem na última coluna.
 
 ---
@@ -9,7 +9,7 @@
 
 | Termo | Definição | Origem |
 |---|---|---|
-| **APEX** | Nome inicial da plataforma. Risco de marca: colisão com a marca ApeX já existente no repositório e possível anterioridade no INPI (classes 9, 35, 41, 42 — busca **não** realizada). | 15, 16 |
+| **ApeX** | Nome da plataforma e **marca única** (decisão Q-06): a mesma ApeX já existente no repositório, com grafia unificada "ApeX". Risco de marca: possível anterioridade no INPI (classes 9, 35, 41, 42 — busca **não** realizada) e colisão que afetaria os dois produtos. | 15, 16 |
 | **Curso livre** | Curso de formação livre (LDB art. 42; Decreto 5.154/2004), sem exigência de autorização do MEC, que **não confere grau acadêmico**. Não usar *MBA*, *pós-graduação*, *diploma* nem "reconhecido pelo MEC". | 16 |
 | **Certificado de conclusão** | Documento emitido quando o aluno cumpre os critérios de aprovação do produto (aulas + avaliação, quando houver). | 07 |
 | **Certificado de participação** | Documento emitido por presença em evento ao vivo (webinar, workshop), sem avaliação de aprendizagem. | 07 |
@@ -19,7 +19,7 @@
 | **Trilha** | Sequência de produtos com ordem e critério de progressão, vendida junto ou separadamente. | 07 |
 | **Coorte (turma)** | Grupo de alunos com datas de início/fim comuns e, normalmente, interação ao vivo. | 07 |
 | **Evergreen** | Conteúdo ao vivo gravado e reexibido sob demanda como se fosse ao vivo (*webinar evergreen*). Exige rotulagem honesta: não simular "ao vivo" nem escassez falsa. | 07, 09, 16 |
-| **APEX Pass** | Assinatura recorrente de acesso a um conjunto de produtos/comunidade (F-08). | 07 |
+| **ApeX Pass** | Assinatura recorrente de acesso a um conjunto de produtos/comunidade (F-08). | 07 |
 | **Kit / bundle** | Pacote de produtos vendido com preço único. | 07 |
 | **Instrutor** | Autor/professor que cria e (opcionalmente) vende conteúdo na plataforma. Recebe repasse. | 03, 10 |
 | **Repasse (payout)** | Parcela da receita devida ao instrutor/afiliado, calculada no ledger e paga conforme calendário. | 10, 12 |
@@ -41,7 +41,7 @@
 | **LTV/CAC** | Razão entre LTV e CAC. Referência usual de saúde ≥ 3; o modelo ilustrativo fica abaixo de 1,5 em todos os cenários. | 17 |
 | **Payback** | Tempo para a contribuição acumulada do cliente cobrir o CAC. | 17 |
 | **Margem de contribuição** | Receita menos custos variáveis (gateway, repasse, afiliados, reembolso, impostos sobre a venda), antes de equipe e custos fixos. | 17 |
-| **MRR** | *Monthly Recurring Revenue* — receita recorrente mensal (APEX Pass). | 17 |
+| **MRR** | *Monthly Recurring Revenue* — receita recorrente mensal (ApeX Pass). | 17 |
 | **Churn** | Taxa de cancelamento de assinantes no período. | 17 |
 | **Ticket médio** | Valor médio do pedido do produto principal. | 17 |
 | **Take-rate** | Percentual retido pela plataforma sobre a venda de terceiros (quando há marketplace). | 17 |
@@ -71,7 +71,7 @@
 
 | Termo | Definição | Origem |
 |---|---|---|
-| **APEX Intelligence** | Camada de IA da plataforma: gateway, RAG, agentes, aprovações e avaliações. | 08 |
+| **ApeX Intelligence** | Camada de IA da plataforma: gateway, RAG, agentes, aprovações e avaliações. | 08 |
 | **Agente de IA (AG-01…AG-15)** | Componente com objetivo, ferramentas permitidas, nível de autonomia e métricas próprias (Tutor, Studio, Guardian, Vendas, Recuperação, Suporte, Ops, Radar, Moderador, Acessibilidade, Trilha, Growth, Finance, Regulatório, Assistentes do Instrutor). | 08 |
 | **AI Gateway** | Ponto único de chamada a LLMs: roteamento de modelo, orçamento por tenant/agente, *kill switch*, registro e redação de PII. | 08, 11 |
 | **LLM** | *Large Language Model* — modelo de linguagem de grande porte. | 08 |
@@ -92,11 +92,15 @@
 
 | Termo | Definição | Origem |
 |---|---|---|
-| **ADR** | *Architecture Decision Record* — registro curto de uma decisão, alternativas e consequências (ADR-001…018). | 11 |
-| **Spike (S-01…S-10)** | Investigação curta e delimitada para reduzir uma incerteza técnica antes de comprometer o desenho. | 11, 19 |
+| **ADR** | *Architecture Decision Record* — registro curto de uma decisão, alternativas e consequências (ADR-001…019). | 11 |
+| **Spike (S-01…S-12)** | Investigação curta e delimitada para reduzir uma incerteza técnica antes de comprometer o desenho. | 11, 19 |
 | **Monólito modular** | Uma aplicação implantável com módulos de fronteira clara; evita complexidade de microsserviços na fase inicial. | 11 |
-| **Multi-tenant** | Uma instalação atendendo várias escolas/marcas (*tenants*) com dados isolados. | 11, 12 |
-| **Tenant** | Cliente/marca isolada dentro da plataforma. | 11 |
+| **Multi-tenant** | Uma instalação atendendo vários clientes (empresas e criadores; escolas fora por ora) como *tenants* com dados isolados. | 11, 12 |
+| **Tenant** | Cliente (empresa ou criador) com ambiente isolado, domínio, marca e licença próprios dentro da plataforma. | 11 |
+| **White-label** | A plataforma entregue com a marca e o domínio do cliente (*tenant*), não a da ApeX; **na Fase 1** (Q-01). | 3, 11 |
+| ***Split* de pagamento** | Divisão automática do valor de uma venda entre o criador e a plataforma (e demais partes), feita por provedor de pagamento com subcontas; **comprado, não construído** (Q-09). | 5, 11 |
+| **Licença de software** | Cobrança do *tenant* pelo uso da plataforma (planos e limites); para criadores, possivelmente comissão (Q-10, Q-04). | 3, 17 |
+| **Conta de responsável** | Conta do responsável legal vinculada à de um menor, para verificar o vínculo, dar consentimento parental e autorizar compras (Fase 1, Q-02). | 5, 16 |
 | **RLS** | *Row-Level Security* — política do Postgres que filtra linhas por tenant no próprio banco (`platform.current_tenant()`). | 11, 12 |
 | **FK composta (tenant_id, id)** | Chave estrangeira que inclui o tenant para impedir referência cruzada entre tenants. | 12 |
 | **Outbox transacional** | Padrão em que o evento é gravado na mesma transação do dado e publicado depois, evitando perda ou duplicidade. | 11, 13 |
@@ -108,7 +112,7 @@
 | **Ledger (razão)** | Registro contábil de partidas dobradas, imutável (*append-only*), com saldo conferido por *constraint* adiada. | 12 |
 | **Append-only** | Tabela que só aceita inserção; atualização/remoção bloqueadas por gatilho. | 12 |
 | **Entitlement** | Direito de acesso a um recurso (produto, aula, evento), derivado de matrícula, assinatura ou concessão. | 12, 13 |
-| **Webhook** | Chamada HTTP enviada de um sistema a outro quando ocorre um evento; os de saída da APEX são assinados por HMAC. | 13 |
+| **Webhook** | Chamada HTTP enviada de um sistema a outro quando ocorre um evento; os de saída da ApeX são assinados por HMAC. | 13 |
 | **HMAC** | Código de autenticação de mensagem por chave secreta, usado para assinar webhooks. | 13 |
 | **OpenAPI** | Especificação padrão de contratos de API REST (`api/openapi.yaml`, versão 3.1). | 13 |
 | **Particionamento** | Divisão de uma tabela grande em partes (ex.: `analytics.events` por período). | 12 |
@@ -130,7 +134,7 @@
 | **LDB** | Lei de Diretrizes e Bases da Educação (Lei 9.394/1996); art. 42 trata dos cursos livres. | 16 |
 | **CDC** | Código de Defesa do Consumidor (Lei 8.078/1990); art. 49 prevê arrependimento em 7 dias em compra fora do estabelecimento. | 16 |
 | **LGPD** | Lei Geral de Proteção de Dados (Lei 13.709/2018). | 16 |
-| **ECA Digital** | Lei 15.211/2025 (em vigor em 17/03/2026), proteção de crianças e adolescentes em ambiente digital; autodeclaração de idade isolada pode ser insuficiente — ADR-010 (público 18+) depende de parecer jurídico. | 16 |
+| **ECA Digital** | Lei 15.211/2025 (em vigor em 17/03/2026), proteção de crianças e adolescentes em ambiente digital; autodeclaração de idade isolada pode ser insuficiente — ADR-010 (menores com conta de responsável, decidido em 28–30/12/2026) depende do parecer B-03. | 16 |
 | **Marco Civil da Internet** | Lei 12.965/2014; exige guarda de registros de acesso por 6 meses. | 16 |
 | **DSAR** | *Data Subject Access Request* — pedido de titular (acesso, correção, eliminação, portabilidade). Prazo operacional adotado: 15 dias. | 16 |
 | **DPO / Encarregado** | Pessoa de contato com titulares e a ANPD. | 16 |
@@ -159,7 +163,7 @@
 | **PAY** | Checkout e pagamentos (pedidos, assinaturas, cupons, reembolsos, split) |
 | **MKT** | Marketing e growth |
 | **CRM** | CRM e vendas |
-| **AIX** | APEX Intelligence (camada de IA) |
+| **AIX** | ApeX Intelligence (camada de IA) |
 | **OPS** | Operações e back-office |
 | **DAT** | Dados e analytics |
 | **PLT** | Plataforma e integrações (API pública, webhooks, multi-tenant, feature flags) |

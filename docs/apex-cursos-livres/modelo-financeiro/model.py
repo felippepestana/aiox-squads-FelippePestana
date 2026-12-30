@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Illustrative 24-month financial model for APEX (see docs/apex-cursos-livres/17-negocio-financeiro.md).
+"""Illustrative 24-month financial model for ApeX (see docs/apex-cursos-livres/17-negocio-financeiro.md).
 
 EVERY INPUT BELOW IS AN ASSUMPTION TO BE REPLACED WITH REAL DATA. The model exists to
 (1) make the business structure explicit, (2) show which levers matter (sensitivity) and
@@ -18,17 +18,29 @@ from dataclasses import dataclass, replace
 from pathlib import Path
 
 MONTHS = 24
+# NOTE (v1.2, 30/12/2026): the scenarios below model a B2C "own operation" selling courses (the v1.0 plan).
+# That is no longer the platform's business model (white-label licence + creator commission, Doc 04 Q-01/Q-03).
+# The model is kept as a stress test of a course-selling business (which is now the CLIENT creators' business)
+# and as a reference for build costs. The licence/commission break-even grid is computed in
+# scripts/render_doc17.py from the constants below.
+#
 # Timeline derived from the bottom-up backlog estimate (docs 04 and 19, scripts/estimate_backlog.py):
-# Phase 1 totals 619 person-days; with 6 engineers at a 65% focus factor that is ~32 weeks, and the
-# "core" needed for the first paid sale (492 person-days) is reached after ~25 weeks. Phase 0 = 6 weeks.
-#   weeks 0-6   Phase 0     weeks 6-38  Phase 1 (first sale after week 31)
-#   weeks 38-54 Phase 2     weeks 54-70 Phase 3     weeks 70-94 Phase 4
-# => first sales in month 8; Phase 2 features modelled live from the middle of that phase (month 11)
-# and Phase 3 features from the end of that phase (month 16).
-BUILD_MONTHS = 7      # months 1-7: building, no revenue
-F2_LIVE_MONTH = 11    # evergreen funnels, recovery, affiliates, APEX Pass
-F3_LIVE_MONTH = 16    # sales/support agents, B2B
-HEADCOUNT_BOUNDS = (9, 13, 17)  # last month of phases 0-1, 2, 3
+# Phase 1 totals 771 person-days; with 6 engineers at a 65% focus factor (19.5 person-days/week) that is
+# ~40 weeks, and the "core" needed for the first paid sale (629 person-days) is reached after ~32 weeks.
+# Phase 0 = 6 weeks. scripts/render_doc17.py ASSERTS that the constants below match this derivation:
+#   weeks 0-6   Phase 0     weeks 6-46  Phase 1 (first sale after week ~38)
+#   weeks 46-62 Phase 2     weeks 62-78 Phase 3     weeks 78-102 Phase 4
+#   BUILD_MONTHS = round((6 + core weeks) / 4.345)          -> first sale in the next month
+#   F2_LIVE_MONTH = round(middle of phase 2 / 4.345)
+#   F3_LIVE_MONTH = round(end of phase 3 / 4.345)
+#   HEADCOUNT_BOUNDS = ceil(end of phases 1, 2, 3 / 4.345)
+WEEKS_PER_MONTH = 4.345
+PHASE0_WEEKS = 6
+PHASE0_TEAM = 4       # proposed Phase 0 team (Doc 19 §6.1); to be confirmed in B-13
+BUILD_MONTHS = 9      # months 1-9: building, no revenue
+F2_LIVE_MONTH = 12    # evergreen funnels, recovery, affiliates, ApeX Pass
+F3_LIVE_MONTH = 18    # sales/support agents, B2B
+HEADCOUNT_BOUNDS = (11, 15, 18)  # last month of phases 0-1, 2, 3
 
 
 @dataclass(frozen=True)
@@ -54,7 +66,7 @@ class Scenario:
     repeat_rate: float          # monthly share of past customers buying again
     refund_rate: float          # refunds inside 7 days, share of one-off gross
     chargeback_rate: float
-    # --- subscription (APEX Pass) and B2B ---
+    # --- subscription (ApeX Pass) and B2B ---
     sub_start_month: int
     sub_adoption: float         # share of new customers who subscribe
     sub_price: float            # BRL/month
@@ -278,7 +290,7 @@ def tornado(base: Scenario) -> list[tuple[str, float, float, float, float]]:
     knobs = [
         ("CPL (custo por lead)", "cpl"), ("Conversão lead→compra", "conversion"), ("Ticket médio do produto", "avg_price"),
         ("Taxa de reembolso", "refund_rate"), ("Custo por pessoa da equipe", "cost_per_head"),
-        ("Churn do APEX Pass", "sub_churn"), ("Repasse a instrutores", "instructor_share"),
+        ("Churn do ApeX Pass", "sub_churn"), ("Repasse a instrutores", "instructor_share"),
         ("Leads orgânicos (início)", "organic_start"), ("Orçamento de mídia (início)", "marketing_start"),
     ]
     slip = replace(base, delay=3)
@@ -397,7 +409,7 @@ def main() -> None:
     prem("Ticket do produto principal (R$)", lambda sc: f"{sc.avg_price:.0f}")
     prem("Leads orgânicos no início / crescimento mensal", lambda sc: f"{sc.organic_start:,.0f} / {sc.organic_growth*100:.0f}%".replace(",", "."))
     prem("Reembolso (7 dias)", lambda sc: f"{sc.refund_rate*100:.0f}%")
-    prem("Adesão ao APEX Pass / churn mensal", lambda sc: f"{sc.sub_adoption*100:.0f}% / {sc.sub_churn*100:.0f}%")
+    prem("Adesão ao ApeX Pass / churn mensal", lambda sc: f"{sc.sub_adoption*100:.0f}% / {sc.sub_churn*100:.0f}%")
     prem("Repasse a instrutores", lambda sc: f"{sc.instructor_share*100:.0f}%")
     prem(f"Resolução de tickets por IA (a partir do mês {F3_LIVE_MONTH})", lambda sc: f"{sc.ai_resolution_f3*100:.0f}%")
 

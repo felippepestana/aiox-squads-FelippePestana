@@ -1,6 +1,6 @@
 # 13 — API, Eventos e Integrações
 
-> **APEX Plataforma de Cursos Livres** · Documento 13 · v1.0 · 21/10/2026 · Status: **Contrato inicial validado por linter**
+> **ApeX Plataforma de Cursos Livres** · Documento 13 · v1.0 · 21/10/2026 · Status: **Contrato inicial validado por linter**
 > Contrato: [`api/openapi.yaml`](api/openapi.yaml) (OpenAPI 3.1) · Dados: [Doc 12](12-modelo-de-dados.md) · Arquitetura: [Doc 11](11-arquitetura-tecnica.md)
 
 ## 1. Estado de validação
@@ -76,7 +76,7 @@
 sequenceDiagram
     autonumber
     participant C as Cliente (web)
-    participant API as APEX API
+    participant API as ApeX API
     participant PSP
     participant WF as Workflow engine
     C->>API: POST /checkout/sessions {offerIds, coupon, utm}
@@ -190,7 +190,7 @@ export function verifyApexSignature(secret, header, rawBody, toleranceSeconds = 
 
 > Use sempre o **corpo bruto** (não o JSON reserializado) para calcular a assinatura.
 
-## 8. Webhooks de entrada (dos provedores para a APEX)
+## 8. Webhooks de entrada (dos provedores para a ApeX)
 
 | Provedor | Eventos | Tratamento |
 |---|---|---|

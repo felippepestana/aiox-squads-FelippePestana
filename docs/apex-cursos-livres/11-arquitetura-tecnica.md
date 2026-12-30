@@ -1,6 +1,6 @@
 # 11 — Arquitetura Técnica
 
-> **APEX Plataforma de Cursos Livres** · Documento 11 · v1.0 · 21/10/2026 · Status: **Proposta para validação em spikes (Fase 0)**
+> **ApeX Plataforma de Cursos Livres** · Documento 11 · v1.2 · 30/12/2026 (v1.0: 21/10/2026) · Status: **Proposta para validação em spikes (Fase 0)** — ADRs revisados pelas decisões de 28–30/12/2026 (Doc 04 §10)
 > Requisitos: [Doc 05](05-requisitos-funcionais.md) e [Doc 06](06-requisitos-nao-funcionais.md). Dados: [Doc 12](12-modelo-de-dados.md). API: [Doc 13](13-api-e-eventos.md).
 > **Nota sobre preços e limites de fornecedores:** não foram verificados em fonte oficial nesta pesquisa. Toda escolha de fornecedor abaixo é **candidata**, sujeita aos spikes da §13.
 
@@ -9,7 +9,7 @@
 1. **Monólito modular primeiro.** Um código-base, módulos com fronteiras rígidas (um por módulo do produto), implantado como poucos processos. Microsserviços só quando houver dor comprovada (escala, equipe, ciclo de vida diferente). *Motivo:* equipe pequena, domínio fortemente transacional (pedido ↔ pagamento ↔ acesso ↔ fiscal).
 2. **Orientada a eventos internamente.** Módulos publicam **eventos de domínio** (padrão *outbox*); fluxos de negócio (workflow engine) reagem a eles.
 3. **Adapters para tudo que é externo.** PSP, vídeo, ao vivo, e-mail, WhatsApp, fiscal, LLM: interface no domínio + adaptador por fornecedor (RNF-POR-01).
-4. **Multi-tenant desde o dia 1**, mesmo operando um único tenant (RLS) — evita reescrita na Fase 4.
+4. **Multi-tenant desde o dia 1 e comercial desde a Fase 1** (RLS): cada empresa ou criador é um *tenant* pagante, com domínio, marca e e-mails próprios (white-label; ADR-001, Q-01). Não há "modo de operação única".
 5. **Segurança e privacidade por padrão** (RNF-SEC, RNF-PRV).
 6. **Observável e operável**: nada vai a produção sem métricas, logs, alertas e *runbook*.
 7. **Consistência onde há dinheiro; disponibilidade onde há conteúdo.** Pedido/pagamento/ledger: ACID e idempotência. Catálogo/vídeo/IA: tolerantes a degradação.
@@ -22,10 +22,10 @@ flowchart LR
   subgraph Users["Pessoas"]
     AL[Aluno / Lead]
     IN[Instrutor / Afiliado]
-    AD[Equipe APEX]
+    AD[Equipe ApeX]
     RG[Responsável legal]
   end
-  APEX[("APEX Plataforma")]
+  ApeX[("ApeX Plataforma")]
   subgraph Ext["Sistemas externos"]
     PSP[PSP<br/>Pix · cartão · boleto · recorrência]
     FIS[Emissor NFS-e]
@@ -39,18 +39,18 @@ flowchart LR
     ESIGN[Assinatura eletrônica]
     CTB[Contabilidade]
   end
-  AL & IN & AD & RG --> APEX
-  APEX <--> PSP
-  APEX --> FIS
-  APEX <--> VID
-  APEX <--> LIVE
-  APEX --> EML
-  APEX <--> WA
-  APEX --> ADS
-  APEX --> LLM
-  APEX <--> ID
-  APEX --> ESIGN
-  APEX --> CTB
+  AL & IN & AD & RG --> ApeX
+  ApeX <--> PSP
+  ApeX --> FIS
+  ApeX <--> VID
+  ApeX <--> LIVE
+  ApeX --> EML
+  ApeX <--> WA
+  ApeX --> ADS
+  ApeX --> LLM
+  ApeX <--> ID
+  ApeX --> ESIGN
+  ApeX --> CTB
 ```
 
 ## 3. Contêineres (visão de implantação lógica)
@@ -157,13 +157,14 @@ Dois caminhos viáveis; recomendação **A** para as Fases 1–2, com *gatilhos 
 
 | Categoria | Critérios eliminatórios | Critérios de pontuação |
 |---|---|---|
-| **PSP** | Pix, cartão com 3DS, boleto; **Pix Automático** (ou roadmap firme); *webhooks* idempotentes; split/subcontas (para Fase 4); antifraude | Taxas, prazo de recebimento, antecipação, API/SDK, suporte, estabilidade, contrato de saída |
+| **PSP** | Pix, cartão com 3DS, boleto; **Pix Automático** (ou roadmap firme); *webhooks* idempotentes; **divisão de pagamento (*split*) e subcontas para criadores e *tenants* (Fase 1; Q-09)**; antifraude | Taxas, prazo de recebimento, antecipação, API/SDK, suporte, estabilidade, contrato de saída |
 | **Emissor NFS-e** | Padrão nacional; cancelamento; cobertura dos municípios-alvo | Preço por nota, API, reprocessamento, suporte, retenções |
 | **Vídeo** | HLS adaptativo; URL assinada; restrição de domínio; marca d'água/DRM (ao menos em roadmap); legendas | Custo por minuto entregue/armazenado, latência no Brasil, analytics |
 | **Ao vivo** | WebRTC com SFU; gravação; escala ≥ metas RNF-SCA-03; RTMP/HLS | Custo por participante-minuto, SDKs, qualidade em redes móveis |
 | **E-mail** | DKIM/SPF/DMARC; *webhooks* de eventos; supressão | Entregabilidade, preço, IPs dedicados |
 | **WhatsApp** | Cloud API oficial; templates; opt-in | Preço por conversa/mensagem (consultar tabela vigente), suporte |
-| **Identidade** | Passkeys/MFA; SSO SAML/OIDC; exportação de usuários; *rate limit* | Preço por MAU em 200 mil MAU; residência de dados |
+| **Identidade** (login único — **comprado**, Q-09) | Passkeys/MFA; SSO SAML/OIDC; exportação de usuários; *rate limit*; **tela de login e e-mails personalizáveis por *tenant*; mapeamento de organização/papel para RLS** | Preço por MAU em 200 mil MAU; residência de dados |
+| **Suporte (*helpdesk*) — comprado**, Q-09 | Tickets multicanal; API e *webhooks*; contas/filas por *tenant*; integração com o perfil único; exportação de dados | Preço por agente, base de conhecimento, automações, suporte em português |
 | **LLM** | Política de não treinamento com dados; retenção mínima/zero; qualidade em pt-BR; *tool use* | Latência, custo, estabilidade, SLAs |
 
 ## 6. Multi-tenancy e autorização
@@ -172,6 +173,7 @@ Dois caminhos viáveis; recomendação **A** para as Fases 1–2, com *gatilhos 
 - **Defesa em profundidade**: chaves compostas `(tenant_id, id)` nas relações críticas (impede associar registros de tenants diferentes); testes automatizados de vazamento entre tenants (RNF-SEC-08).
 - **Autorização**: RBAC por tenant + escopos (`product`, `cohort`, `region`) → ABAC na Fase 3. Decisão centralizada em um *policy engine* do domínio (ex.: CASL/Cedar) — **nunca** apenas no cliente.
 - **Impersonação** só com justificativa e auditoria (RF-IAM-016).
+- **Tenant comercial (white-label)**, desde a Fase 1 (RF-PLT-009, 010, 019…021): domínios personalizados por CNAME com certificado TLS automático; marca e tema por *tenant* via *design tokens*; e-mails com remetente e SPF/DKIM do *tenant*; planos, limites e *entitlements* por *tenant*; **credenciais e segredos de fornecedores isolados por *tenant*** (ou subcontas); console da plataforma para criar, suspender e encerrar *tenants*; cobrança da licença com bloqueio gradual. O isolamento vale também para IA (ACL no *retrieval*), armazenamento e filas.
 
 ## 7. Eventos, consistência e *sagas*
 
@@ -235,7 +237,7 @@ flowchart LR
 ### 8.3 Dados e criptografia
 
 - Campos sensíveis (CPF, dados bancários, segredos de MFA) **criptografados em nível de campo** (envelope encryption), com *hash* determinístico separado para busca/deduplicação.
-- **Dados de cartão não passam pelos servidores APEX** (RNF-SEC-03).
+- **Dados de cartão não passam pelos servidores ApeX** (RNF-SEC-03).
 - Ambientes não produtivos usam **dados sintéticos/anonimizados** (RNF-PRV-07).
 
 ## 9. Observabilidade e SRE
@@ -294,41 +296,44 @@ apex/
 
 | ID | Spike | Pergunta | Saída / critério |
 |---|---|---|---|
-| S-01 | PSP | Pix Automático, split, antifraude, webhooks idempotentes funcionam em sandbox? | Prova de conceito de compra Pix+cartão ponta a ponta; decisão ADR-006 |
+| S-01 | PSP | Pix Automático, **split e subcontas para criadores e tenants**, antifraude, webhooks idempotentes funcionam em sandbox? | Prova de conceito de compra Pix+cartão com divisão ponta a ponta; decisão ADR-006 |
 | S-02 | NFS-e | Emissão/cancelamento no padrão nacional para o município/regime da operadora | Nota emitida em homologação; custo por nota |
 | S-03 | Workflow durável | Inngest vs. Temporal: DX, custo, observabilidade, limites | Fluxo WF-ORD-01 implementado nos dois; decisão ADR-005 |
 | S-04 | Vídeo | Mux vs. Bunny: latência no Brasil, DRM/marca d'água, custo/min | Piloto com 10 aulas; decisão ADR-007 |
 | S-05 | Ao vivo | LiveKit: 1 mil participantes em sala + HLS para 5 mil; gravação | Teste de carga; custo por participante-hora; decisão ADR-008 |
 | S-06 | RAG | Qualidade e latência do tutor com 3 cursos reais; ACL por *entitlement* | *Golden set* ≥ metas RNF-AI-01/02/03; custo por interação |
-| S-07 | Identidade | Provedor de identidade vs. módulo próprio: passkeys, SSO, custo a 200 mil MAU | Decisão ADR-004 |
+| S-07 | Identidade | **Escolher o provedor de login único (compra decidida em Q-09)**: passkeys, SSO, marca por *tenant*, custo a 200 mil MAU | Decisão ADR-004 (fornecedor) |
 | S-08 | RLS | Desempenho e segurança de RLS com 10 mi de linhas e *connection pooling* | Plano de índices; testes de vazamento |
 | S-09 | E-mail/WhatsApp | Entregabilidade, aquecimento, aprovação de templates | Domínio verificado; templates aprovados |
 | S-10 | Antipirataria | URL assinada + domínio + marca d'água: eficácia e UX | Relatório de risco residual |
+| S-11 | Suporte | Escolher a ferramenta de *helpdesk* (compra decidida em Q-09): contas por *tenant*, integração com o perfil único, custo | Decisão registrada em ADR-003 |
+| S-12 | Idade e responsável | Métodos de verificação de idade e do responsável legal, **proporcionais ao risco**, e provedores (depende do parecer B-03) | Método escolhido; custo por verificação; impacto na conversão |
 
 ## 14. Registro de decisões arquiteturais (ADRs)
 
-> Todas **propostas**; estados: `Proposta` → `Aceita` → `Substituída`.
+> Estados: `Proposta` → `Aceita` → `Substituída`. Aceitas em 28–30/12/2026: ADR-001, 004 (a compra), 006 (a compra), 010, 012 e 019; as demais seguem **propostas**.
 
 | ADR | Decisão | Alternativas consideradas | Estado |
 |---|---|---|---|
-| **ADR-001** | Operação própria inicial, arquitetura multi-tenant-ready; marketplace/white-label na Fase 4 | Marketplace desde o início · SaaS puro | Proposta (depende de Q-01) |
+| **ADR-001** | **Plataforma white-label licenciada desde a Fase 1**: *tenants* pagantes (empresas e criadores) com domínio e marca próprios; o marketplace aberto fica na Fase 4 | Operação própria com *white-label* só na Fase 4 (decisão anterior) · Marketplace desde o início | **Aceita** (Q-01, 28–30/12/2026) |
 | **ADR-002** | Monólito modular TypeScript (web + api + worker + ai-gateway) | Microsserviços · plataforma LMS open source (Moodle/Open edX) | Proposta |
-| **ADR-003** | *Build vs. buy*: **construir** catálogo, aprendizagem, pedido/ledger, CRM-lite, workflow, IA; **comprar** PSP, vídeo, ao vivo, e-mail, WhatsApp, fiscal, identidade | LMS open source como núcleo · comprar tudo-em-um | Proposta |
-| **ADR-004** | Identidade: provedor gerenciado ou módulo próprio, decidido pelo spike S-07; sempre atrás de interface | — | A decidir |
+| **ADR-003** | *Build vs. buy*: **construir** catálogo, aprendizagem, pedido/ledger, CRM-lite, workflow, IA, *tenants* e licença; **comprar** PSP **com divisão de pagamento**, vídeo, ao vivo, e-mail, WhatsApp, fiscal, **login único e suporte (*helpdesk*)** (Q-09) | LMS open source como núcleo · comprar tudo-em-um | Proposta; ampliada por Q-09 (**nenhum fornecedor escolhido**) |
+| **ADR-004** | Identidade: **comprar o login único** (decidido em Q-09); o fornecedor sai do spike S-07; sempre atrás de interface (`IdentityProvider`) | Módulo próprio | **Aceita** a compra (28–30/12/2026); fornecedor a decidir |
 | **ADR-005** | Workflow durável: Inngest ou Temporal (spike S-03); eventos via outbox | BullMQ puro · cron | A decidir |
-| **ADR-006** | Pagamentos atrás de `PaymentGateway` (adapter); começar com 1 PSP, desenhar para 2 | PSP único acoplado | A decidir (S-01) |
+| **ADR-006** | Pagamentos atrás de `PaymentGateway` (adapter); **provedor com divisão de pagamento e subcontas comprado** (Q-09); começar com 1, desenhar para 2 | PSP único acoplado · *split* próprio | **Aceita** a compra; fornecedor a decidir (S-01) |
 | **ADR-007** | Vídeo atrás de `VideoProvider`; URL assinada + domínio + marca d'água na F1, DRM na F2 | DRM desde o início | A decidir (S-04) |
 | **ADR-008** | Ao vivo: WebRTC (SFU) para interativo + HLS para audiência grande | Zoom/Meet embutidos | A decidir (S-05) |
 | **ADR-009** | IA via Gateway próprio, agnóstico de provedor; RAG em `pgvector`; agentes com *tool registry* e HITL | Chamar SDK direto dos módulos | Proposta |
-| **ADR-010** | Público 18+ no lançamento; menores só com conta de responsável (Fase 2–3) | Aberto a menores desde a F1 | Proposta (depende de Q-02) |
+| **ADR-010** | **Menores com conta de responsável já na Fase 1**: verificação de idade além da autodeclaração, consentimento parental, faixa etária por produto e contrato do criador com a divisão de responsabilidades (ECA Digital e LGPD) | Público 18+ no lançamento (decisão anterior) · Menores sem conta de responsável | **Aceita** (Q-02, 28–30/12/2026); método e idade mínima dependem do **parecer B-03** |
 | **ADR-011** | Certificado: PDF + QR + página pública + revogação; Open Badges 3.0 na Fase 3 | Apenas PDF | Proposta |
-| **ADR-012** | Identidade visual: família "ApeX" no conceito de ápice, marca própria (Doc 15) | Marca totalmente nova | Proposta (depende de Q-06) |
+| **ADR-012** | Identidade visual: **mesma marca ApeX** (fundo carbono, fonte de títulos e paleta da ApeX), grafia unificada; busca no INPI como marca única (Doc 15) | Família compatível com marca própria (decisão anterior) · Marca totalmente nova | **Aceita** (Q-06, 28–30/12/2026) |
 | **ADR-013** | Reembolso: 7 dias incondicional (CDC art. 49) + garantia estendida opcional | Reembolso condicionado ao uso | Proposta (revisão jurídica) |
 | **ADR-014** | Eventos internos via *outbox* + entrega *at-least-once* + consumidores idempotentes | Chamadas síncronas entre módulos | Proposta |
 | **ADR-015** | Observabilidade com OpenTelemetry; SLOs e alertas por *burn rate*; *feature flags* para tudo que é arriscado | Logs ad-hoc | Proposta |
 | **ADR-016** | Reaproveitar `squads/education` (frameworks e checklists) como base de regras do Studio/Guardian, versionando uma cópia **dentro do produto** | Reescrever do zero · depender do repositório de squads em produção | Proposta |
 | **ADR-017** | Dados sensíveis (CPF, bancários) criptografados por campo + hash determinístico para busca | Criptografia só em disco | Proposta |
 | **ADR-018** | Armazém analítico separado do transacional; métricas definidas em camada semântica única | Relatórios direto no banco transacional | Proposta |
+| **ADR-019** | **i18n-ready**: textos, formatos, preços e moeda fora do código — catálogos de mensagens, preço como (valor, moeda ISO), `locale` e fuso por usuário e *tenant*; só pt-BR e BRL ativos na Fase 1; proibido fixar `R$` ou concatenar frases; verificação no CI | Strings no código com refatoração futura · i18n completo na Fase 1 | **Aceita** (Q-08, 28–30/12/2026) |
 
 ## 15. Riscos técnicos
 

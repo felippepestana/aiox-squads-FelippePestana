@@ -1,21 +1,23 @@
 # 18 — Go-to-Market: Posicionamento, Canais e Lançamento
 
-> **APEX Plataforma de Cursos Livres** · Documento 18 · v1.0 · 21/10/2026 · Status: **Rascunho para validação**
+> **ApeX Plataforma de Cursos Livres** · Documento 18 · v1.2 · 30/12/2026 (v1.0: 21/10/2026) · Status: **Rascunho para validação** — revisado pelas decisões de 28–30/12/2026 (Doc 04 §10)
 > Estratégia de funis e vendas automáticas: [Doc 09](09-marketing-vendas-captacao.md) · Economia: [Doc 17](17-negocio-financeiro.md) · Jurídico: [Doc 16](16-juridico-compliance.md)
 > **Metas e orçamentos aqui são hipóteses a testar**, não promessas. Nenhum dado de mercado local próprio foi coletado.
 
+> **O que mudou em 30/12/2026.** A ApeX passou a vender **plataforma white-label** (Q-01) a **empresas e criadores de conteúdo, juntos** (Q-03); **escolas ficam de fora por ora**. Logo, há **dois mercados**: (1) **a ApeX vende a plataforma** aos clientes (§3.1, §4 — este é o go-to-market da ApeX); (2) **cada cliente vende cursos aos seus alunos** (§5 a §9 descrevem esse segundo funil, que a ApeX **equipa** com as ferramentas de marketing e vendas, mas que é **responsabilidade do cliente**). O orçamento aprovado cobre **só a Fase 0** (Q-05).
+
 ## 1. Princípio orientador
 
-O [Doc 17](17-negocio-financeiro.md) mostrou que **produto de ticket baixo vendido a tráfego pago frio não paga o próprio CAC** (no cenário base, CAC pago de ~R$ 333 contra ~R$ 80 de contribuição na 1ª compra). Por isso o plano de entrada ao mercado é **"provar antes de escalar"**:
+O [Doc 17](17-negocio-financeiro.md) mostrou, para quem vende cursos (hoje, os **clientes criadores**), que **produto de ticket baixo vendido a tráfego pago frio não paga o próprio CAC** (no cenário base, CAC pago de ~R$ 333 contra ~R$ 80 de contribuição na 1ª compra). Por isso o plano de entrada ao mercado é **"provar antes de escalar"**:
 
 1. **Primeiro, aquisição que não depende de mídia paga**: conteúdo, webinars, parcerias, afiliados, indicação e SEO.
 2. **Depois, mídia paga com teto e regra**: só se o CAC medido for **≤ contribuição** do produto (ou LTV/CAC ≥ 3).
-3. **Oferta em escada**, não produto único: entrada → curso → trilha → APEX Pass → B2B.
+3. **Oferta em escada**, não produto único: entrada → curso → trilha → ApeX Pass → B2B.
 4. **Prova social verificável desde o primeiro comprador.**
 
 ## 2. Posicionamento e mensagem
 
-**Declaração de posicionamento (proposta):** *Para pessoas que querem aprender uma habilidade prática e provar o que aprenderam, a APEX é a plataforma de cursos livres que combina aulas curtas, um tutor de IA que cita a aula e certificado verificável, com compra em minutos por Pix e atendimento que não some.* Diferente de marketplaces de infoprodutos e de áreas de membros isoladas, a APEX entrega **ensino, compra, suporte e certificado no mesmo lugar**, em conformidade com a lei brasileira.
+**Declaração de posicionamento (proposta):** *Para pessoas que querem aprender uma habilidade prática e provar o que aprenderam, a ApeX é a plataforma de cursos livres que combina aulas curtas, um tutor de IA que cita a aula e certificado verificável, com compra em minutos por Pix e atendimento que não some.* Diferente de marketplaces de infoprodutos e de áreas de membros isoladas, a ApeX entrega **ensino, compra, suporte e certificado no mesmo lugar**, em conformidade com a lei brasileira.
 
 | Pilar de mensagem | Prova | Cuidado jurídico |
 |---|---|---|
@@ -30,24 +32,34 @@ O [Doc 17](17-negocio-financeiro.md) mostrou que **produto de ticket baixo vendi
 
 ## 3. Públicos e prioridades
 
+### 3.1 Clientes da plataforma (a quem a ApeX vende)
+
+| Cliente | Prioridade | Fase | Como chegar | Observação |
+|---|---|---|---|---|
+| **Empresas** (P10) — treinar equipes, clientes e parceiros com a própria marca | **Principal** (junto com criadores) | 0–1 | Entrevistas e rede de contatos; demonstração do ambiente white-label; parcerias; indicação | Licença de software; relatórios, domínio e marca próprios; SSO pode ser exigido (RF-IAM-012) |
+| **Criadores de conteúdo e especialistas** (P4) | **Principal** (junto com empresas) | 0–1 | Convite direto, rede de contatos, comunidades, eventos | Contrato com responsabilidades (L-08); *split* e repasse automáticos; podem vender a **menores** com conta de responsável (Q-02) |
+| **Escolas e redes de ensino** | **Fora por ora** (Q-03) | — | — | Reavaliar após o portão G1; exigem requisitos próprios (secretaria, B2G) |
+
+### 3.2 Públicos dos ambientes (adquiridos pelos clientes)
+
 | Público | Prioridade | Fase | Como chegar | Observação |
 |---|---|---|---|---|
 | **P1 Profissional em transição** (18+) | Principal | 1–2 | SEO, webinars, afiliados, indicação | Mobile, Pix, certificado para currículo |
-| **P2 Jovem em início de carreira** (18+) | Secundário | 2 | Conteúdo curto, desafios, comunidade | **Público 18+** (ADR-010); sem marketing a menores |
-| **P4 Instrutor/especialista** | Estratégico (oferta) | 0–2 | Convite direto, rede de contatos, eventos | Sem catálogo não há venda; contrato e repasse automáticos |
+| **P2 Jovem em início de carreira** (adulto) | Secundário | 2 | Conteúdo curto, desafios, comunidade | Sem marketing direcionado a menores |
+| **P11 Menor de idade** com **P9 responsável** | Permitido desde a Fase 1 (Q-02) | 1 | Somente por iniciativa do cliente, **sem direcionamento de marketing a menores**; compra autorizada pelo responsável | Conta de responsável e verificação de idade (ADR-010); parecer B-03 antes da primeira venda |
 | **P8 Afiliado/influenciador** | Canal | 2 | Programa aberto com aprovação | Transparência publicitária obrigatória |
-| **P3 RH/Empresas (B2B)** | Escala | 3 | Inbound, parcerias, indicação | Depende de trilhas e relatórios |
+| **P3 RH/Empresas — compra de trilhas e assentos** | Escala | 3 | Inbound, parcerias, indicação | Depende de trilhas e relatórios; diferente de P10 (que licencia a plataforma) |
 
-> Áreas de conteúdo iniciais: **a definir por pesquisa de demanda e SEO (B-07)**. Critérios sugeridos: demanda de busca, concorrência, disponibilidade de instrutor, ticket possível, facilidade de provar resultado e **ausência de profissão regulamentada**.
+> **Áreas de conteúdo:** deixam de ser decisão da ApeX — cada cliente escolhe as suas. A pesquisa de demanda (B-07) passa a olhar a **demanda dos clientes** (que criadores e empresas precisam de uma plataforma e em quais nichos). Critérios sugeridos para o Guardião e para o catálogo de demonstração: **ausência de profissão regulamentada**, facilidade de provar resultado e disponibilidade de criador.
 
 ## 4. Lançamento em estágios (ligado aos portões)
 
 | Estágio | Quando | Objetivo | Atividades | Critério para avançar |
 |---|---|---|---|---|
-| **0. Validação** | Fase 0 (6 semanas) | Provar demanda a CAC viável | 3 funis de teste (webinar, lead magnet, quiz); lista de espera; entrevistas | **G0** (Doc 17 §6) |
-| **1. Pré-lançamento** | Fase 1 | Construir audiência e catálogo | Conteúdo/SEO; contratar 3–5 instrutores; produzir 3 cursos-âncora; testes beta do checkout | Catálogo mínimo pronto; fluxo estável |
-| **2. Primeira venda (convite)** | Fim do núcleo da Fase 1 (~mês 8) | Validar o fluxo com compras reais | Abrir para a lista de espera e convidados; **preço de fundador**; reembolso e NFS-e automáticos; coletar avaliações e NPS | **G1** (RA% ≥ 90%, ativação 24 h ≥ 70%) |
-| **3. Lançamento aberto** | Fase 2 | Aquisição recorrente e previsível | Webinars e *evergreen*; afiliados; APEX Pass; WhatsApp; comunidade | **G2** (LTV/CAC ≥ 3 em um canal; churn do Pass) |
+| **0. Validação** | Fase 0 (6 semanas) | **Provar que empresas e criadores pagam** (H-07, H-08) | 8–10 entrevistas por P4 e P10 (B-06); **pré-venda, carta de intenção ou piloto pago** (B-16); demonstração do ambiente white-label; lista de espera; parecer ECA Digital (B-03) e fiscal (B-10) | **G0** (Doc 17 §6) |
+| **1. Pré-lançamento** | Fase 1 | Construir com **clientes-piloto** | Contratar o piloto com 1–2 empresas e 3–5 criadores; conteúdo e SEO do próprio produto; *beta* do checkout com *split* | Pilotos ativos; fluxo estável |
+| **2. Primeira venda (convite)** | Fim do núcleo da Fase 1 (ver Doc 19 §2) | Validar o fluxo com compras reais | Abrir para a lista de espera e convidados dos clientes-piloto; **preço de fundador** (real, com data e quantidade); reembolso e NFS-e automáticos; coletar avaliações e NPS | **G1** (RA% ≥ 90%, ativação 24 h ≥ 70%) |
+| **3. Lançamento aberto** | Fase 2 | Aquisição recorrente e previsível | Webinars e *evergreen*; afiliados; ApeX Pass; WhatsApp; comunidade | **G2** (LTV/CAC ≥ 3 em um canal; churn do Pass) |
 | **4. Escala** | Fases 3–4 | Crescer com eficiência | Mídia paga com regras; B2B; marketplace de instrutores; parcerias | G3/G4 |
 
 ## 5. Canais
@@ -69,7 +81,7 @@ O [Doc 17](17-negocio-financeiro.md) mostrou que **produto de ticket baixo vendi
 ```text
 Gratuito           Entrada         Principal        Trilha / Programa     Recorrência      Empresas
 ─────────          ───────         ─────────        ────────────────      ───────────      ────────
-Webinar            Mini-curso      Curso            Trilha com            APEX Pass        Licenças B2B
+Webinar            Mini-curso      Curso            Trilha com            ApeX Pass        Licenças B2B
 Aula de amostra    E-book          (R$ 147–297)     certificado           (R$ 39,90/mês)   (por assento)
 Lead magnet        Workshop        + order bump     (R$ 397–997)          comunidade
                    (R$ 29–97)                                              + descontos
@@ -77,13 +89,13 @@ Lead magnet        Workshop        + order bump     (R$ 397–997)          comu
 
 Detalhes e racional no [Doc 17](17-negocio-financeiro.md) §2.3. **Preço de fundador** na primeira venda (limitado por data/quantidade **reais**), sem escassez falsa.
 
-## 7. Programa de instrutores e afiliados
+## 7. Programa de criadores, empresas e afiliados
 
-| Elemento | Instrutores | Afiliados |
+| Elemento | Criadores (e instrutores) | Afiliados |
 |---|---|---|
 | **Proposta** | Estúdio de criação com IA, venda automática, repasse previsível, painel | Links, cupons, materiais aprovados, comissão transparente |
 | **Seleção** | Curadoria (credenciais, qualidade de amostra, ausência de profissão regulamentada) | Aprovação manual no início; termos |
-| **Contrato** | Licença/cessão, repasse, KYC/KYB (Doc 16 L-08) | Termos de afiliados (L-09) |
+| **Contrato** | **Contrato do criador** (L-08): licença/cessão, repasse, KYC/KYB, **responsabilidade por conteúdo e venda a menores**; **contrato de licença + DPA** para empresas (L-18) | Termos de afiliados (L-09) |
 | **Remuneração** | % de repasse definido no contrato; pagamento após garantia | % de comissão por produto; pagamento após garantia |
 | **Onboarding** | Assistente em etapas; primeiro produto com Studio | Kit do afiliado; painel |
 | **Qualidade** | Revisão pedagógica; Guardião; métricas de curso | Antifraude; revisão de peças |
@@ -111,7 +123,7 @@ Detalhes e racional no [Doc 17](17-negocio-financeiro.md) §2.3. **Preço de fun
 
 | Estágio | Métricas-chave | Referência |
 |---|---|---|
-| Validação (G0) | CPL, comparecimento, conversão do evento, CAC vs. contribuição | Doc 17 §6 |
+| Validação (G0) | Entrevistas feitas, cartas de intenção, **pré-vendas e pilotos pagos** (empresas e criadores), preço aceito, objeções sobre as cláusulas de menores | Doc 17 §6 |
 | Primeira venda (G1) | RA% (receita automatizada), ativação 24 h, reembolso, NFS-e, CSAT | Doc 04 §2 |
 | Crescimento (G2) | LTV/CAC por canal, churn do Pass, taxa de recuperação, NPS | Doc 09 §12 |
 | Escala (G3–G4) | % tickets por IA, B2B (MRR), instrutores ativos, take rate | Doc 10 §11 |
@@ -127,7 +139,9 @@ Detalhes e racional no [Doc 17](17-negocio-financeiro.md) §2.3. **Preço de fun
 
 | Risco | Mitigação |
 |---|---|
-| Marca com colisão (APEX) | Busca no INPI antes de investir (B-02) |
+| Marca com colisão (ApeX, marca única) | Busca no INPI antes de investir (B-02) |
+| **Clientes não pagam** (empresas e criadores) | Fase 0 com portão G0; orçamento só para a Fase 0; nenhuma contratação da equipe-núcleo antes do G0 |
+| **Responsabilização por venda a menores** | Parecer B-03 antes da primeira venda; contrato do criador; conta de responsável; Guardião |
 | Reputação por reembolso difícil | Reembolso de 7 dias automático; resposta em prazo a reclamações |
 | *Chargeback* alto | Antifraude, evidências automáticas, descrição clara na fatura |
 | Políticas de anúncios e de plataformas (Meta/Google) | Guardião de peças; evitar alegações de renda/resultado |

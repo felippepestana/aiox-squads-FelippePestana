@@ -1,6 +1,7 @@
 # 12 — Modelo de Dados
 
-> **APEX Plataforma de Cursos Livres** · Documento 12 · v1.0 · 21/10/2026 · Status: **Rascunho técnico, DDL validado**
+> **ApeX Plataforma de Cursos Livres** · Documento 12 · v1.2 · 30/12/2026 (v1.0: 21/10/2026) · Status: **Rascunho técnico, DDL validado (v1.0)**
+> ⚠️ **As decisões de 28–30/12/2026 (white-label na Fase 1, menores com responsável, *split*) exigem tabelas que o DDL validado ainda não tem** — ver §9. O DDL de `sql/001_schema.sql` continua sendo o da v1.0 e **não foi alterado nem reexecutado com novas tabelas**.
 > Arquivos: [`sql/001_schema.sql`](sql/001_schema.sql) · [`sql/002_ai_vector.sql`](sql/002_ai_vector.sql) · [`sql/verify_001.sql`](sql/verify_001.sql) · [`scripts/verify-schema.sh`](scripts/verify-schema.sh)
 > Convenção do projeto: **identificadores e comentários de código em inglês**; esta documentação em português.
 
@@ -251,11 +252,18 @@ Catálogo completo no [Doc 13](13-api-e-eventos.md) §6. Convenção: `<agregado
 | Regras fiscais por produto/município e retenções | Dependem das definições do contador (Q-04) |
 | Catálogo de permissões e política ABAC | Fase 3 |
 | Modelos de mensagens/*templates* e preferências de canal por usuário | Fase 2 |
-| Conteúdo multilíngue (tradução de produtos/aulas) | Fase 4 |
-| SCORM/xAPI, *proctoring* | Fase 3–4 |
+| Conteúdo multilíngue (tradução de produtos/aulas): execução | Fase 4 |
+| SCORM/xAPI **exportação** (RF-LMS-041) | Fase 2; *proctoring* e importação: Fase 3–4 |
 | Faturamento B2B (propostas, assentos, faturas) | Fase 3 |
 | Políticas de SLA configuráveis (hoje `sla_due_at` calculado pela aplicação) | Fase 2 |
 | Unidades organizacionais dentro de um tenant (multi-marca) | Fase 4 |
+| **Domínios personalizados por tenant** (`platform.tenant_domains`: host, verificação DNS, certificado) | **Fase 1** (RF-PLT-009; decisão Q-01). **Ainda não está em `001_schema.sql`** |
+| **Planos, licença e cobrança do tenant** (`platform.plans`, `platform.tenant_licenses`, medição de uso e cotas) | **Fase 1** (RF-PLT-010, 021). **Ainda não está em `001_schema.sql`** |
+| **Marca e tema por tenant** (hoje em `platform.tenants.settings` JSONB; avaliar tabela própria com versionamento e validação de contraste) | **Fase 1** (RF-PLT-009) |
+| **Evidência de consentimento parental e autorização de compra por responsável** (`iam.guardianships` já liga responsável e menor; faltam método de verificação, prova e vínculo com `commerce.orders`) | **Fase 1** (RF-IAM-015, 023; RF-PAY-047). Parcial |
+| **Faixa etária por produto** (`catalog.products`) | **Fase 1** (RF-CAT-027) |
+| Subcontas de recebimento e regra de *split* por produto (`commerce.payout_accounts` existe; regra de divisão e vínculo com o provedor a detalhar após a escolha do fornecedor) | **Fase 1** (RF-PAY-041…043). Parcial |
+| Tradução por campo de produtos e preços por moeda | Estrutura na Fase 1 (RF-CAT-025); conteúdo multilíngue na Fase 4 |
 
 ## 10. Migrações
 

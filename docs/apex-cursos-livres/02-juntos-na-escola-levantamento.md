@@ -1,6 +1,6 @@
 # 02 — Levantamento do Site de Referência (`juntosnaescola.com.br`)
 
-> **APEX Plataforma de Cursos Livres** · Documento 02 · v1.1 · 15/12/2026 (v1.0: 21/10/2026)
+> **ApeX Plataforma de Cursos Livres** · Documento 02 · v1.2 · 30/12/2026 (v1.1: 15/12/2026; v1.0: 21/10/2026) — **decisões do patrocinador de 28–30/12/2026 aplicadas à matriz (§5, §10, §11); o levantamento em si não mudou e a vitrine do tenant continua não observada**
 > **Status: 🟡 ANÁLISE PARCIAL.** O domínio passou a ser acessível e foi levantado em modo somente leitura. **O que ele serve é o aplicativo de um fornecedor de SaaS white-label — não uma vitrine de cursos.** A vitrine, o catálogo, os preços e os textos legais do tenant *Juntos na Escola* **não foram observados**. Quase tudo abaixo é **alegação de marketing do fornecedor, não verificada**.
 
 ## 1. Resumo
@@ -10,7 +10,7 @@
 | O site foi acessado? | **Sim**, em 15/12/2026, após liberar os dois hosts do domínio na rede do ambiente (v1.0 registrou o bloqueio de 21/10/2026). |
 | O que `juntosnaescola.com.br` serve? | O app **“Franquia SaaS — Ecossistema White Label para criar sua plataforma EAD”**: `/` redireciona para o login do console de administração de plataformas; há páginas comerciais (`/vendas`, `/promocional`, `/apresentacao`, `/comercial`) e um login “SaaS Hub” (`/auth`). *Canonical*, `robots.txt` e `sitemap.xml` apontam para o domínio do fornecedor. |
 | Então “Juntos na Escola” é o quê? | **Hipótese (não verificada):** um *tenant* (ou domínio apontado) de uma plataforma white-label. O que foi lido **não** descreve o catálogo, o público, os preços ou as regras desse tenant. |
-| O que isso muda para a APEX? | (i) o benchmark ganha um **concorrente/inspiração white-label com IA e CRM** (Doc 01 §2.12); (ii) a pergunta **Q-01** (operação própria × marketplace × white-label) fica **concreta**; (iii) surgem **candidatos a requisitos** (§5) e **alegações a não reproduzir** (§6). Nenhum requisito foi alterado automaticamente. |
+| O que isso muda para a ApeX? | (i) o benchmark ganha um **concorrente/inspiração white-label com IA e CRM** (Doc 01 §2.12); (ii) a pergunta **Q-01** (operação própria × marketplace × white-label) fica **concreta**; (iii) surgem **candidatos a requisitos** (§5) e **alegações a não reproduzir** (§6). Nenhum requisito foi alterado automaticamente. |
 | O que ainda falta? | Ver a **vitrine real** do tenant (cursos, preços, checkout, certificado, termos). Ver §8. |
 
 **Nível de evidência usado neste documento** (por item): ✅ **observado** diretamente (página renderizada, captura de tela ou arquivo público) · 🟡 **declarado** em texto de marketing, **não verificado** · ⬜ **não observado** · ❓ **inconclusivo** · ➖ ausente (observado).
@@ -58,21 +58,21 @@ Contagem do checklist (§7, 76 itens): ✅ 15 · ❓ 4 · ⬜ 24 · 🟡 33.
 | Marketing e vendas | Construtor de páginas *drag-and-drop*, quiz de captação com recomendação por IA, funis prontos, criação de campanhas Meta/Google, cópias e artes para redes, CRM com *lead scoring* por IA e *pipelines*, captura de leads de anúncios, Hub WhatsApp multi-instância com transferência a humano |
 | Operação e dados | Painéis MRR/ARR/*churn*/LTV, relatórios financeiros, API (80+ endpoints), *webhooks*, backups, auditoria, “LGPD compliant” |
 
-## 5. Matriz de rastreabilidade: declarado × APEX
+## 5. Matriz de rastreabilidade: declarado × ApeX
 
-Decisão: **Coberto** (já há RF) · **Lacuna** (sem RF; *candidato* — **não** foi criado RF nem contados em 357) · **Avaliar** (depende de decisão/parecer) · **Evitar** · **Fora de escopo**.
+Decisão: **Coberto** (já há RF) · **Lacuna** (era candidato sem RF; **os candidatos 5, 6, 7, 9 e 18 foram decididos em 28–30/12/2026 e viraram RF** — a marcação original foi mantida na coluna "Cobertura" e a decisão está na coluna "Decisão"; contagem atual: **370 RFs** no Doc 05) · **Avaliar** (depende de decisão/parecer) · **Evitar** · **Fora de escopo**.
 
-| # | Declarado pelo fornecedor | Cobertura atual na APEX | Decisão |
+| # | Declarado pelo fornecedor | Cobertura atual na ApeX | Decisão |
 |---|---|---|---|
-| 1 | Geração de curso por IA | RF-AIX-020 (APEX Studio) | Coberto — **superar** com o Guardião (ADR-016) |
+| 1 | Geração de curso por IA | RF-AIX-020 (ApeX Studio) | Coberto — **superar** com o Guardião (ADR-016) |
 | 2 | Tutor de IA com RAG | RF-AIX-016, RF-AIX-017, RF-LMS-020 | Coberto |
 | 3 | Certificado com QR e validação pública | RF-LMS-015, RF-LMS-016 | Coberto |
 | 4 | Leitor de e-book (EPUB), anotações, progresso | RF-MED-011 | Coberto |
-| 5 | **Audiobook** (velocidade, capítulos, *timer*) | Só modo áudio (RF-MED-010); audiobook é “formato candidato pós-Fase 4” (Doc 07) | **Lacuna** — candidato a RF (*Could*) |
-| 6 | **Exportação SCORM 1.2/2004** de cursos próprios | RF-LMS-032 cobre só **importação** (*Could*, Fase 4) | **Lacuna** — candidato (*Could*) |
-| 7 | **Embed (iframe) e link público de curso** com *token* e controle de acesso | Sem RF | **Lacuna** — candidato (*Could*) |
+| 5 | **Audiobook** (velocidade, capítulos, *timer*) | Só modo áudio (RF-MED-010); audiobook era “formato candidato pós-Fase 4” (Doc 07) | **Decidido (Q-07): entra** — **RF-MED-021** (*Could*, Fase 4; a decisão disse “Fase 3 ou 4”) |
+| 6 | **Exportação SCORM 1.2/2004** de cursos próprios | RF-LMS-032 cobre só **importação** (*Could*, Fase 4) | **Decidido (Q-07): entra** — **RF-LMS-041** (*Should*, Fase 2) |
+| 7 | **Embed (iframe) e link público de curso** com *token* e controle de acesso | Sem RF | **Decidido (Q-07): entra** — **RF-CAT-026** (*Should*, Fase 1) |
 | 8 | Gamificação (XP, níveis, *badges*, *streaks*, ranking) | RF-ENG-004, 005, 006 | Coberto (menores: Doc 16) |
-| 9 | **Jogos educacionais gerados por IA** (12+ tipos) | Sem RF | **Lacuna** — avaliar após Fase 3; menores exigem ECA Digital |
+| 9 | **Jogos educacionais gerados por IA** (12+ tipos) | Sem RF | **Decidido (Q-07): entra** — **RF-AIX-043** (*Could*, Fase 4); desligados para menores (RF-AIX-042, ECA Digital) |
 | 10 | Comunidade: posts, enquetes, DMs | RF-ENG-001, 002, 009, 016 | Coberto; *stories* temporários: **Fora de escopo** |
 | 11 | Cupons, *order bump*, *upsell* | RF-PAY-007, RF-PAY-008, RF-CAT-020 | Coberto |
 | 12 | Recorrência PIX/cartão/boleto com *retry* | RF-PAY-031, RF-PAY-032, RF-PAY-019 | Coberto |
@@ -81,7 +81,7 @@ Decisão: **Coberto** (já há RF) · **Lacuna** (sem RF; *candidato* — **não
 | 15 | Quiz de captação com recomendação | RF-MKT-004 (funis) e quiz de qualificação (Doc 09 §2) | Coberto — recomendação por IA a detalhar |
 | 16 | Construtor de páginas, funis e formulários | RF-MKT-001, RF-MKT-004 | Coberto |
 | 17 | Campanhas Meta/Google, captura de leads | RF-MKT-015, RF-MKT-016 | Coberto (execução sob aprovação) |
-| 18 | **Feeds XML de catálogo** (Google, Meta, TikTok, Pinterest) | Só conversões/CAPI (RF-MKT-015) e `sitemap` (RF-CAT-012) | **Lacuna** — candidato (*Could*) |
+| 18 | **Feeds XML de catálogo** (Google, Meta, TikTok, Pinterest) | Só conversões/CAPI (RF-MKT-015) e `sitemap` (RF-CAT-012) | **Decidido (Q-07): entra** — **RF-MKT-026** (*Should*, Fase 2) |
 | 19 | CRM: *lead scoring*, *pipelines*, caixa omnichannel | RF-CRM-005, 007, 010, 011 | Coberto |
 | 20 | WhatsApp multi-instância com transferência a humano e SLA | RF-MKT-008, RF-CRM-008, 010, RF-AIX-028 | Coberto (multi-número a confirmar em ADR) |
 | 21 | Construtor visual de fluxos | RF-OPS-005 | Coberto |
@@ -90,24 +90,24 @@ Decisão: **Coberto** (já há RF) · **Lacuna** (sem RF; *candidato* — **não
 | 24 | PWA com *push* e offline; apps nativos | RF-PLT-016; RF-PLT-017 (*Could*, Fase 3) | Coberto |
 | 25 | API pública, *webhooks*, OpenAPI | `api/openapi.yaml`, Doc 13, C-18 (Doc 01) | Coberto (API pública na Fase 4) |
 | 26 | Créditos de IA e cobrança por uso | RF-AIX-013 | Coberto |
-| 27 | Multi-tenant white-label, polos/franquias, repasses | ADR-001 (white-label/marketplace na Fase 4); RF-MKT-011 (comissões) | **Avaliar** — depende de **Q-01** |
+| 27 | Multi-tenant white-label, polos/franquias, repasses | ADR-001 (**white-label na Fase 1**, decidido em Q-01); RF-PLT-009, 010, 019…021; RF-PAY-040…043; RF-MKT-011 (comissões) | **Decidido (Q-01): entra na Fase 1** (polos/franquias de escolas ficam fora: Q-03) |
 | 28 | Códigos corporativos em lote | RF-CAT-005 (ofertas/lote) e licenças corporativas (RF-CAT-001) | Coberto em parte — confirmar “código em lote” |
 | 29 | Resumos de obras de terceiros (“biblioteca de resumos”) | Sem RF | **Fora de escopo** no lançamento: exige licença de direitos autorais |
 | 30 | SIE/iPED → “certificado reconhecido pelo MEC” | Guardião barra a alegação (RF-CAT-021) | **Evitar** |
 | 31 | Cursos de Graduação, Pós, Mestrado/Doutorado, EJA “com autorização do MEC” | Fora do conceito de curso livre | **Evitar** |
 | 32 | Alegações comerciais (§6) | RF-CAT-021, RF-MKT-021; Doc 16 §3–4 | **Evitar** |
 
-## 6. Alegações observadas que a APEX não deve reproduzir
+## 6. Alegações observadas que a ApeX não deve reproduzir
 
 > **Não é parecer jurídico** — é uma lista para o revisor jurídico (Doc 16). Fonte: páginas públicas do fornecedor, 15/12/2026.
 
-| Alegação observada | Por que a APEX evita |
+| Alegação observada | Por que a ApeX evita |
 |---|---|
 | Cursos “superiores, técnicos e EJA com autorização do MEC”; “certificado reconhecido pelo MEC” (SIE/iPED) | O Guardião barra termos como “MBA”, “pós-graduação”, “diploma” e “reconhecido pelo MEC” em cursos livres (RF-CAT-021, ADR-016; LDB art. 42) |
 | “Líder absoluta”, “o ecossistema mais completo do mercado”, “fature alto desde o primeiro mês”, “receita em 30 dias” | Superlativos e promessa de resultado sem prova: risco de publicidade enganosa (CDC arts. 36–38; Doc 16 §4) e conflito com o Guardião (promessa de resultado) |
 | “Apenas 5 onboardings novos por mês” | Escassez não demonstrável: o Guardião barra escassez falsa |
-| Números de impacto e depoimentos “representativos”/“cases sob NDA” | Prova social sem lastro: a APEX só exibe avaliações de compradores verificados (RF-CAT-013) |
-| “Plataforma certificada · LGPD compliant” | Selo sem auditoria identificável; a APEX só afirma o que puder comprovar (Doc 16 §4) |
+| Números de impacto e depoimentos “representativos”/“cases sob NDA” | Prova social sem lastro: a ApeX só exibe avaliações de compradores verificados (RF-CAT-013) |
+| “Plataforma certificada · LGPD compliant” | Selo sem auditoria identificável; a ApeX só afirma o que puder comprovar (Doc 16 §4) |
 
 ## 7. Checklist de levantamento — estado em 15/12/2026
 
@@ -260,7 +260,7 @@ O domínio entrega o aplicativo do fornecedor; para ver o **tenant** é preciso 
 | **C — Colar texto** | Menu, títulos, lista de cursos, preços e textos legais (termos, privacidade, reembolso, certificado) | 10 min |
 | **D — Liberar o *host* do *backend* público do fornecedor** | Só se A–C não bastarem: permite que o catálogo e os planos carreguem na renderização. **Não recomendado antes de A–C** — pode não revelar o *tenant* e envolve um serviço de terceiro; requer nova aprovação de rede | 5 min |
 
-> ⚠️ **Limites da análise de concorrente:** usar **apenas informação pública** ou conta própria/autorizada; **não** burlar controles de acesso; **não** copiar textos, imagens, cursos ou identidade visual (Lei 9.610/1998; concorrência desleal); **não** registrar credenciais (inclusive as de demonstração do site); registrar **data, rota e método** de cada evidência. A APEX **se inspira em funcionalidade**, jamais **reproduz expressão**.
+> ⚠️ **Limites da análise de concorrente:** usar **apenas informação pública** ou conta própria/autorizada; **não** burlar controles de acesso; **não** copiar textos, imagens, cursos ou identidade visual (Lei 9.610/1998; concorrência desleal); **não** registrar credenciais (inclusive as de demonstração do site); registrar **data, rota e método** de cada evidência. A ApeX **se inspira em funcionalidade**, jamais **reproduz expressão**.
 
 ## 9. Ficha de achado (um por funcionalidade relevante)
 
@@ -271,7 +271,7 @@ Descrição neutra:    (o que o site faz, em linguagem própria — sem copiar t
 Evidência:           (rota + data/hora + método; arquivo bruto fora do repositório)
 Pontos fortes:
 Pontos fracos / lacunas:
-Requisito APEX relacionado: (ex.: RF-LMS-014)
+Requisito ApeX relacionado: (ex.: RF-LMS-014)
 Decisão:             [ ] Adotar  [ ] Superar  [ ] Evitar  [ ] Fora de escopo
 Justificativa:
 ```
@@ -283,7 +283,8 @@ Justificativa:
 - [x] Matriz de rastreabilidade preenchida (§5) — **falta revisão do PM**.
 - [ ] **Vitrine do tenant observada**, com ≥ 3 fluxos: (1) descoberta → cadastro, (2) catálogo → compra, (3) aula → avaliação → certificado (§8).
 - [ ] Textos legais do tenant (termos, privacidade, reembolso, claims de certificado) lidos e comparados com o Doc 16.
-- [ ] Decisão do PM sobre os **candidatos a RF** (§5, linhas 5, 6, 7, 9 e 18) e sobre **Q-01**.
+- [x] Decisão do patrocinador sobre os **candidatos a RF** (§5, linhas 5, 6, 7, 9 e 18) e sobre **Q-01** — comunicada em 30/12/2026 (fase de cada RF é **proposta da equipe de especificação** para os RFs de Q-07 e deve ser confirmada na ata, B-15).
+- [ ] **Endereço da vitrine real do Juntos na Escola** (continua em aberto; B-01).
 
 > Evidências brutas (HTML, JS, CSS e capturas) **não** foram adicionadas ao repositório: são conteúdo de terceiros. Este documento registra data, rota e método.
 
@@ -293,10 +294,10 @@ Justificativa:
 |---|---|
 | [00 Resumo](00-resumo-executivo.md) e [README](README.md) | Status do site: de “não analisado” para “parcialmente analisado”; limites e próximos passos |
 | [01 Benchmark](01-pesquisa-benchmark.md) | Nova §2.12 (perfil e lições); §0 e §5 atualizados |
-| [04 PRD](04-prd.md) | Q-01, Q-07 e R-12 atualizados (sem alterar requisitos) |
-| [16 Jurídico](16-juridico-compliance.md) | §9.3: alegações observadas que a APEX não reproduz |
+| [04 PRD](04-prd.md) | Q-01, Q-07 e R-12 atualizados; **v1.2 (30/12/2026): decisões Q-01…Q-09 registradas em §10, EP-17/EP-18, riscos R-13…R-15** |
+| [16 Jurídico](16-juridico-compliance.md) | §9.3: alegações observadas que a ApeX não reproduz |
 | [19 Roadmap](19-roadmap-backlog-equipe.md) | B-01 redefinida: faltam a vitrine do tenant e a decisão sobre candidatos a RF |
-| [05 RF](05-requisitos-funcionais.md), [07 Formatos](07-catalogo-formatos-produto.md), [14 UX](14-ux-jornadas-telas.md) | **Sem alteração**: aguardam a vitrine real e a decisão do PM sobre os candidatos |
+| [05 RF](05-requisitos-funcionais.md), [07 Formatos](07-catalogo-formatos-produto.md), [14 UX](14-ux-jornadas-telas.md) | **v1.2 (30/12/2026)**: os candidatos decididos viraram RF (Doc 05: 357 → **370**); a vitrine real continua pendente |
 
 ## 12. Impacto no cronograma
 

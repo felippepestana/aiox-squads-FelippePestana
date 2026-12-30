@@ -1,8 +1,8 @@
 # 14 — UX: Jornadas, Arquitetura de Informação e Telas
 
-> **APEX Plataforma de Cursos Livres** · Documento 14 · v1.0 · 21/10/2026 · Status: **Rascunho para validação com usuários**
+> **ApeX Plataforma de Cursos Livres** · Documento 14 · v1.0 · 21/10/2026 · Status: **Rascunho para validação com usuários**
 > Identidade e componentes: [Doc 15](15-identidade-visual-apex.md) · Requisitos: [Doc 05](05-requisitos-funcionais.md) · Jurídico: [Doc 16](16-juridico-compliance.md)
-> Personas (P1–P9) estão no [Doc 03](03-visao-produto-estrategia.md) §4 e são **hipóteses a validar**.
+> Personas (P1–P11) estão no [Doc 03](03-visao-produto-estrategia.md) §4 e são **hipóteses a validar**.
 
 ## 1. Princípios de UX
 
@@ -24,7 +24,7 @@
 flowchart TD
   H[Início] --> C[Catálogo]
   H --> E[Eventos ao vivo]
-  H --> P[APEX Pass]
+  H --> P[ApeX Pass]
   H --> B[Blog e guias]
   H --> EM[Para empresas]
   H --> SO[Sobre e ajuda]
@@ -62,7 +62,7 @@ flowchart TD
 | **Instrutor** | Instrutor, coprodutor | Visão geral · Meus produtos · Studio (IA) · Alunos e dúvidas · Vendas e repasses · Avaliações |
 | **Admin** | Operações, financeiro, conteúdo, suporte | Início/aprovações · Catálogo · Alunos · Pedidos · Financeiro · Marketing · Eventos · CRM · Suporte · Instrutores · Conteúdo · IA · Compliance · Configurações |
 | **Afiliado** | Afiliados | Links e cupons · Desempenho · Comissões e pagamentos · Materiais |
-| **Responsável** *(Fase 3)* | Responsável legal | Menores vinculados · Autorizações · Progresso · Privacidade |
+| **Responsável** *(Fase 1, Q-02)* | Responsável legal | Menores vinculados · Autorizações de compra · Progresso · Privacidade e revogação |
 
 ## 3. Jornadas principais
 
@@ -119,7 +119,7 @@ sequenceDiagram
     autonumber
     actor A as Aluno
     participant P as Player da aula
-    participant T as APEX Tutor
+    participant T as ApeX Tutor
     participant H as Equipe
     A->>P: assiste a aula 3
     A->>T: "Não entendi a diferença entre X e Y" (botão de IA ao lado do vídeo)
@@ -200,7 +200,7 @@ flowchart LR
 |---|---|---|---|
 | S-INS-01 | Visão geral do instrutor | RF-OPS-026 | 2 |
 | S-INS-02 | Editor de curso (módulos, aulas, quizzes) | RF-LMS-001…009 | 1 |
-| S-INS-03 | APEX Studio | RF-AIX-020…023 | 2 |
+| S-INS-03 | ApeX Studio | RF-AIX-020…023 | 2 |
 | S-INS-04 | Resultado do Guardião e pedido de publicação | RF-CAT-021 | 1 |
 | S-INS-05 | Alunos, dúvidas e desempenho do curso | RF-LMS-029 | 2 |
 | S-INS-06 | Vendas e repasses | RF-PAY-043 | 2 |
@@ -226,7 +226,7 @@ flowchart LR
 
 ```text
 ┌──────────────────────────────────────────────────────────────────────┐
-│ APEX   Catálogo  Eventos  APEX Pass  Para empresas     🔎   Entrar    │
+│ ApeX   Catálogo  Eventos  ApeX Pass  Para empresas     🔎   Entrar    │
 ├──────────────────────────────────────────────────────────────────────┤
 │ Cursos › Escritório › Excel                                           │
 │                                                                       │
@@ -299,7 +299,7 @@ flowchart LR
 │                                            │ ▾ Módulo 2  ✓✓● ○ ○      │
 ├────────────────────────────────────────────┤    ● Aula 3 (agora)      │
 │ Resumo · Materiais · Comentários · Notas   ├─────────────────────────┤
-│                                            │ APEX Tutor  [IA]         │
+│                                            │ ApeX Tutor  [IA]         │
 │ [ Marcar como concluída ]  [ Próxima ▶ ]   │ Pergunte sobre esta aula │
 │                                            │ [___________________] ➤  │
 │                                            │ ↳ citação: Aula 3 · 12:40│
@@ -327,7 +327,7 @@ flowchart LR
 
 ```text
 ┌─────────────────────────────────────────────────────────────────────┐
-│ APEX Studio · Excel para Rotinas Administrativas       Créditos: 420 │
+│ ApeX Studio · Excel para Rotinas Administrativas       Créditos: 420 │
 ├───────────────┬─────────────────────────────────────────────────────┤
 │ 1 Briefing ✓  │ Objetivos de aprendizagem (sugeridos)                │
 │ 2 Objetivos ● │  1. Criar planilhas com fórmulas básicas   [editar]  │
@@ -346,7 +346,7 @@ flowchart LR
 
 ```text
 ┌────────────────────────────────────────────┐
-│  APEX · Verificação de certificado         │
+│  ApeX · Verificação de certificado         │
 │  Código [ APX-2026-0001-XXXX ] [Verificar] │
 │                                            │
 │  ✓ CERTIFICADO VÁLIDO                      │
@@ -399,7 +399,7 @@ flowchart LR
 | Sem símbolos de governo, sem "MBA/pós/técnico/reconhecido pelo MEC" | Todas as peças (Guardião) |
 | Escassez e contagem regressiva só quando reais | Páginas de venda e eventos |
 | Webinar gravado rotulado como gravação | Sala ao vivo |
-| Declaração de maioridade e, quando houver, fluxo de responsável | Cadastro |
+| Verificação de idade (além da autodeclaração) e fluxo de conta de responsável para menores | Cadastro e compra |
 | Acesso ao "meus dados" (exportar/excluir) | Perfil e privacidade |
 | Declaração de acessibilidade e canal de feedback | Rodapé |
 

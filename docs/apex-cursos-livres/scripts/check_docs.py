@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Consistency checks for the APEX documentation set (no third-party dependencies).
+"""Consistency checks for the ApeX documentation set (no third-party dependencies).
 
 Checks:
   1. Relative links between files resolve.

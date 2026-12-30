@@ -1,8 +1,8 @@
 openapi: 3.1.0
 info:
-  title: APEX Plataforma de Cursos Livres - API (draft v0.1)
+  title: ApeX Plataforma de Cursos Livres - API (draft v0.1)
   version: 0.1.0
-  summary: Reference contract for the public/BFF API of the APEX platform.
+  summary: Reference contract for the public/BFF API of the ApeX platform.
   description: |
     Draft contract used to align web, mobile, partners and automation. It covers the
     Phase 1-2 surface (identity, catalog, checkout, learning, certificates, live events,
@@ -1580,7 +1580,7 @@ components:
           enum: [pix, card, boleto]
         card:
           type: object
-          description: Token produced by the PSP hosted fields. Raw card data never reaches APEX.
+          description: Token produced by the PSP hosted fields. Raw card data never reaches ApeX.
           required: [token]
           properties:
             token:

@@ -1,12 +1,12 @@
 # 09 — Marketing, Vendas e Captação (Motor de Crescimento e Venda Automática)
 
-> **APEX Plataforma de Cursos Livres** · Documento 09 · v1.0 · 21/10/2026 · Status: **Rascunho para validação**
+> **ApeX Plataforma de Cursos Livres** · Documento 09 · v1.0 · 21/10/2026 · Status: **Rascunho para validação**
 > Requisitos: RF-MKT, RF-CRM, RF-PAY, RF-LIV no [Doc 05](05-requisitos-funcionais.md) · Agentes: [Doc 08](08-ia-arquitetura-e-agentes.md) · Jurídico: [Doc 16](16-juridico-compliance.md).
 > **Aviso:** cadências, limiares e metas abaixo são **hipóteses de partida para testar**, não resultados conhecidos.
 
 ## 1. Conceito: "venda automática" responsável
 
-*Venda automática* na APEX significa que **um estranho pode virar aluno pagante sem intervenção humana** — da descoberta ao acesso e à nota fiscal — com humanos apenas em exceções e em vendas complexas (B2B). Isso exige:
+*Venda automática* na ApeX significa que **um estranho pode virar aluno pagante sem intervenção humana** — da descoberta ao acesso e à nota fiscal — com humanos apenas em exceções e em vendas complexas (B2B). Isso exige:
 
 1. **Captura** em múltiplas portas (páginas, quiz, eventos, conteúdo gratuito, afiliados).
 2. **Dado único** (CRM = LMS = checkout) para personalizar e medir.
@@ -50,7 +50,7 @@ flowchart LR
     P1[Onboarding]
     P2[Primeira vitória]
     P3[Avaliação / NPS]
-    P4[Upsell · APEX Pass]
+    P4[Upsell · ApeX Pass]
     P5[Indicação]
   end
   T --> C --> CRM --> N --> V --> P
@@ -76,7 +76,7 @@ flowchart LR
 | FN-04 | **Desafio de 5 dias** | Engajar e vender trilha/assinatura | Inscrição no desafio | Oferta no dia 4–5 | 2 |
 | FN-05 | **Lançamento** (semente / aberto) | Pico de receita em janela | Lista de espera | Pré-lançamento → carrinho aberto → fechamento (data real) | 2–3 |
 | FN-06 | **Aula experimental / trial** | Reduzir fricção de decisão | Página do produto | Experimentar → aprender → converter | 2 |
-| FN-07 | **APEX Pass (assinatura)** | Receita recorrente | Qualquer funil | Oferta de assinatura no pós-compra e no catálogo | 2 |
+| FN-07 | **ApeX Pass (assinatura)** | Receita recorrente | Qualquer funil | Oferta de assinatura no pós-compra e no catálogo | 2 |
 | FN-08 | **B2B consultivo** | Contratos com empresas | Inbound (LP B2B), outbound assistido | Diagnóstico → proposta → pilot | 3 |
 | FN-09 | **Reativação (win-back)** | Recuperar base inativa | Segmentos por inatividade | Oferta personalizada | 3 |
 | FN-10 | **Indicação e afiliados** | Aquisição de terceiros | Link/cupom | Comissão ou recompensa | 2 |
@@ -291,7 +291,7 @@ Painel único com visão por canal/campanha/afiliado/produto; alertas de anomali
 6. **Webinar gravado é rotulado**.
 7. **Comunicação só com consentimento** e respeitando "parar".
 8. **Publicidade identificada** (influenciadores, patrocinados).
-9. **Menores:** sem direcionamento de marketing a menores nas fases 1–2.
+9. **Menores:** os criadores podem **vender** a menores com conta de responsável (Q-02), mas **sem direcionamento de marketing, perfilamento ou publicidade a menores**; toda comunicação a menor passa pelo responsável.
 
 ## 14. Integrações necessárias
 

@@ -1,6 +1,6 @@
 # 16 — Jurídico e Compliance
 
-> **APEX Plataforma de Cursos Livres** · Documento 16 · v1.0 · 21/10/2026 · Status: **Rascunho técnico-jurídico para revisão de advogado, contador e DPO**
+> **ApeX Plataforma de Cursos Livres** · Documento 16 · v1.2 · 30/12/2026 (v1.0: 21/10/2026) · Status: **Rascunho técnico-jurídico para revisão de advogado, contador e DPO** — revisado pelas decisões de 28–30/12/2026 (Doc 04 §10)
 > **Este documento não é parecer jurídico.** Organiza obrigações, riscos e decisões para o produto. Toda conclusão deve ser **confirmada no texto vigente das normas** por profissional habilitado antes de ser aplicada.
 
 ## 0. Como ler: níveis de verificação
@@ -17,14 +17,16 @@
 
 | # | Conclusão operacional | Nível |
 |---|---|---|
-| 1 | A APEX oferece **cursos livres** (formação inicial e continuada de livre oferta). Certificado **não** confere grau acadêmico e **não** pode ser apresentado como equivalente a ensino regulamentado | ✅ (pareceres de conselhos) |
+| 1 | A ApeX oferece **cursos livres** (formação inicial e continuada de livre oferta). Certificado **não** confere grau acadêmico e **não** pode ser apresentado como equivalente a ensino regulamentado | ✅ (pareceres de conselhos) |
 | 2 | O novo marco do EaD (**Decreto 12.456/2025**) trata de **graduação por instituições de educação superior**; pelas fontes lidas, **não** disciplina cursos livres. Confirmar escopo | ✅ / 🟡 |
 | 3 | **Reembolso de 7 dias** (CDC art. 49) vale para compras online de cursos e e-books; a controvérsia é se o acesso ao conteúdo limita o direito. **Política recomendada: 7 dias incondicional**, mesmo com aulas assistidas | ✅ (norma) · ⬜ (jurisprudência) |
-| 4 | **ECA Digital (Lei 15.211/2025)** está em vigor desde **17/03/2026**, com alcance amplo a produtos digitais acessíveis a menores, e **não aceita autodeclaração como único método de verificação etária**. A decisão de "público 18+" (ADR-010) **precisa de parecer específico** | ✅ (fontes secundárias) |
+| 4 | **ECA Digital (Lei 15.211/2025)** está em vigor desde **17/03/2026**, com alcance amplo a produtos digitais acessíveis a menores, e **não aceita autodeclaração como único método de verificação etária**. **Decisão de 28–30/12/2026 (Q-02):** criadores podem **vender a menores já na Fase 1**, com conta de responsável e verificação além da autodeclaração (ADR-010 revisado). **O parecer B-03 continua necessário e deve preceder a primeira venda a menores** | ✅ (fontes secundárias) |
 | 5 | **LGPD**: consentimento granular e versionado, encarregado (DPO), ROPA, RIPD para IA e menores, atendimento ao titular, retenção por categoria | 🟡 |
 | 6 | **IA**: o **PL 2338/2023 ainda não é lei** (fontes divergem sobre o andamento). Política da Meta para IA no WhatsApp está em disputa no Brasil; manter agentes no escopo de **atendimento comercial/suporte** é seguro em qualquer cenário | ✅ |
 | 7 | **NFS-e padrão nacional** passa a ser obrigatória para optantes do Simples em **01/11/2026**; **IBS/CBS** no documento fiscal a partir de **01/01/2027** (Simples). Tratamento de cursos, e-books e assinaturas **a definir com contador** | ✅ (fontes secundárias) |
-| 8 | **Marca "APEX"**: risco de colisão **alto** (nome comum, uso em software, marca ApeX existente). **Busca no INPI pendente** | ⬜ |
+| 8 | **Marca "ApeX"** (marca única, Q-06): risco de colisão **alto** (nome comum, uso amplo em software). **Busca no INPI pendente**, agora como **marca única** | ⬜ |
+| 9 | **Plataforma white-label com criadores e menores** (Q-01, Q-02): a ApeX passa a ser **fornecedora do serviço** a empresas e criadores, que vendem a alunos (inclusive menores). **Quem responde por quê** (conteúdo, venda a menores, dados pessoais, defeitos do serviço) **precisa ser definido em contrato e confirmado por advogado** — é o ponto central do parecer B-03/B-17 | ⬜ |
+| 10 | **Split de pagamento**: usar provedor de pagamento **com divisão e subcontas** (Q-09) para a ApeX **não** operar o repasse por conta própria. **Confirmar com o provedor e com advogado/contador** que a estrutura não exige autorização do Banco Central para a ApeX | ⬜ |
 
 ## 2. Mapa de obrigações × produto
 
@@ -37,7 +39,9 @@
 | Publicidade | CDC arts. 36–38; CONAR | Guardião de publicidade; sem escassez falsa | RF-MKT-021, RF-AIX-024 | 🟡 |
 | Assinaturas e cancelamento | Sem lei geral federal identificada; Decreto 11.034/2022 (setorial); PL 4.983/2026 | Cancelar em ≤ 2 cliques, pelo mesmo canal | RF-PAY-033 | ✅ |
 | Proteção de dados | LGPD | Consentimento, DSAR, ROPA, RIPD, DPO | RF-IAM, RF-OPS-029…034 | 🟡 |
-| Dados de crianças/adolescentes | LGPD art. 14; Enunciado CD/ANPD 1/2023; ECA Digital | Público 18+, conta de responsável (Fase 3), design sem manipulação | RF-IAM-014, 015; RF-ENG-006 | ✅ |
+| Dados de crianças/adolescentes | LGPD art. 14; Enunciado CD/ANPD 1/2023; ECA Digital | **Menores com conta de responsável (Fase 1)**, verificação de idade além da autodeclaração, consentimento parental, faixa etária por produto, RIPD, design sem manipulação | RF-IAM-014, 015, 023; RF-CAT-027; RF-PAY-047; RF-AIX-042; RF-OPS-040; RF-ENG-006 | ✅ (norma) · ⬜ (método e escopo: parecer B-03) |
+| Papéis LGPD na plataforma white-label | LGPD (controlador, operador, encarregado) | Acordo de tratamento de dados com cada *tenant*; papéis por finalidade definidos no contrato (L-08, L-18) | RF-PLT-019; RF-OPS-025, 030, 034 | 🟡 |
+| Divisão de pagamento e repasse | Regulação de pagamentos (Banco Central); CDC; tributação | Provedor de pagamento **com *split* e subcontas**; ledger próprio para conciliação; NFS-e e tratamento fiscal do repasse a validar | RF-PAY-040…043; RF-OPS-025 | ⬜ |
 | Registros de acesso | Marco Civil da Internet (art. 15) | Guarda de logs por 6 meses | RF-OPS-032 | 🟡 |
 | Fiscal | NFS-e nacional; LC 214/2025 | Emissão automática, preparação IBS/CBS | RF-OPS-009…011 | ✅ / ⬜ |
 | IA | PL 2338/2023 (tramitando); LGPD art. 20 | Transparência, HITL, inventário de agentes | RF-AIX | ✅ / 🟡 |
@@ -108,15 +112,21 @@ Evitar cláusulas que **limitem indevidamente a responsabilidade**, **renunciem 
 - Em **18/03/2026** foram assinados **três decretos** de regulamentação (inclui vedação de **design manipulativo**), e a **ANPD** passou a ter perfil de **agência reguladora** (Lei 15.352/2026). Multas de **até R$ 50 milhões por infração** foram noticiadas.
 - **LGPD art. 14 e Enunciado CD/ANPD nº 1/2023:** o tratamento de dados de crianças e adolescentes pode se apoiar em bases legais dos arts. 7º e 11 (**não só consentimento**), sempre observado o **melhor interesse**, avaliado caso a caso.
 
-### 5.2 Implicações e decisão
+### 5.2 Implicações e decisão (revisado em 30/12/2026)
 
-| Ponto | Posição proposta |
-|---|---|
-| **Público-alvo** | **18+ no lançamento** (ADR-010) |
-| **Risco** | Declarar "18+" **pode não bastar** se o serviço for **provavelmente acessado por menores** (cursos de entrada, jovens de 16–17 anos). **Obter parecer** sobre: (a) se a APEX está no escopo do ECA Digital; (b) qual método de verificação etária é **proporcional** ao risco; (c) quando a conta de responsável passa a ser exigida |
-| **Fases** | F1: declaração de maioridade **+ sinais** (ex.: validação de CPF/data de nascimento, meio de pagamento) conforme parecer · F2–3: **conta de responsável** (RF-IAM-015) |
-| **Design** | Sem *loot boxes*, *streaks* e contagens de pressão para menores (**desligados por padrão**, RF-ENG-006); sem perfilamento comportamental nem publicidade direcionada a menores; sem interação autônoma de IA com menores (Doc 08 §12) |
-| **Dados** | Minimização; retenção reduzida; **RIPD obrigatório** antes de abrir a menores |
+> **Decisão Q-02 (28–30/12/2026):** criadores **podem vender a menores na Fase 1**. Entram **conta de responsável** e **verificação de idade além da autodeclaração**; o **contrato com o criador** define a responsabilidade dele por conteúdo, por venda a menores e a **divisão das obrigações de ECA Digital e LGPD**. EP-17 voltou a **obrigatório**; ADR-010 passou a "menores com conta de responsável". **O parecer B-03 continua** e é pré-condição da primeira venda a menores.
+
+| Ponto | Posição adotada na especificação | Estado |
+|---|---|---|
+| **Público-alvo** | **Menores e adultos desde a Fase 1** (antes: 18+) | Decidido (ADR-010); parecer B-03 pendente |
+| **Verificação de idade** | **Além da autodeclaração**: data de nascimento mais sinais verificáveis (CPF, meio de pagamento) e/ou provedor de verificação, em nível **proporcional ao risco**; método a escolher no spike S-12 após o parecer | RF-IAM-014; ⬜ método |
+| **Responsável legal** | Verificação de maioridade e vínculo; **consentimento parental** com prova; autorização por compra ou limite; painel de acompanhamento e revogação | RF-IAM-015, 023; RF-PAY-047 |
+| **Produto** | **Faixa etária por produto** declarada pelo criador e revisada pelo Guardião; venda a menor sem autorização é bloqueada | RF-CAT-027 |
+| **Responsabilidades** | **Contrato do criador** (L-08) e **contrato do tenant** (L-18): conteúdo, venda a menores, papéis LGPD (controlador/operador) e divisão das obrigações. A plataforma **pode ter responsabilidade própria** como fornecedora do serviço digital — **ponto central do parecer** | ⬜ advogado |
+| **Idade mínima** | **Não definida.** Decidir com o parecer (há conteúdos e dados que exigem tratamento distinto para crianças e adolescentes) | ⬜ B-03 |
+| **Design** | Sem *loot boxes*, *streaks* e contagens de pressão para menores (**desligados por padrão**, RF-ENG-006); sem perfilamento comportamental nem publicidade direcionada a menores | RF-ENG-006 |
+| **IA** | **Sem interação autônoma de IA com menores**: tutor com escopo restrito ao curso, sem perfilamento, retenção reduzida; sem agentes de venda/WhatsApp com menores; jogos por IA desligados para menores | RF-AIX-042, 043; Doc 08 §12 |
+| **Dados** | Minimização; retenção reduzida; **RIPD concluído antes da venda a menores** | RF-OPS-040 |
 
 ## 6. Proteção de dados (LGPD) 🟡
 
@@ -138,7 +148,7 @@ Evitar cláusulas que **limitem indevidamente a responsabilidade**, **renunciem 
 | Logs de acesso | Obrigação legal | 6 meses (Marco Civil) |
 | Contato comercial B2B | Legítimo interesse | |
 
-**Papéis:** a APEX é **controladora** dos dados de alunos e leads; PSP, emissor fiscal, provedores de vídeo/e-mail/WhatsApp e IA atuam como **operadores** (ou controladores independentes, no caso de PSP/bancos — classificar). Contrato com **DPA** (ou cláusulas equivalentes) para cada um (RF-OPS-034).
+**Papéis:** a ApeX é **controladora** dos dados de alunos e leads; PSP, emissor fiscal, provedores de vídeo/e-mail/WhatsApp e IA atuam como **operadores** (ou controladores independentes, no caso de PSP/bancos — classificar). Contrato com **DPA** (ou cláusulas equivalentes) para cada um (RF-OPS-034).
 
 ### 6.2 Obrigações a operacionalizar
 
@@ -170,7 +180,7 @@ Ver Doc 12 §6.3: manter o **mínimo necessário** quando houver fundamento lega
 ### 7.2 WhatsApp e agentes de IA
 
 - ✅ A Meta passou a **proibir, na API do WhatsApp Business, assistentes de IA de propósito geral** (vigência prevista em 15/01/2026), **mantendo permitido** o uso de IA para **atendimento ao cliente**. Após ordem do **CADE**, a regra foi **suspensa para números brasileiros (+55)**; a investigação segue aberta e **a situação pode mudar**.
-- **Decisão:** agentes no WhatsApp ficam **estritamente no escopo comercial/suporte da APEX**, com **opt-in**, janela de 24 h, "parar" e acesso a humano. É seguro em qualquer desfecho (RF-AIX-030).
+- **Decisão:** agentes no WhatsApp ficam **estritamente no escopo comercial/suporte da ApeX**, com **opt-in**, janela de 24 h, "parar" e acesso a humano. É seguro em qualquer desfecho (RF-AIX-030).
 
 ### 7.3 Direitos autorais, voz e imagem 🟡
 
@@ -194,10 +204,11 @@ Ver Doc 12 §6.3: manter o **mínimo necessário** quando houver fundamento lega
 
 ## 9. Marca, propriedade intelectual e acessibilidade
 
-### 9.1 Marca "APEX"
+### 9.1 Marca "ApeX" (marca única)
 
-- ⬜ **Busca de anterioridade no INPI** nas classes **9, 35, 41 e 42** (e correlatas), com análise de **colidência e risco de diluição**; "Apex" é palavra comum e há uso amplo em **software** e a marca **ApeX** já existente no projeto.
-- Decidir: **registrar** (marca nominativa + mista), **coexistência** com a marca existente, ou **alternativa de nome** (Q-06).
+- **Decisão Q-06 (28–30/12/2026):** a plataforma usa **a mesma marca ApeX** já existente no projeto (Doc 15), com a **grafia unificada "ApeX"**. A **coexistência** com uma marca separada deixa de ser opção; a alternativa de **mudar de nome** só volta à mesa se a busca apontar colidência.
+- ⬜ **Busca de anterioridade no INPI** nas classes **9, 35, 41 e 42** (e correlatas), feita **como marca única** (a ApeX do portal de RH e a plataforma de cursos), com análise de **colidência e risco de diluição**; "Apex" é palavra comum e há uso amplo em **software**.
+- Decidir após a busca: **registrar** (marca nominativa + mista) nas classes pertinentes, ou **alternativa de nome**.
 - Domínio, perfis em redes, e-mail corporativo: **não verificados**.
 
 ### 9.2 Acessibilidade ✅/🟡
@@ -208,7 +219,7 @@ Ver Doc 12 §6.3: manter o **mínimo necessário** quando houver fundamento lega
 
 Usar **apenas informação pública**; não burlar controles de acesso; **não copiar conteúdo, identidade visual ou cursos** (Lei 9.610/1998; concorrência desleal); **não registrar credenciais**, nem as de demonstração de terceiros. Ver Doc 02 §2 e §8.
 
-**Alegações observadas no material de um concorrente white-label** (Doc 02 §6, 15/12/2026; lista para o revisor, **não** é parecer): "autorização do MEC" e "certificado reconhecido" para cursos livres, categorias de graduação/pós/mestrado/EJA, superlativos ("líder absoluta"), promessa de resultado ("fature alto desde o primeiro mês"), escassez declarada e números/depoimentos sem fonte. A APEX **não reproduz** nenhuma delas: o Guardião (RF-CAT-021, RF-MKT-021) deve barrá-las, e esses *claims* devem entrar na lista de termos de teste T-CAT-02 ([Doc 20](20-qa-testes-aceite.md)).
+**Alegações observadas no material de um concorrente white-label** (Doc 02 §6, 15/12/2026; lista para o revisor, **não** é parecer): "autorização do MEC" e "certificado reconhecido" para cursos livres, categorias de graduação/pós/mestrado/EJA, superlativos ("líder absoluta"), promessa de resultado ("fature alto desde o primeiro mês"), escassez declarada e números/depoimentos sem fonte. A ApeX **não reproduz** nenhuma delas: o Guardião (RF-CAT-021, RF-MKT-021) deve barrá-las, e esses *claims* devem entrar na lista de termos de teste T-CAT-02 ([Doc 20](20-qa-testes-aceite.md)).
 
 ## 10. Documentos legais a produzir
 
@@ -221,26 +232,28 @@ Usar **apenas informação pública**; não burlar controles de acesso; **não c
 | L-05 | **Política de Cookies** e banner | Categorias; consentimento prévio | DPO | 1 |
 | L-06 | **Política de Uso de IA** | Transparência, limites, supervisão humana, dados, memória | Jurídico/DPO | 1 |
 | L-07 | **Política de Comunidade** | Conduta, moderação, denúncias, remoção | Jurídico | 2 |
-| L-08 | **Contrato de Instrutor** | Licença/cessão, repasse, KYC/KYB, exclusividade, IA, rescisão, propriedade de dados de alunos | Jurídico | 2 |
+| L-08 | **Contrato do Criador/Instrutor** | Licença/cessão, repasse e *split*, KYC/KYB, exclusividade, IA, rescisão, propriedade de dados de alunos; **responsabilidade por conteúdo, por venda a menores e pela divisão das obrigações de ECA Digital e LGPD** (Q-02) | Jurídico | 0–1 |
 | L-09 | **Termos de Afiliados e Coprodutores** | Comissões, atribuição, proibições (autocompra, *brand bidding*), pagamento após garantia, estorno | Jurídico | 2 |
 | L-10 | **Contrato B2B + DPA** | Papéis LGPD (controlador/operador), SLA, assentos, renovação | Jurídico | 3 |
 | L-11 | **DPAs com operadores** (PSP, vídeo, e-mail, WhatsApp, IA, nuvem) | Não treinamento, retenção, localização, subprocessadores | DPO | 0–1 |
 | L-12 | **Política de Segurança e Plano de Incidentes** | Papéis, prazos, comunicação | CTO/DPO | 1 |
 | L-13 | **Política de Retenção** | Tabela do Doc 12 §6.2 validada | DPO/Contador | 1 |
-| L-14 | **ROPA e RIPD** (IA; menores) | Modelos | DPO | 1–2 |
+| L-14 | **ROPA e RIPD** (IA; **menores — obrigatório antes da primeira venda a menores**) | Modelos | DPO | 1 |
 | L-15 | **Política de Certificados e Verificação** | Texto padrão, revogação, dados expostos | Jurídico | 1 |
 | L-16 | **Declaração de Acessibilidade** | Metas, canal | Produto | 1 |
 | L-17 | **Código de Conduta do Marketing** | Regras do Doc 09 §13; CONAR; influenciadores | Marketing/Jurídico | 2 |
+| L-18 | **Contrato de Licença (white-label) + DPA com o tenant** | Licença de software, planos e limites, inadimplência e bloqueio gradual, SLA, papéis LGPD (controlador/operador), subprocessadores, uso da marca, encerramento e portabilidade (Q-01) | Jurídico/DPO | 0–1 |
+| L-19 | **Termos de Responsável Legal e Consentimento Parental** | Vínculo, autorização de compra, consentimento por finalidade, revogação, exclusão dos dados do menor (Q-02) | Jurídico/DPO | 1 |
 
 ## 11. Matriz de riscos jurídicos (resumo)
 
 | ID | Risco | Prob. | Impacto | Mitigação | Responsável |
 |---|---|---|---|---|---|
 | RJ-01 | Alegação indevida de validade/equivalência de certificado | Média | Alto | Guardião L1–L4; texto padrão; revisão jurídica | Jurídico/Conteúdo |
-| RJ-02 | Acesso de menores sem verificação adequada (ECA Digital) | Média | Muito alto | Parecer; verificação proporcional; conta de responsável | Jurídico/DPO |
+| RJ-02 | **Venda a menores sem verificação adequada ou sem divisão clara de responsabilidades** (ECA Digital, LGPD) — risco **maior** desde Q-02 | **Média/Alta** | Muito alto | Parecer B-03 **antes** da primeira venda; verificação além da autodeclaração; conta de responsável; consentimento parental; faixa etária por produto; RIPD; contrato do criador (L-08) | Jurídico/DPO |
 | RJ-03 | Recusa de reembolso dentro de 7 dias | Média | Alto | 7 dias incondicional automático | Financeiro |
 | RJ-04 | Dados pessoais enviados a provedores de IA/nuvem sem base/transferência | Média | Alto | DPAs; no training; RIPD; redação de PII | DPO/CTO |
-| RJ-05 | Colisão de marca APEX | Média/Alta | Alto | Busca INPI antes de investir | Jurídico |
+| RJ-05 | Colisão da marca ApeX (marca única) | Média/Alta | Alto | Busca INPI como marca única antes de investir | Jurídico |
 | RJ-06 | Publicidade enganosa (escassez falsa, resultado) | Média | Alto | Guardião L6; política de integridade | Marketing |
 | RJ-07 | Mensagens sem opt-in (WhatsApp/e-mail) | Média | Médio/Alto | Consentimento por canal; bloqueio no envio | Growth |
 | RJ-08 | Direitos autorais de conteúdo de instrutores/IA | Média | Médio/Alto | Contrato; verificação de originalidade | Jurídico/Conteúdo |
@@ -248,6 +261,9 @@ Usar **apenas informação pública**; não burlar controles de acesso; **não c
 | RJ-10 | Vazamento de dados | Baixa/Média | Muito alto | RNF-SEC; incident response; seguro cibernético (avaliar) | CTO/DPO |
 | RJ-11 | Mudança regulatória (IA, ECA Digital, reforma tributária) | Alta | Médio | Monitor regulatório; arquitetura configurável | Jurídico |
 | RJ-12 | Responsabilidade por conteúdo de terceiros em comunidade | Média | Médio | Política, denúncia, remoção, revisão do entendimento do STF | Jurídico |
+| RJ-13 | **Responsabilidade da ApeX por conteúdo e vendas de criadores e tenants** (CDC, direitos autorais, ECA Digital) | Média | Alto | Contratos L-08 e L-18; KYC/KYB; Guardião; remoção e suspensão por *tenant*; parecer B-17 | Jurídico |
+| RJ-14 | **Enquadramento do *split*** (a ApeX ser tratada como instituição de pagamento ou subadquirente) | Baixa/Média ⬜ | Alto | Provedor com *split* e subcontas; parecer jurídico e contábil antes de operar | Jurídico/Financeiro |
+| RJ-15 | **Papéis LGPD indefinidos** entre ApeX, *tenant* e criador | Média | Alto | DPA com o *tenant*; definição por finalidade no contrato do criador; ROPA por *tenant* | DPO |
 
 ## 12. Fontes consultadas nesta pesquisa
 

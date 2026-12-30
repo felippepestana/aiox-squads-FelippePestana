@@ -1,6 +1,6 @@
 # 03 — Visão de Produto e Estratégia
 
-> **APEX Plataforma de Cursos Livres** · Documento 03 · v1.0 · 21/10/2026 · Status: **Rascunho para validação**
+> **ApeX Plataforma de Cursos Livres** · Documento 03 · v1.2 · 30/12/2026 (v1.0: 21/10/2026) · Status: **Rascunho para validação** — revisado pelas decisões de 28–30/12/2026 (Doc 04 §10)
 
 ## 1. Visão, missão e promessa
 
@@ -9,15 +9,16 @@
 | **Visão** | Ser a plataforma brasileira de referência em educação livre, onde qualquer pessoa chega ao seu **ápice** profissional e qualquer especialista transforma conhecimento em negócio — com a operação rodando em piloto automático inteligente. |
 | **Missão** | Entregar aprendizagem de qualidade, vender com ética e operar com o mínimo de esforço humano, usando IA como colega de equipe em cada etapa. |
 | **Promessa ao aluno** | *Aprenda no seu ritmo, com um tutor que nunca dorme, e tenha provas reais do que aprendeu.* |
-| **Promessa ao instrutor/parceiro** | *Você ensina; a APEX cria, vende, cobra, emite nota, atende e repassa.* |
+| **Promessa ao instrutor/parceiro** | *Você ensina; a ApeX cria, vende, cobra, emite nota, atende e repassa.* |
+| **Promessa ao cliente (empresa ou criador)** | *Você ensina e vende com a sua marca, no seu domínio; a ApeX opera a plataforma, a cobrança e a conformidade.* |
 | **Promessa ao operador** | *Cada tarefa repetitiva é um fluxo automatizado, auditável e com aprovação quando necessário.* |
 | **Tagline sugerida** | **"Seu ápice começa aqui."** (alternativas: "Aprender no seu ápice." · "O próximo nível do conhecimento.") |
 
-## 2. Os cinco pilares (como a APEX se diferencia)
+## 2. Os cinco pilares (como a ApeX se diferencia)
 
 ```mermaid
 mindmap
-  root((APEX))
+  root((ApeX))
     Ensina
       Todos os formatos
       Tutor IA socrático
@@ -51,13 +52,13 @@ mindmap
 
 ## 3. Modelo de negócio (hipótese inicial)
 
-> Decisão registrada como **ADR-001**: operação própria com arquitetura **multi-tenant-ready**; marketplace e white-label só após validar o núcleo. **Premissa a validar com o patrocinador.**
+> **Decidido em 28–30/12/2026 (Q-01, Q-03; ADR-001):** a plataforma é **licenciada como white-label já na Fase 1**. Os **primeiros clientes são empresas e criadores de conteúdo, juntos**; **escolas ficam de fora por ora**. O **marketplace aberto** segue na Fase 4. **Se esses clientes pagam — e quanto — é a hipótese central da Fase 0** (H-07, H-08); o modelo de cobrança (licença × comissão) está em aberto (Q-10, Q-04).
 
 ### 3.1 Canvas simplificado
 
 | Bloco | Descrição |
 |---|---|
-| **Segmentos** | (1) Aprendizes adultos (requalificação/upskilling); (2) jovens 18+ em início de carreira; (3) empresas/RH (B2B); (4) instrutores/especialistas parceiros; (5) afiliados |
+| **Segmentos** | **Clientes (quem paga):** (1) **empresas** — treinar equipes, clientes e parceiros com a sua marca; (2) **criadores de conteúdo e especialistas** — vender cursos e outros produtos com a sua marca. **Usuários dos ambientes:** (3) alunos, adultos e **menores com conta de responsável**; (4) afiliados. **Fora por ora:** (5) escolas e redes de ensino |
 | **Proposta de valor** | Ver §1 e §2 |
 | **Canais** | SEO de cursos livres, mídia paga (Meta/Google/TikTok), e-mail/WhatsApp, webinars e workshops como motor de aquisição, afiliados, parcerias B2B, conteúdo orgânico |
 | **Relacionamento** | Tutor IA 24/7, comunidade, mentorias, régua de sucesso do aluno, suporte híbrido IA+humano |
@@ -71,30 +72,32 @@ mindmap
 
 | # | Fonte | Descrição | Fase |
 |---|---|---|---|
-| R1 | **Venda direta** de cursos, e-books, workshops, webinars pagos, mentorias, kits | Catálogo próprio e de instrutores parceiros (revenue share) | 1 |
-| R2 | **APEX Pass** (assinatura) | Acesso a um conjunto do catálogo + comunidade + descontos | 2 |
+| R1 | **Comissão sobre as vendas dos criadores** (cursos, e-books, workshops, webinars pagos, mentorias, kits), via *split* | Modelo (comissão, assinatura ou ambos) **em aberto** — Q-10; enquadramento fiscal — Q-04 | 1 |
+| R2 | **Assinatura do catálogo** ("ApeX Pass") | Acesso a um conjunto do catálogo + comunidade + descontos; cada *tenant* pode oferecer a sua | 2 |
 | R3 | **B2B / Corporativo** | Licenças por assento, trilhas customizadas, relatórios, faturamento | 3 |
 | R4 | **Certificações / exames** | Exame avulso e selos (Open Badges) | 3 |
 | R5 | **Créditos de IA** | Pacotes para instrutores (Studio) e alunos (Tutor avançado) | 2–3 |
-| R6 | **Marketplace de instrutores** | *Take rate* sobre vendas de terceiros | 4 |
-| R7 | **White-label / SaaS** | Plano para escolas e criadores usarem o motor APEX | 4 |
+| R6 | **Marketplace aberto de instrutores** | *Take rate* sobre vendas de terceiros fora dos *tenants* | 4 |
+| R7 | **Licença de software (white-label / SaaS)** | Planos por *tenant* para **empresas e criadores** usarem o motor ApeX com marca e domínio próprios; preço a validar na Fase 0 (Q-10) | **1** |
 | R8 | **Anúncios/patrocínio** | Eventos e conteúdos patrocinados (com transparência) | 4 |
 
 ## 4. Personas e *Jobs To Be Done*
 
 > Arquétipos **hipotéticos**, a validar com pesquisa qualitativa (ação no Doc 19, B-06). Nomes fictícios.
 
-| ID | Persona | Contexto | Job principal (JTBD) | Dor atual | O que a APEX entrega |
+| ID | Persona | Contexto | Job principal (JTBD) | Dor atual | O que a ApeX entrega |
 |---|---|---|---|---|---|
 | P1 | **Marina, 32** — Profissional em transição | Trabalha, estuda à noite no celular | "Quando preciso mudar de área, quero uma trilha curta e prática para ter *evidência* do que aprendi" | Cursos soltos, sem caminho nem prova | Trilhas, tutor IA, certificado verificável, pagamento por Pix/parcelado |
 | P2 | **Rafael, 19** — Início de carreira | Orçamento curto, gosta de desafios | "Quero aprender barato e provar competência" | Evasão, falta de motivação | Gamificação, comunidade, cursos de entrada, bundles |
 | P3 | **Helena, 41** — Gestora de RH (B2B) | Treina equipes | "Quero capacitar 50 pessoas e ver o resultado sem planilhas" | Gestão manual, sem relatório | Compra de assentos, painel de equipe, faturamento, SSO |
-| P4 | **Prof. Carlos, 50** — Instrutor especialista | Pouca familiaridade técnica | "Quero publicar meu curso e receber sem lidar com tecnologia" | Complexidade de plataforma, impostos, suporte | APEX Studio, contrato e KYC digitais, repasse automático, painel |
+| P4 | **Prof. Carlos, 50** — Criador/instrutor especialista **(cliente: primeiros clientes, Q-03)** | Pouca familiaridade técnica | "Quero publicar meu curso e receber sem lidar com tecnologia" | Complexidade de plataforma, impostos, suporte | ApeX Studio, contrato e KYC digitais, *split* e repasse automático, painel, marca própria |
 | P5 | **Bianca, 27** — Operações/Admin | Equipe enxuta | "Quero que tarefas repetitivas aconteçam sozinhas" | Retrabalho, erros, tarefas dispersas | Workflow engine, copiloto de operação, alertas |
 | P6 | **Diego, 29** — Growth/Marketing | Gerencia funis e anúncios | "Quero lançar uma campanha e ver o ROI real por canal" | Dados fragmentados | LP builder, funis, CAPI, atribuição, experimentos |
 | P7 | **Paula, 35** — Suporte/Sucesso do aluno | Atende dúvidas | "Quero resolver o que importa e deixar o resto para a IA" | Volume de dúvidas repetidas | Helpdesk com IA, base de conhecimento viva |
 | P8 | **Tiago, 30** — Afiliado | Divulga produtos | "Quero links, materiais e comissão transparente" | Falta de confiança no tracking | Painel de afiliado, pagamento previsível |
-| P9 | **Roberto, 45** — Responsável legal | Filho de 14–17 anos *(Fase 2)* | "Quero autorizar e acompanhar com segurança" | Privacidade e segurança | Conta de responsável, consentimento e controles |
+| P9 | **Roberto, 45** — Responsável legal | Filho de 14–17 anos *(Fase 1, Q-02)* | "Quero autorizar e acompanhar com segurança" | Privacidade e segurança | Conta de responsável, consentimento e controles |
+| P10 | **Camila, 38** — Gestora de treinamento de uma empresa **(cliente: primeiros clientes, Q-03)** | Treina equipe, clientes e parceiros; sem equipe de TI para isso | "Quero um ambiente de treinamento com a nossa marca, no nosso domínio, sem montar uma operação" | Plataformas caras e engessadas, relatórios fracos, dúvidas de LGPD | *Tenant* white-label, domínio próprio, relatórios, SSO, licença previsível, suporte |
+| P11 | **Lucas, 15** — Aluno menor de idade *(Fase 1, Q-02)* | Estuda no celular, com autorização do responsável | "Quero aprender uma habilidade e provar com certificado, com meu responsável tranquilo" | Conteúdo inadequado, pressão de gamificação | Conta vinculada ao responsável, faixa etária por produto, tutor com escopo restrito, sem *streaks* por padrão |
 
 ## 5. Princípios de produto
 
@@ -122,20 +125,20 @@ mindmap
 | **PAY** | Checkout e Pagamentos | Carrinho, pedidos, pagamentos, assinaturas, cupons, reembolsos, split |
 | **MKT** | Marketing e Growth | LPs, funis, e-mail/WhatsApp, afiliados, SEO, atribuição, experimentos |
 | **CRM** | CRM e Vendas | Contatos, pipelines, scoring, caixa de entrada omnichannel, B2B |
-| **AIX** | APEX Intelligence | Gateway de IA, RAG, agentes, avaliação, guardrails, custos |
+| **AIX** | ApeX Intelligence | Gateway de IA, RAG, agentes, avaliação, guardrails, custos |
 | **OPS** | Operações e Back-office | Workflow engine, financeiro, fiscal, suporte, secretaria, instrutores, compliance |
 | **DAT** | Dados e Analytics | Eventos, métricas, BI, previsões, relatórios automáticos |
-| **PLT** | Plataforma e Integrações | API pública, webhooks, multi-tenant, feature flags, observabilidade |
+| **PLT** | Plataforma e Integrações | Multi-tenant **comercial (white-label, domínios, planos, licença)**, console da plataforma, API pública, webhooks, feature flags, observabilidade |
 
 ## 7. Estratégia de entrada no mercado (resumo — detalhes no [Doc 18](18-go-to-market.md))
 
 1. **Âncora de aquisição:** webinars e workshops ao vivo gratuitos/baixo custo → captação → oferta de curso/trilha (funil evergreen).
 2. **Catálogo inicial enxuto e forte:** poucos cursos-âncora em 2–3 áreas com maior demanda validada (a definir por pesquisa de demanda e SEO — ação B-07).
-3. **Instrutores convidados** antes do marketplace aberto: contrato e repasse automatizados desde o início.
+3. **Primeiros clientes: empresas e criadores, juntos** (Q-03), com contrato, *split* e repasse automatizados desde o início; marketplace aberto só na Fase 4. A aquisição de alunos passa a ser **responsabilidade de cada cliente**, apoiada pelas ferramentas da plataforma.
 4. **Tutor IA como diferencial visível** na primeira experiência (primeira aula + pergunta).
 5. **Prova social verificável** desde cedo: certificados com validação pública e avaliações de compradores verificados.
 
-## 8. O que a APEX **não** é (limites de escopo)
+## 8. O que a ApeX **não** é (limites de escopo)
 
 - **Não** é instituição de ensino regulada (graduação, pós-graduação, técnico, EJA). Não emite diploma, não promete equivalência e não usa termos como "MBA", "pós-graduação" ou "reconhecido pelo MEC" em cursos livres.
 - **Não** habilita ao exercício de profissão regulamentada (conselhos profissionais). Cursos nessas áreas exigem revisão jurídica específica antes de publicar.
@@ -146,11 +149,13 @@ mindmap
 
 | ID | Hipótese | Como validar | Critério |
 |---|---|---|---|
-| H-01 | Webinar/workshop ao vivo é o melhor motor de aquisição para cursos livres no nosso público | Teste de funil com 3 temas | CPL e taxa webinar→compra |
+| H-01 | Webinar/workshop ao vivo é o melhor motor de aquisição para cursos livres no nosso público — **hoje, hipótese de canal para os criadores, não critério do G0** (ver H-07, H-08) | Teste de funil com 3 temas | CPL e taxa webinar→compra |
 | H-02 | Tutor IA aumenta a conclusão | Teste A/B (com/sem tutor) | +X p.p. de conclusão |
 | H-03 | Agente de vendas por WhatsApp converte leads qualificados sem prejudicar a marca | Piloto com HITL | Conversão ≥ humano com NPS ≥ |
-| H-04 | Instrutores aderem a um modelo de repasse automático com contrato digital | Entrevistas + piloto com 5 instrutores | ≥ 3 publicam em 60 dias |
-| H-05 | Pix Automático reduz inadimplência de assinatura vs. cartão | Piloto APEX Pass | Churn involuntário |
-| H-06 | Há demanda B2B por trilhas curtas com faturamento | 10 entrevistas de RH | ≥ 3 pilotos |
+| H-04 | Criadores aderem a um modelo de repasse automático com contrato digital, **inclusive às cláusulas de responsabilidade por conteúdo e venda a menores** | Entrevistas + piloto com 5 criadores | ≥ 3 publicam em 60 dias |
+| H-05 | Pix Automático reduz inadimplência de assinatura vs. cartão | Piloto ApeX Pass | Churn involuntário |
+| H-06 | Há demanda de empresas por trilhas curtas com faturamento | 10 entrevistas de RH | ≥ 3 pilotos |
+| **H-07** | **Empresas pagam por uma plataforma white-label licenciada** (e a que preço) | Entrevistas (P10) + pré-venda, carta de intenção ou piloto pago | **N empresas aceitam pagar** — N a calibrar com o patrocinador no G0 |
+| **H-08** | **Criadores pagam** (licença e/ou comissão) e **aceitam o contrato** de responsabilidades | Entrevistas (P4) + piloto com 5 criadores, com cobrança real | **M criadores aceitam pagar** — M a calibrar no G0 |
 
 > Os critérios numéricos serão calibrados na Fase 0 (Doc 19).

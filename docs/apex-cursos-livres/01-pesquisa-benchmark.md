@@ -1,10 +1,10 @@
 # 01 — Pesquisa e Benchmark de Plataformas
 
-> **APEX Plataforma de Cursos Livres** · Documento 01 · v1.1 · 15/12/2026 (v1.0: 21/10/2026) · Status: **Rascunho para validação** · v1.1 acrescenta a §2.12
+> **ApeX Plataforma de Cursos Livres** · Documento 01 · v1.2 · 30/12/2026 (v1.1: 15/12/2026; v1.0: 21/10/2026) · Status: **Rascunho para validação** · v1.1 acrescenta a §2.12
 
 ## 0. Como ler este documento
 
-Este benchmark responde à pergunta: *"que plataformas, brasileiras e globais, têm mais recursos — especialmente IA, gestão operacional automatizada e marketing/vendas — e o que a APEX deve copiar, superar ou evitar?"*
+Este benchmark responde à pergunta: *"que plataformas, brasileiras e globais, têm mais recursos — especialmente IA, gestão operacional automatizada e marketing/vendas — e o que a ApeX deve copiar, superar ou evitar?"*
 
 **Regras de honestidade adotadas** (aplicam-se a todos os documentos da pasta):
 
@@ -17,9 +17,9 @@ Este benchmark responde à pergunta: *"que plataformas, brasileiras e globais, t
 
 ## 1. Panorama do mercado
 
-| Segmento | Exemplos analisados | Foco | Lição para a APEX |
+| Segmento | Exemplos analisados | Foco | Lição para a ApeX |
 |---|---|---|---|
-| **Marketplaces de infoprodutos (BR)** | Hotmart, Kiwify, Eduzz, Cakto, Greenn | Venda + checkout + afiliados + área de membros acoplada | O comércio é o centro do negócio; a entrega é complemento. APEX deve ter **comércio e aprendizagem no mesmo núcleo**. |
+| **Marketplaces de infoprodutos (BR)** | Hotmart, Kiwify, Eduzz, Cakto, Greenn | Venda + checkout + afiliados + área de membros acoplada | O comércio é o centro do negócio; a entrega é complemento. ApeX deve ter **comércio e aprendizagem no mesmo núcleo**. |
 | **Áreas de membros / LMS white-label (BR)** | MemberKit, Curseduca, Cademi | Entrega de conteúdo com marca própria, trilhas, certificado | Diferenciam-se por marca própria e trilhas; pouco em automação comercial/IA. |
 | **Plataformas "tudo-em-um" para criadores (global)** | Kajabi, LearnWorlds, Teachable/Thinkific (não detalhados), Systeme.io, Kartra, ClickFunnels | Curso + funil + e-mail + automação | Referência de **automação de marketing integrada ao curso**. |
 | **Comunidades com cursos** | Skool, Circle, Mighty Networks | Engajamento, gamificação, eventos | Referência de **gamificação e retenção**. |
@@ -46,7 +46,7 @@ Este benchmark responde à pergunta: *"que plataformas, brasileiras e globais, t
 | Recursos citados em review independente | Certificado automático, comentários por aula, app mobile com download offline | 🟡 (confirmar na documentação oficial) |
 | Taxa de venda | 9,9% + valor fixo (R$ 2,49 ou R$ 1,00 — fontes divergem) | 🔴/🟡 |
 
-**Lição APEX:** o mercado já trata **IA como equipe** (vendas, recuperação, criação) — não como "chatbot". A APEX deve nascer com agentes em todas as etapas e permitir que instrutores criem os seus.
+**Lição ApeX:** o mercado já trata **IA como equipe** (vendas, recuperação, criação) — não como "chatbot". A ApeX deve nascer com agentes em todas as etapas e permitir que instrutores criem os seus.
 
 ### 2.2 Kiwify, Eduzz, Cakto, Greenn (Brasil) — referência em taxas e checkout
 
@@ -60,14 +60,14 @@ Este benchmark responde à pergunta: *"que plataformas, brasileiras e globais, t
 
 > As fontes (comparativos de afiliados) **não incluem** impostos, parcelamento, antecipação, saque e comissão de afiliado. **Não foram encontradas** informações confiáveis sobre recuperação de carrinho, order bump e regras de afiliados por plataforma → ficam como **funcionalidades de mercado conhecidas, a benchmarkar por demonstração/conta de teste** (ação do Doc 19, item B-04).
 
-**Lição APEX:** o "preço" do concorrente é uma **taxa sobre a venda** de 5% a 10% mais fixo. Se a APEX operar o próprio catálogo (Fase 1), a taxa que importa é a do PSP (custo, não receita). Se virar marketplace (Fase 4), a *take rate* deve ser posicionada em relação a essa faixa (ver [Doc 17](17-negocio-financeiro.md)).
+**Lição ApeX:** o "preço" do concorrente é uma **taxa sobre a venda** de 5% a 10% mais fixo. Se a ApeX operar o próprio catálogo (Fase 1), a taxa que importa é a do PSP (custo, não receita). Se virar marketplace (Fase 4), a *take rate* deve ser posicionada em relação a essa faixa (ver [Doc 17](17-negocio-financeiro.md)).
 
 ### 2.3 Curseduca, MemberKit, Cademi (Brasil) — white-label
 
 | Plataforma | Achado | Evidência |
 |---|---|---|
 | Curseduca | Foco em infoprodutores; personalização de marca; trilhas sequenciais; dashboard de desempenho; certificados digitais personalizados; integrações | 🔴 (b2bstack) |
-| Curseduca — alerta | Página de terceiro afirma que certificados são "reconhecidos pelo MEC". **Para cursos livres isso é alegação de risco** (ver [Doc 16](16-juridico-compliance.md) §3) — a APEX **não deve reproduzir** esse tipo de claim | 🔴 |
+| Curseduca — alerta | Página de terceiro afirma que certificados são "reconhecidos pelo MEC". **Para cursos livres isso é alegação de risco** (ver [Doc 16](16-juridico-compliance.md) §3) — a ApeX **não deve reproduzir** esse tipo de claim | 🔴 |
 | MemberKit | Área de membros white-label para cursos, e-books, mentorias | 🔴 |
 | Cademi | Trilhas de aprendizagem personalizadas para treinamento corporativo | 🔴 |
 | Sparkle | Nenhum resultado relevante encontrado | — |
@@ -84,7 +84,7 @@ Este benchmark responde à pergunta: *"que plataformas, brasileiras e globais, t
 | Preço | Fontes divergem (US$ 71 anual / US$ 89 / US$ 179) — **não usar** | 🔴 |
 | "Kajabi Genie" | Nome **não confirmado** por nenhuma fonte | — |
 
-**Lição APEX:** o *gap* de Kajabi é "IA que não conclui o funil". A APEX deve ter agentes que **executam** (criam a automação, publicam a página, enviam a mensagem) com aprovação humana configurável, não apenas sugerem texto.
+**Lição ApeX:** o *gap* de Kajabi é "IA que não conclui o funil". A ApeX deve ter agentes que **executam** (criam a automação, publicam a página, enviam a mensagem) com aprovação humana configurável, não apenas sugerem texto.
 
 ### 2.5 LearnWorlds (global) — referência em IA pedagógica
 
@@ -105,7 +105,7 @@ Este benchmark responde à pergunta: *"que plataformas, brasileiras e globais, t
 | Skills | Agentes que detectam lacunas de competência e empurram aprendizagem "sem intervenção humana" (declaração de gestão, **não** lista de recursos entregues) | 🟡 |
 | Monetização da IA | **Sistema de créditos de IA** (AI Credits) para cobrança de coaching virtual | 🟢 |
 
-**Lição APEX:** (1) agentes **por contexto de tela** para o admin; (2) analytics conversacional; (3) **créditos de IA** como mecanismo de controle de custo e de monetização; (4) expor o conteúdo via **MCP/API** a assistentes externos.
+**Lição ApeX:** (1) agentes **por contexto de tela** para o admin; (2) analytics conversacional; (3) **créditos de IA** como mecanismo de controle de custo e de monetização; (4) expor o conteúdo via **MCP/API** a assistentes externos.
 
 ### 2.7 Tutores de IA: Coursera Coach e Khanmigo
 
@@ -114,7 +114,7 @@ Este benchmark responde à pergunta: *"que plataformas, brasileiras e globais, t
 | Coursera Coach | Instrutor configura atividade com **objetivos de aprendizagem, estilo de ensino, critérios de avaliação e arquivos de contexto**; diálogo socrático por texto; Gemini como primeiro LLM (anúncio sem data — verificar o que foi entregue) | 🟢 blog.coursera.org |
 | Khanmigo | Método **socrático**: não entrega a resposta, pergunta "qual seria o próximo passo?". Limitações reconhecidas: matemática difícil, alucinações, vieses | 🟡/🔴 |
 
-**Lição APEX:** o Tutor deve ser **configurável pelo instrutor** (objetivos, tom, critérios, base de conhecimento) e operar em **modo socrático por padrão** com opção de "resposta direta" — e **sempre citando a aula-fonte**, com política explícita contra alucinação (ver [Doc 08](08-ia-arquitetura-e-agentes.md)).
+**Lição ApeX:** o Tutor deve ser **configurável pelo instrutor** (objetivos, tom, critérios, base de conhecimento) e operar em **modo socrático por padrão** com opção de "resposta direta" — e **sempre citando a aula-fonte**, com política explícita contra alucinação (ver [Doc 08](08-ia-arquitetura-e-agentes.md)).
 
 ### 2.8 Comunidades: Skool, Circle, Mighty Networks
 
@@ -125,7 +125,7 @@ Este benchmark responde à pergunta: *"que plataformas, brasileiras e globais, t
 | Eventos | Calendário com lembretes e recorrência | Eventos ao vivo + Zoom | Eventos nativos | 🔴 |
 | Modelo de preço | Plano único (≈ US$ 99/mês, sem taxa de transação, segundo fontes) | a partir de ≈ US$ 199/mês | ≈ US$ 99–119/mês + 2% | 🔴 |
 
-**Lição APEX:** gamificação ligada a **liberação de conteúdo** é um mecanismo de retenção comprovado no segmento. No Brasil, para menores de 18, precisa passar pelo crivo do ECA Digital (design persuasivo) — ver Doc 16 §5.
+**Lição ApeX:** gamificação ligada a **liberação de conteúdo** é um mecanismo de retenção comprovado no segmento. No Brasil, para menores de 18, precisa passar pelo crivo do ECA Digital (design persuasivo) — ver Doc 16 §5.
 
 ### 2.9 Funis e marketing "tudo-em-um": Systeme.io, Kartra, ClickFunnels
 
@@ -135,7 +135,7 @@ Este benchmark responde à pergunta: *"que plataformas, brasileiras e globais, t
 | Kartra | Suíte ampla: construtor, e-mail, **helpdesk/ticket**, **gestão de afiliados**; US$ 59–99/mês | 🔴 |
 | ClickFunnels | Especialista em funis e testes; fraco em e-mail/curso embutidos; US$ 97–127/mês | 🔴 |
 
-**Lição APEX:** a combinação *funil + e-mail + afiliados + helpdesk* é o padrão do "tudo-em-um". A APEX deve entregar isso **nativamente integrado ao LMS** (dado único do aluno) — a vantagem competitiva é o dado compartilhado, não a feature isolada.
+**Lição ApeX:** a combinação *funil + e-mail + afiliados + helpdesk* é o padrão do "tudo-em-um". A ApeX deve entregar isso **nativamente integrado ao LMS** (dado único do aluno) — a vantagem competitiva é o dado compartilhado, não a feature isolada.
 
 ### 2.10 Infraestrutura (vídeo, ao vivo, LMS open source, credenciais)
 
@@ -155,7 +155,7 @@ Este benchmark responde à pergunta: *"que plataformas, brasileiras e globais, t
 | Brasil EAD | Nota ≥ 70% e outros critérios de conclusão | 🟡 |
 | Escola Unidas (EJA online) | Alega registro do certificado no MEC via GDAE/SISTEC — **trata-se de ensino regulado, não curso livre** | 🟡 |
 
-**Lição APEX:** distinguir **"Certificado de Conclusão"** (nota mínima + frequência) de **"Certificado de Participação"** (presença), como a prática de mercado; e **nunca** sugerir equivalência com ensino regulado.
+**Lição ApeX:** distinguir **"Certificado de Conclusão"** (nota mínima + frequência) de **"Certificado de Participação"** (presença), como a prática de mercado; e **nunca** sugerir equivalência com ensino regulado.
 
 ### 2.12 Franquia SaaS — white-label com IA, CRM e WhatsApp (servido em `juntosnaescola.com.br`)
 
@@ -170,18 +170,18 @@ Este benchmark responde à pergunta: *"que plataformas, brasileiras e globais, t
 | Pontos fracos **observados** | Alegações de "autorização do MEC" e "certificado reconhecido", categorias de graduação/pós/mestrado/EJA, superlativos ("líder absoluta"), números e depoimentos sem fonte, escassez declarada. **Não** foram vistos nas páginas lidas: política de privacidade, consentimento para voz/imagem, governança de IA ou operação fiscal |
 | Pontos que **não** sabemos | Preços (do SaaS e dos cursos), qualidade real das funções, o que o *tenant* "Juntos na Escola" vende e a quem |
 
-**Lições para a APEX** (hipóteses a validar, não conclusões):
+**Lições para a ApeX** (hipóteses a validar, não conclusões):
 
 1. O "tudo-em-um com IA, CRM e WhatsApp" **já é prometido** por white-labels; vender só "mais IA" não diferencia. O diferencial defensável segue sendo **governança + compliance Brasil + operação automatizada** (§4).
-2. Há **funcionalidades sem RF na APEX** — audiobook, exportação SCORM, *embed*/link público de curso, jogos por IA e *feeds* de catálogo — registradas como **candidatas** em [Doc 02 §5](02-juntos-na-escola-levantamento.md); a decisão é do PM.
-3. As alegações de MEC e de resultado **confirmam o risco** que o Guardião de Compliance trata (RF-CAT-021): a APEX deve ser a plataforma que **não** faz esse tipo de promessa.
+2. Há **funcionalidades sem RF na ApeX** — audiobook, exportação SCORM, *embed*/link público de curso, jogos por IA e *feeds* de catálogo — registradas em [Doc 02 §5](02-juntos-na-escola-levantamento.md). **Decisão Q-07 (28–30/12/2026):** entram link público/incorporação, *feeds* de catálogo e exportação SCORM; audiobook e jogos por IA ficam para a Fase 4.
+3. As alegações de MEC e de resultado **confirmam o risco** que o Guardião de Compliance trata (RF-CAT-021): a ApeX deve ser a plataforma que **não** faz esse tipo de promessa.
 4. O modelo **white-label** é concorrente direto da opção de Fase 4 do ADR-001 — reforça a necessidade de decidir **Q-01** com dados.
 
 ---
 
 ## 3. Mapa de capacidades: o que adotar
 
-| # | Capacidade | Referências | Decisão APEX | Fase |
+| # | Capacidade | Referências | Decisão ApeX | Fase |
 |---|---|---|---|---|
 | C-01 | Área de membros multi-dispositivo + offline | Hotmart Club | Adotar (PWA com download offline controlado) | 1–2 |
 | C-02 | Vendas de upsell dentro da área de membros | Hotmart | Adotar ("Próximo passo" nativo) | 2 |
@@ -205,7 +205,7 @@ Este benchmark responde à pergunta: *"que plataformas, brasileiras e globais, t
 
 ---
 
-## 4. Lacunas do mercado → oportunidade APEX
+## 4. Lacunas do mercado → oportunidade ApeX
 
 Nenhuma plataforma analisada, **com base nas evidências coletadas**, reúne todos os cinco pilares abaixo:
 

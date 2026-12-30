@@ -1,6 +1,6 @@
 # 06 — Requisitos Não Funcionais (RNF)
 
-> **APEX Plataforma de Cursos Livres** · Documento 06 · v1.0 · 21/10/2026 · Status: **Rascunho para validação**
+> **ApeX Plataforma de Cursos Livres** · Documento 06 · v1.2 · 30/12/2026 (v1.0: 21/10/2026) · Status: **Rascunho para validação**
 > Todas as metas numéricas são **propostas de partida** (baseadas em práticas de mercado) e serão calibradas por teste de carga, custo e dados reais na Fase 1. Ver também [Doc 11](11-arquitetura-tecnica.md).
 
 **Convenções:** `RNF-<CATEGORIA>-NN` · **P**: M (Must) / S (Should) / C (Could) · Medição indica *como* verificar.
@@ -53,7 +53,7 @@
 |---|---|---|---|
 | RNF-SEC-01 | Referência de controles | OWASP ASVS nível 2; OWASP Top 10; OWASP API Top 10; **OWASP Top 10 para LLM** | M |
 | RNF-SEC-02 | Criptografia em trânsito e em repouso | TLS ≥ 1.2 (preferir 1.3) · AES-256 · rotação de chaves | M |
-| RNF-SEC-03 | Dados de cartão **nunca** tocam os servidores APEX (campos hospedados/tokenização do PSP) | Escopo PCI mínimo (SAQ A) | M |
+| RNF-SEC-03 | Dados de cartão **nunca** tocam os servidores ApeX (campos hospedados/tokenização do PSP) | Escopo PCI mínimo (SAQ A) | M |
 | RNF-SEC-04 | Segredos em cofre dedicado; nenhum segredo em repositório ou imagem | Verificação em CI (*secret scanning*) | M |
 | RNF-SEC-05 | Mínimo privilégio, segregação de funções (quem cria ≠ quem aprova pagamento/repasse) | Obrigatório | M |
 | RNF-SEC-06 | MFA obrigatório para equipe e instrutores; *passkeys* recomendadas | Obrigatório | M |
@@ -75,7 +75,7 @@
 | RNF-PRV-01 | *Privacy by design/default*: minimização, finalidade e necessidade documentadas por campo | Revisão a cada novo dado | M |
 | RNF-PRV-02 | Encarregado (DPO) nomeado e canal público | Antes do lançamento | M |
 | RNF-PRV-03 | Prazo de atendimento ao titular | Resposta simplificada imediata; completa ≤ 15 dias | M |
-| RNF-PRV-04 | Relatório de impacto (RIPD) para IA, dados de menores e perfilamento | Antes de cada lançamento correspondente | M |
+| RNF-PRV-04 | Relatório de impacto (RIPD) para IA, dados de menores e perfilamento | Antes de cada lançamento correspondente; **para menores, antes da primeira venda (Fase 1)** | M |
 | RNF-PRV-05 | Tabela de retenção por categoria, com descarte automático | Publicada e aplicada | M |
 | RNF-PRV-06 | Transferência internacional (nuvem/IA) apenas com mecanismo válido e DPA | Registro por fornecedor | M |
 | RNF-PRV-07 | Pseudonimização em analytics e ambientes não produtivos (nunca dados reais em *staging*) | Obrigatório | M |
@@ -191,5 +191,6 @@
 | ID | Requisito | Meta | P |
 |---|---|---|---|
 | RNF-I18-01 | Idioma pt-BR, moeda BRL, fuso `America/Sao_Paulo` por padrão; datas/horas exibidas no fuso do usuário | Obrigatório | M |
-| RNF-I18-02 | Textos externalizados (i18n) e sem *strings* fixas no código | Obrigatório | S |
+| RNF-I18-02 | Textos externalizados (i18n) e sem *strings* fixas no código — incluindo e-mails, mensagens, documentos e certificados; verificação automática no CI (ADR-019, Q-08) | Obrigatório | M |
 | RNF-I18-03 | Suporte a documentos brasileiros (CPF/CNPJ, CEP) com validação | Obrigatório | M |
+| RNF-I18-04 | **Preço e moeda separados do código**: valores armazenados como inteiro + moeda ISO; nenhuma formatação de moeda ou data fixa na interface; só pt-BR/BRL ativos na Fase 1 (ADR-019) | Obrigatório | M |

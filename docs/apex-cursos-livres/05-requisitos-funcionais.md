@@ -1,6 +1,6 @@
 # 05 — Requisitos Funcionais
 
-> **APEX Plataforma de Cursos Livres** · Documento 05 · v1.0 · 21/10/2026 · Status: **Rascunho para validação**
+> **ApeX Plataforma de Cursos Livres** · Documento 05 · v1.2 · 30/12/2026 (v1.0: 21/10/2026) · Status: **Rascunho para validação** — revisado pelas decisões de 28–30/12/2026 (Doc 04 §10)
 
 ## 0. Convenções
 
@@ -33,17 +33,18 @@ Requisitos de qualidade (desempenho, segurança, disponibilidade etc.) estão no
 | RF-IAM-009 | Preferências de comunicação por canal; descadastro em 1 clique em todo e-mail (RFC 8058) 🛡️ | M | 1 |
 | RF-IAM-010 | RBAC por organização com papéis-padrão: aluno, instrutor, coprodutor, afiliado, conteúdo, comercial, marketing, suporte, financeiro, DPO, admin, super-admin | M | 1 |
 | RF-IAM-011 | Permissões finas por recurso/escopo (por produto, turma, centro de custo) — ABAC | S | 3 |
-| RF-IAM-012 | SSO corporativo SAML/OIDC para clientes B2B | C | 3 |
+| RF-IAM-012 | SSO corporativo SAML/OIDC para clientes B2B (habilitado pelo provedor de login único comprado; ver ADR-004) | S | 2 |
 | RF-IAM-013 | Convite de membros da equipe com expiração e aceite | M | 1 |
-| RF-IAM-014 | Declaração e verificação proporcional de idade; bloqueio de cadastro de menor sem responsável vinculado 🛡️ | M | 1 |
-| RF-IAM-015 | Conta de responsável legal, vínculo com menor, autorização de compra/acesso e painel de acompanhamento 🛡️ | S | 3 |
+| RF-IAM-014 | Verificação de idade **além da autodeclaração** (ECA Digital): data de nascimento mais sinais verificáveis (CPF, meio de pagamento) e/ou provedor de verificação, em nível proporcional ao risco e conforme o parecer B-03; bloqueio de cadastro e de compra de menor sem responsável vinculado 🛡️ | M | 1 |
+| RF-IAM-015 | Conta de responsável legal, vínculo com menor, autorização de compra/acesso e painel de acompanhamento (compras, atividade, pausar/encerrar a conta, revogar consentimento, pedir exclusão dos dados do menor) 🛡️ | M | 1 |
 | RF-IAM-016 | Personificação ("ver como") por admin com justificativa obrigatória, aviso na tela e registro em auditoria; sem acesso a segredos | S | 2 |
 | RF-IAM-017 | Auditoria de autenticação e autorização (login, falhas, alteração de papéis) imutável | M | 1 |
 | RF-IAM-018 | Proteção contra força bruta: *rate limit*, bloqueio progressivo, CAPTCHA adaptativo | M | 1 |
 | RF-IAM-019 | Autoatendimento do titular (LGPD): exportar meus dados, corrigir, revogar consentimentos, solicitar exclusão 🛡️ | M | 1 |
 | RF-IAM-020 | Unificação de contas duplicadas (mesmo CPF/e-mail) com revisão e histórico | S | 2 |
 | RF-IAM-021 | Detecção de compartilhamento de conta (padrões de dispositivo/localização) com ação configurável | S | 2 |
-| RF-IAM-022 | Domínio e tela de login personalizáveis por tenant | C | 4 |
+| RF-IAM-022 | Domínio e tela de login personalizáveis por tenant (marca, textos e e-mails de autenticação do tenant) | M | 1 |
+| RF-IAM-023 | Verificação do responsável legal (maioridade e vínculo) e **consentimento parental** registrado com prova (versão, data/hora, método, IP) para o tratamento de dados do menor; renovação e revogação 🛡️ | M | 1 |
 
 ## 2. CAT — Catálogo e Produtos
 
@@ -73,7 +74,9 @@ Requisitos de qualidade (desempenho, segurança, disponibilidade etc.) estão no
 | RF-CAT-022 | Vitrines segmentadas por público/campanha com URL própria (B2B, afiliado, evento) | S | 2 |
 | RF-CAT-023 | Pré-venda e lançamento programado (publicação e abertura de vendas por data) | S | 2 |
 | RF-CAT-024 | Importação/exportação em lote do catálogo (CSV/JSON) | S | 2 |
-| RF-CAT-025 | Preparação para múltiplos idiomas/moedas | C | 4 |
+| RF-CAT-025 | Modelo de produto e oferta **pronto para idiomas e moedas**: idioma e moeda explícitos, campos de conteúdo traduzíveis e preço como valor + moeda; somente pt-BR/BRL ativos (ver RF-PLT-015) | S | 1 |
+| RF-CAT-026 | **Link público e incorporação (*embed*)** de produto/curso: URL compartilhável com UTM/afiliado e *snippet* de incorporação (iframe/*web component*) com lista de domínios permitidos e marca do tenant; o acesso ao conteúdo pago continua controlado por direito de acesso | S | 1 |
+| RF-CAT-027 | Faixa etária por produto, declarada pelo criador e revisada pelo Guardião, com bloqueio de venda a menor sem autorização do responsável e aviso na vitrine 🛡️ | M | 1 |
 
 ## 3. LMS — Aprendizagem
 
@@ -119,6 +122,7 @@ Requisitos de qualidade (desempenho, segurança, disponibilidade etc.) estão no
 | RF-LMS-038 | Pré-teste/diagnóstico com recomendação de ponto de partida 🤖 | S | 3 |
 | RF-LMS-039 | Revisão espaçada: *flashcards* gerados por IA a partir das aulas 🤖 | S | 3 |
 | RF-LMS-040 | Grupos de estudo | C | 4 |
+| RF-LMS-041 | **Exportação SCORM 1.2/2004 e xAPI** de cursos próprios (pacote para LMS de terceiros), respeitando direitos de acesso e a marca do tenant | S | 2 |
 
 ## 4. MED — Conteúdo e Mídia
 
@@ -144,6 +148,7 @@ Requisitos de qualidade (desempenho, segurança, disponibilidade etc.) estão no
 | RF-MED-018 | Vídeo interativo (perguntas dentro do vídeo) | S | 3 |
 | RF-MED-019 | Política de retenção, arquivamento e exclusão de mídia | M | 1 |
 | RF-MED-020 | Gravação de tela e editor básico no navegador | C | 4 |
+| RF-MED-021 | **Audiobook**: narração (gravada ou sintética) com velocidade, capítulos e *timer*; narração sintética identificada como IA 🛡️🤖 | C | 4 |
 
 ## 5. LIV — Ao Vivo e Eventos
 
@@ -189,7 +194,7 @@ Requisitos de qualidade (desempenho, segurança, disponibilidade etc.) estão no
 | RF-ENG-003 | Moderação: denúncias, filtros, banimento, auditoria; pré-moderação por IA 🤖 | M | 2 |
 | RF-ENG-004 | Gamificação: pontos, níveis, ranking e selos; liberação de conteúdo por nível | S | 2 |
 | RF-ENG-005 | Regras de pontuação configuráveis, com antifraude | M | 2 |
-| RF-ENG-006 | Metas e sequências (*streaks*) configuráveis; **desligadas por padrão para menores** 🛡️ | S | 2 |
+| RF-ENG-006 | Metas e sequências (*streaks*) configuráveis; **desligadas por padrão para menores** 🛡️ | M | 2 |
 | RF-ENG-007 | Desafios/*bootcamps* (dias, check-ins, prêmios) | S | 2 |
 | RF-ENG-008 | Central de notificações multicanal (in-app, push, e-mail, WhatsApp) com limites de frequência e preferências | M | 1 |
 | RF-ENG-009 | Mensagens diretas entre membros (opt-in) | C | 3 |
@@ -261,12 +266,18 @@ Requisitos de qualidade (desempenho, segurança, disponibilidade etc.) estão no
 | ID | Requisito | P | F |
 |---|---|---|---|
 | RF-PAY-040 | Ledger de dupla entrada (receita, taxas, impostos, repasses, reservas) como fonte única | M | 1 |
-| RF-PAY-041 | Split entre instrutor, coprodutor, afiliado e plataforma por regra de produto | M | 2 |
-| RF-PAY-042 | Retenção do repasse até o fim do prazo de arrependimento + margem | M | 2 |
-| RF-PAY-043 | Repasses automáticos com extrato, comprovante e tratamento fiscal aplicável | S | 2 |
+| RF-PAY-041 | **Split** entre criador/tenant, coprodutor, afiliado e plataforma por regra de produto, executado por provedor de pagamento com divisão (comprado; ver ADR-006) | M | 1 |
+| RF-PAY-042 | Retenção do repasse até o fim do prazo de arrependimento + margem | M | 1 |
+| RF-PAY-043 | Repasses automáticos com extrato, comprovante e tratamento fiscal aplicável | M | 1 |
 | RF-PAY-044 | Reserva para reembolsos e *chargebacks* | S | 2 |
 | RF-PAY-045 | Conciliação automática PSP × ledger × banco | S | 2 |
 | RF-PAY-046 | Relatórios financeiros: vendas, taxas, líquido, DRE gerencial, fluxo de caixa | S | 2 |
+
+### 7.4 Compra por menores
+
+| ID | Requisito | P | F |
+|---|---|---|---|
+| RF-PAY-047 | Compra por menor somente com conta de responsável: autorização expressa por compra ou limite definido pelo responsável, e meio de pagamento em nome do responsável 🛡️ | M | 1 |
 
 ## 8. MKT — Marketing e Growth
 
@@ -297,6 +308,7 @@ Requisitos de qualidade (desempenho, segurança, disponibilidade etc.) estão no
 | RF-MKT-023 | Calendário de campanhas e lançamentos | S | 2 |
 | RF-MKT-024 | Agendador de redes sociais | C | 3 |
 | RF-MKT-025 | Programa de indicação integrado (ver RF-ENG-014) | M | 2 |
+| RF-MKT-026 | ***Feeds* de catálogo** (XML/CSV) para Google, Meta, TikTok e outros, por tenant, apenas com produtos aprovados pelo Guardião e conforme as políticas de anúncios de cada canal 🛡️ | S | 2 |
 
 ## 9. CRM — CRM e Vendas
 
@@ -322,7 +334,7 @@ Requisitos de qualidade (desempenho, segurança, disponibilidade etc.) estão no
 | RF-CRM-018 | "Esquecer contato" (anonimização) integrado ao DSAR 🛡️ | M | 2 |
 | RF-CRM-019 | Comissionamento e metas da equipe comercial | C | 3 |
 
-## 10. AIX — APEX Intelligence
+## 10. AIX — ApeX Intelligence
 
 ### 10.1 Plataforma de IA
 
@@ -348,15 +360,15 @@ Requisitos de qualidade (desempenho, segurança, disponibilidade etc.) estão no
 
 | ID | Requisito | P | F |
 |---|---|---|---|
-| RF-AIX-016 | **APEX Tutor**: modos socrático, resposta direta, revisão, quiz e plano de estudo; contexto da aula atual | M | 1 |
+| RF-AIX-016 | **ApeX Tutor**: modos socrático, resposta direta, revisão, quiz e plano de estudo; contexto da aula atual | M | 1 |
 | RF-AIX-017 | Tutor configurável pelo instrutor (objetivos, tom, critérios, materiais de apoio, limites) | S | 2 |
 | RF-AIX-018 | Tutor encaminha para humano quando não há evidência, quando há sofrimento/risco ou quando solicitado | M | 1 |
 | RF-AIX-019 | Memória de aprendizagem (nível, dúvidas) **somente com consentimento** e com opção de apagar 🛡️ | S | 3 |
-| RF-AIX-020 | **APEX Studio**: roteiro de curso, objetivos, módulos, roteiros de aula, slides, quizzes, e-book, legendas, capas e descrição de venda 🤖 | S | 2 |
+| RF-AIX-020 | **ApeX Studio**: roteiro de curso, objetivos, módulos, roteiros de aula, slides, quizzes, e-book, legendas, capas e descrição de venda 🤖 | S | 2 |
 | RF-AIX-021 | Revisão pedagógica automática (alinhamento objetivo-avaliação, carga cognitiva, taxonomia de Bloom) | S | 2 |
 | RF-AIX-022 | Verificação de originalidade e direitos autorais do conteúdo gerado/enviado 🛡️ | S | 2 |
 | RF-AIX-023 | Revisão humana **obrigatória** antes de publicar conteúdo gerado por IA; rotulagem interna de origem | M | 2 |
-| RF-AIX-024 | **APEX Guardian** (compliance): termos proibidos, promessas de resultado, dados pessoais, direitos autorais, depoimentos e peças publicitárias 🛡️ | M | 1 |
+| RF-AIX-024 | **ApeX Guardian** (compliance): termos proibidos, promessas de resultado, dados pessoais, direitos autorais, depoimentos e peças publicitárias 🛡️ | M | 1 |
 | RF-AIX-025 | **Acessibilidade por IA**: legendas, descrição de imagens, resumos em linguagem simples | S | 2 |
 | RF-AIX-026 | Recomendação e personalização de trilha | S | 3 |
 | RF-AIX-027 | Previsão de risco de evasão e intervenção automatizada | S | 3 |
@@ -365,13 +377,13 @@ Requisitos de qualidade (desempenho, segurança, disponibilidade etc.) estão no
 
 | ID | Requisito | P | F |
 |---|---|---|---|
-| RF-AIX-028 | **APEX Vendas** (SDR/closer) em WhatsApp, chat e e-mail: qualificação, dúvidas comerciais, objeções, link de pagamento, agendamento e *handoff* | S | 3 |
+| RF-AIX-028 | **ApeX Vendas** (SDR/closer) em WhatsApp, chat e e-mail: qualificação, dúvidas comerciais, objeções, link de pagamento, agendamento e *handoff* | S | 3 |
 | RF-AIX-029 | Agente de vendas usa **apenas** ofertas válidas do catálogo; não promete resultados, preços ou prazos fora da política | M | 3 |
 | RF-AIX-030 | Agente de vendas respeita *opt-in*, horário, frequência e escopo do canal (atendimento comercial, não assistente geral) 🛡️ | M | 3 |
 | RF-AIX-031 | **Agente de recuperação** de pagamento (carrinho, Pix, boleto, cartão) | S | 3 |
-| RF-AIX-032 | **APEX Suporte**: resolve tickets com base de conhecimento e ferramentas (consultar pedido, reenviar acesso, iniciar reembolso dentro da política) | S | 3 |
+| RF-AIX-032 | **ApeX Suporte**: resolve tickets com base de conhecimento e ferramentas (consultar pedido, reenviar acesso, iniciar reembolso dentro da política) | S | 3 |
 | RF-AIX-033 | **Copiloto de operação**: comandos em linguagem natural (relatório, criar fluxo, ajustar cupom) com aprovação | S | 3 |
-| RF-AIX-034 | **APEX Radar** (analista): perguntas em linguagem natural sobre dados, via camada semântica segura | S | 3 |
+| RF-AIX-034 | **ApeX Radar** (analista): perguntas em linguagem natural sobre dados, via camada semântica segura | S | 3 |
 | RF-AIX-035 | Relatórios semanais automáticos escritos por IA e alertas de anomalia | S | 3 |
 | RF-AIX-036 | Níveis de autonomia por agente (0 sugere · 1 executa com aprovação · 2 executa e notifica · 3 executa e audita) e *HITL* configurável | M | 3 |
 | RF-AIX-037 | Simulação (*sandbox*) de agentes com dados fictícios antes de ativar | M | 3 |
@@ -379,6 +391,8 @@ Requisitos de qualidade (desempenho, segurança, disponibilidade etc.) estão no
 | RF-AIX-039 | Monitor regulatório (alterações de lei/norma relevantes) com resumo ao jurídico 🛡️ | C | 4 |
 | RF-AIX-040 | Construtor de assistentes de instrutor (base de conhecimento própria, tom e regras) | C | 4 |
 | RF-AIX-041 | Servidor MCP somente leitura para expor catálogo/progresso a assistentes externos, com *opt-in* | C | 4 |
+| RF-AIX-042 | **Salvaguardas de IA para menores**: tutor com escopo restrito ao curso, sem perfilamento, retenção reduzida de conversas e sem agentes autônomos de venda ou de WhatsApp com menores; configurável por produto 🛡️🤖 | M | 1 |
+| RF-AIX-043 | **Jogos educacionais gerados por IA** a partir do conteúdo do curso, com revisão do criador; desligados para menores por padrão 🛡️🤖 | C | 4 |
 
 ## 11. OPS — Operações e Back-office
 
@@ -413,7 +427,7 @@ Requisitos de qualidade (desempenho, segurança, disponibilidade etc.) estão no
 
 | ID | Requisito | P | F |
 |---|---|---|---|
-| RF-OPS-016 | Helpdesk com tickets de todos os canais, categorias, prioridades e SLAs | M | 2 |
+| RF-OPS-016 | Helpdesk com tickets de todos os canais, categorias, prioridades e SLAs (ferramenta comprada, integrada ao perfil único; ver ADR-003) | M | 1 |
 | RF-OPS-017 | Central de ajuda (autoatendimento) e base de conhecimento viva, com sugestão de artigos por IA a partir de tickets 🤖 | M | 2 |
 | RF-OPS-018 | Macros, filas, escalonamento e CSAT | M | 2 |
 | RF-OPS-019 | Régua de sucesso do aluno (onboarding, inatividade, risco de evasão) | S | 3 |
@@ -427,7 +441,7 @@ Requisitos de qualidade (desempenho, segurança, disponibilidade etc.) estão no
 | RF-OPS-022 | Ficha acadêmica do aluno e histórico de cursos/certificados | M | 1 |
 | RF-OPS-023 | Declarações (matrícula, conclusão), segunda via e validação de certificados | M | 2 |
 | RF-OPS-024 | Solicitações do aluno (cancelamento, transferência, correção de dados) com prazos | M | 2 |
-| RF-OPS-025 | Onboarding de instrutor: KYC/KYB, contrato eletrônico, dados bancários, termos de cessão de direitos 🛡️ | M | 2 |
+| RF-OPS-025 | Onboarding de criador/instrutor: KYC/KYB, **contrato eletrônico** (define a responsabilidade do criador por conteúdo e por venda a menores e a divisão das obrigações de ECA Digital e LGPD), dados bancários e criação da subconta de recebimento no provedor de split, termos de cessão de direitos 🛡️ | M | 1 |
 | RF-OPS-026 | Painel do instrutor: vendas, repasses, avaliações, alunos, dúvidas | M | 2 |
 | RF-OPS-027 | Pipeline de produção de conteúdo (briefing → roteiro → gravação → edição → legenda → revisão → compliance → publicação) com checklists | S | 2 |
 | RF-OPS-028 | Aprovação de conteúdo e histórico de revisões | M | 2 |
@@ -447,6 +461,7 @@ Requisitos de qualidade (desempenho, segurança, disponibilidade etc.) estão no
 | RF-OPS-037 | Auditoria amostral de atendimentos por IA | S | 3 |
 | RF-OPS-038 | Contratos e renovações B2B com lembretes | C | 3 |
 | RF-OPS-039 | Portal do operador em dispositivo móvel (aprovações e alertas) | C | 4 |
+| RF-OPS-040 | **RIPD** (relatório de impacto) do tratamento de dados de menores e do uso de IA, concluído antes da venda a menores e revisado periodicamente 🛡️ | M | 1 |
 
 ## 12. DAT — Dados e Analytics
 
@@ -477,16 +492,19 @@ Requisitos de qualidade (desempenho, segurança, disponibilidade etc.) estão no
 | RF-PLT-006 | Conectores Zapier/Make | C | 3 |
 | RF-PLT-007 | **Importadores** de alunos e conteúdo de outras plataformas (Hotmart, Kiwify, Eduzz, MemberKit etc.) | S | 2 |
 | RF-PLT-008 | Exportação de dados do instrutor (portabilidade) | S | 2 |
-| RF-PLT-009 | Domínios personalizados e *white-label* (tema, logo, e-mails) | C | 4 |
-| RF-PLT-010 | Billing da plataforma (planos SaaS, medição de uso) | C | 4 |
+| RF-PLT-009 | Domínios personalizados (CNAME com certificado TLS automático) e ***white-label*** por tenant (tema, logo, cores, e-mails com remetente e SPF/DKIM do tenant, textos legais próprios) | M | 1 |
+| RF-PLT-010 | **Billing da plataforma (licença de software)**: planos, ciclo, cobrança do tenant, medição de uso, inadimplência com bloqueio gradual | M | 1 |
 | RF-PLT-011 | *Feature flags* e configuração por tenant | M | 1 |
 | RF-PLT-012 | Observabilidade: logs estruturados, métricas, rastreamento distribuído | M | 1 |
 | RF-PLT-013 | Backups automáticos, restauração testada e recuperação de desastre | M | 1 |
 | RF-PLT-014 | Migrações de banco sem indisponibilidade | M | 1 |
-| RF-PLT-015 | i18n/L10n (pt-BR padrão; estrutura para outros idiomas) | S | 2 |
+| RF-PLT-015 | i18n/L10n: pt-BR e BRL ativos; **textos de interface, e-mails, mensagens, documentos e certificados em catálogos de tradução (nunca fixos no código); preços como valor + moeda; formatação por *locale*, data e fuso**; outros idiomas só na Fase 4 | M | 1 |
 | RF-PLT-016 | PWA instalável com notificações *push* | S | 2 |
 | RF-PLT-017 | Aplicativos nativos iOS/Android | C | 3 |
 | RF-PLT-018 | Marketplace de integrações | C | 4 |
+| RF-PLT-019 | **Onboarding de tenant** (autoatendimento ou assistido): criação da organização, plano, domínio, marca e primeiros usuários, com aceite da licença e do acordo de tratamento de dados e checklist de ativação | M | 1 |
+| RF-PLT-020 | **Console da plataforma** (super-admin): criar, suspender e encerrar tenants, ver uso, plano e cobrança, com personificação auditada e sem acesso a segredos | M | 1 |
+| RF-PLT-021 | Planos, limites e *entitlements* por tenant (alunos ativos, armazenamento, minutos de vídeo, créditos de IA, produtos) aplicados por cota e *feature flag* | M | 1 |
 
 ---
 
@@ -581,6 +599,47 @@ Funcionalidade: Chargeback   # RF-PAY-023
     Quando o sistema recebe o aviso
     Então um pacote de evidências (aceite de termos, logs de acesso, entrega) é montado
     E um responsável é notificado antes do prazo do PSP
+
+Funcionalidade: Compra de menor com conta de responsável   # RF-IAM-014, 015, 023, RF-CAT-027, RF-PAY-047
+  Cenário: Menor sem responsável vinculado
+    Dado um visitante que informa data de nascimento de menor de 18 anos
+    Quando ele tenta concluir o cadastro ou a compra
+    Então o cadastro fica pendente de vínculo com um responsável legal verificado
+    E nenhuma compra é criada e nenhum dado além do mínimo é tratado
+
+  Cenário: Compra autorizada pelo responsável
+    Dado um menor vinculado a um responsável com consentimento parental registrado
+    Quando o menor escolhe um produto cuja faixa etária permite a sua idade
+    Então o responsável recebe o pedido de autorização e paga em seu nome
+    E o pedido só é entregue após a autorização, com prova registrada (versão, data/hora, método)
+    E o painel do responsável mostra a compra e a atividade do menor
+
+  Cenário: Produto não permitido à faixa etária
+    Dado um produto cuja faixa etária declarada pelo criador exclui o menor
+    Quando o menor tenta comprá-lo
+    Então a compra é bloqueada com mensagem clara, sem alternativa de burlar a regra
+
+Funcionalidade: Onboarding de tenant white-label   # RF-PLT-009, 010, 019, 020, 021, RF-IAM-022, RF-OPS-025
+  Cenário: Empresa cria o seu ambiente
+    Dado uma empresa que aceitou a licença e o acordo de tratamento de dados
+    Quando ela conclui o onboarding com plano, domínio, marca e primeiros usuários
+    Então o ambiente fica acessível no domínio configurado, com a marca e os e-mails do tenant
+    E os limites do plano são aplicados e a cobrança da licença é iniciada
+    E nenhum dado do tenant é visível a outro tenant
+
+  Cenário: Licença inadimplente
+    Dado um tenant com a cobrança da licença vencida além da carência
+    Quando o prazo de bloqueio gradual se esgota
+    Então os recursos de criação são bloqueados, mas os alunos mantêm o acesso ao que já compraram
+    E o tenant recebe aviso prévio por e-mail antes de cada etapa
+
+Funcionalidade: Split de pagamento para o criador   # RF-PAY-041, 042, 043, RF-OPS-025
+  Cenário: Venda de curso de criador
+    Dado um criador com subconta de recebimento aprovada e regra de divisão definida no produto
+    Quando o pagamento é confirmado
+    Então o valor é dividido entre criador, afiliado (se houver) e plataforma conforme a regra
+    E o repasse do criador fica retido até o fim do prazo de arrependimento
+    E, no reembolso, a parte de cada um é estornada no ledger
 ```
 
 ## 15. Contagem por módulo
@@ -590,20 +649,20 @@ Funcionalidade: Chargeback   # RF-PAY-023
 <!-- COUNTS:START -->
 | Módulo | Total | Must | Should | Could | Fase 1 | Fase 2 | Fase 3 | Fase 4 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| IAM | 22 | 12 | 8 | 2 | 14 | 4 | 3 | 1 |
-| CAT | 25 | 14 | 10 | 1 | 16 | 8 | 0 | 1 |
-| LMS | 40 | 23 | 11 | 6 | 17 | 14 | 7 | 2 |
-| MED | 20 | 9 | 9 | 2 | 11 | 5 | 3 | 1 |
+| IAM | 23 | 15 | 8 | 0 | 17 | 5 | 1 | 0 |
+| CAT | 27 | 15 | 12 | 0 | 19 | 8 | 0 | 0 |
+| LMS | 41 | 23 | 12 | 6 | 17 | 15 | 7 | 2 |
+| MED | 21 | 9 | 9 | 3 | 11 | 5 | 3 | 2 |
 | LIV | 30 | 18 | 10 | 2 | 0 | 22 | 7 | 1 |
-| ENG | 20 | 9 | 7 | 4 | 1 | 14 | 4 | 1 |
-| PAY | 46 | 20 | 20 | 6 | 18 | 21 | 5 | 2 |
-| MKT | 25 | 14 | 9 | 2 | 2 | 19 | 4 | 0 |
+| ENG | 20 | 10 | 6 | 4 | 1 | 14 | 4 | 1 |
+| PAY | 47 | 22 | 19 | 6 | 22 | 18 | 5 | 2 |
+| MKT | 26 | 14 | 10 | 2 | 2 | 20 | 4 | 0 |
 | CRM | 19 | 10 | 5 | 4 | 0 | 12 | 6 | 1 |
-| AIX | 41 | 22 | 16 | 3 | 15 | 9 | 14 | 3 |
-| OPS | 39 | 23 | 14 | 2 | 8 | 21 | 9 | 1 |
+| AIX | 43 | 23 | 16 | 4 | 16 | 9 | 14 | 4 |
+| OPS | 40 | 24 | 14 | 2 | 11 | 19 | 9 | 1 |
 | DAT | 12 | 6 | 4 | 2 | 1 | 7 | 4 | 0 |
-| PLT | 18 | 8 | 5 | 5 | 6 | 5 | 4 | 3 |
-| **Total** | **357** | **188** | **128** | **41** | **109** | **161** | **70** | **17** |
+| PLT | 21 | 14 | 4 | 3 | 12 | 4 | 4 | 1 |
+| **Total** | **370** | **203** | **129** | **38** | **129** | **158** | **68** | **15** |
 <!-- COUNTS:END -->
 
-> **Leitura:** a Fase 1 tem 109 requisitos (dos quais a maioria *Must*), concentrados em IAM, CAT, LMS, MED, PAY, OPS (fiscal/compliance) e no núcleo de IA. O ao vivo (LIV), marketing (MKT) e CRM entram na Fase 2 — o MVP **vende e entrega** antes de **crescer e automatizar**.
+> **Leitura:** a Fase 1 tem **129** requisitos (eram 109 antes das decisões de 28–30/12/2026), concentrados em IAM, CAT, LMS, MED, PAY, OPS (fiscal/compliance) e no núcleo de IA. As decisões acrescentaram à Fase 1 o **white-label por tenant** e a licença de software (PLT-009, 010, 019–021, IAM-022), o **split de pagamento** para criadores (PAY-041…043), o **pacote de menores** (IAM-014/015/023, CAT-027, PAY-047, AIX-042, OPS-040), a **base i18n** (PLT-015, CAT-025) e o **link público/*embed*** (CAT-026). O ao vivo (LIV), marketing (MKT) e CRM seguem na Fase 2 — o MVP **vende e entrega** antes de **crescer e automatizar**.

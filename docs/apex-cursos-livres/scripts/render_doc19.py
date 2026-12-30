@@ -22,13 +22,16 @@ def main() -> int:
         return 1
     out = res.stdout
     first, rest = out.split("\n", 1)
-    rest = rest.replace("### Esforço por épico", "#### Esforço por épico").replace("### Esforço × capacidade", "#### Esforço × capacidade")
+    rest = (rest.replace("### Esforço por épico", "#### Esforço por épico").replace("### Esforço × capacidade", "#### Esforço × capacidade")
+            .replace("### Reconciliação com a estimativa anterior", "#### Reconciliação com a estimativa anterior"))
 
     rows = list(csv.DictReader((ROOT / "backlog" / "backlog-fase1.csv").open(encoding="utf-8")))
-    lines = ["| ID | Épico | História | Requisitos | Tam. | Núcleo |", "|---|---|---|---|:-:|:-:|"]
+    labels = {"kept": "mantida", "resized": "reestimada", "bought": "compra (hip.)", "absorbed": "compra (hip.)",
+              "grew": "ampliada", "new": "nova"}
+    lines = ["| ID | Épico | História | Requisitos | Tam. | Antes | Mudança | Núcleo |", "|---|---|---|---|:-:|:-:|---|:-:|"]
     for r in rows:
         reqs = ", ".join(x.replace("RF-", "") for x in r["requirements"].split(";") if x) or "—"
-        lines.append(f"| {r['id']} | {r['epic']} | {r['title']} | {reqs} | {r['size']} | {'✔' if r['core'] == 'Y' else ''} |")
+        lines.append(f"| {r['id']} | {r['epic']} | {r['title']} | {reqs} | {r['size']} | {r['prev_size'] or '—'} | {labels[r['change']]} | {'✔' if r['core'] == 'Y' else ''} |")
     stories = "\n".join(lines)
 
     mm = re.match(r"COVERAGE OK: (\d+) stories; (\d+)/(\d+) Phase 1 Must requirements covered; (\d+)/(\d+) Phase 1 Should covered", first)

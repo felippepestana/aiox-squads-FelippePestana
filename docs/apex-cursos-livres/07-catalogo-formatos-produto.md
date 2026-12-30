@@ -1,8 +1,8 @@
 # 07 — Catálogo de Formatos de Produto Educacional
 
-> **APEX Plataforma de Cursos Livres** · Documento 07 · v1.0 · 21/10/2026 · Status: **Rascunho para validação**
+> **ApeX Plataforma de Cursos Livres** · Documento 07 · v1.0 · 21/10/2026 · Status: **Rascunho para validação**
 
-A APEX vende **produtos educacionais** em formatos distintos sob **um único catálogo, um checkout e um perfil de aluno**. Este documento define cada formato, suas regras e o que muda no sistema (módulos e requisitos relacionados no [Doc 05](05-requisitos-funcionais.md)).
+A ApeX vende **produtos educacionais** em formatos distintos sob **um único catálogo, um checkout e um perfil de aluno**. Este documento define cada formato, suas regras e o que muda no sistema (módulos e requisitos relacionados no [Doc 05](05-requisitos-funcionais.md)).
 
 ## 1. Visão geral
 
@@ -57,7 +57,7 @@ classDiagram
 | F-05 | **Webinar** (ao vivo e *evergreen*) | Sala ao vivo + replay | Grátis / pago | Participação | Sim | 2 |
 | F-06 | **Workshop ao vivo** | Sala interativa + materiais | Pago (lotes) | Participação / conclusão | Sim | 2 |
 | F-07 | **Mentoria / plantão** | Agenda + sala | Sessão / pacote | Opcional | Sim | 3 |
-| F-08 | **Assinatura (APEX Pass)** | Acesso a catálogo/comunidade | Recorrente | Conforme item | Opcional | 2 |
+| F-08 | **Assinatura (ApeX Pass)** | Acesso a catálogo/comunidade | Recorrente | Conforme item | Opcional | 2 |
 | F-09 | **Desafio / bootcamp** | Sequência diária + comunidade | Grátis / pago | Conclusão | Parcial | 2 |
 | F-10 | **Comunidade** | Espaço + eventos | Assinatura / bônus | — | Opcional | 2 |
 | F-11 | **Evento / summit** (multissessão) | Programação + replays | Ingresso / passe | Participação | Sim | 3 |
@@ -135,7 +135,7 @@ classDiagram
 | **Preço** | Lotes de ingresso; capacidade rígida; lista de espera |
 | **Entrega** | Materiais prévios, sala, gravação (opcional), pós-evento com resumo e próximos passos |
 | **Certificado** | Participação ou conclusão (se houver atividade avaliada) |
-| **Cancelamento** | Remarcação/reembolso conforme política; reembolso integral em 7 dias da compra ou se o evento for cancelado pela APEX |
+| **Cancelamento** | Remarcação/reembolso conforme política; reembolso integral em 7 dias da compra ou se o evento for cancelado pela ApeX |
 
 ### F-07 · Mentoria / plantão
 
@@ -147,7 +147,7 @@ classDiagram
 | **Dados** | Notas privadas; gravação somente com consentimento de ambos |
 | **Compliance** | Sem aconselhamento de profissão regulamentada sem habilitação do mentor (ver Doc 16) |
 
-### F-08 · Assinatura (APEX Pass)
+### F-08 · Assinatura (ApeX Pass)
 
 | Item | Regra |
 |---|---|
@@ -166,7 +166,7 @@ classDiagram
 |---|---|
 | **Formato** | 5–30 dias, uma missão por dia, check-ins, comunidade, prêmios |
 | **Uso** | Aquisição (gratuito) ou retenção (assinantes) |
-| **Gamificação** | Pontos/selos/ranking; *streaks* **desativadas por padrão para menores** |
+| **Gamificação** | Pontos/selos/ranking; *streaks* **desativadas por padrão para menores** (que podem comprar desde a Fase 1, com conta de responsável) |
 | **Certificado** | Conclusão por missões cumpridas |
 
 ### F-10 · Comunidade
@@ -194,7 +194,7 @@ classDiagram
 | **Fluxo** | Inscrição → prova (tempo, tentativas) → nota → emissão |
 | **Integridade** | Banco de questões, aleatorização, janela de tempo, detecção de padrões; proctoring leve (opcional) |
 | **Emissão** | Certificado com validação pública e, opcionalmente, **Open Badge 3.0** |
-| **Linguagem** | "Certificação APEX de competência em X". **Não** sugerir habilitação profissional regulamentada |
+| **Linguagem** | "Certificação ApeX de competência em X". **Não** sugerir habilitação profissional regulamentada |
 
 ### F-13 · Kit / bundle
 
@@ -273,7 +273,7 @@ Todo certificado: **código único + QR + página pública de verificação + po
 |---|---|
 | Até 7 dias corridos da compra | Reembolso integral automático (CDC art. 49), independentemente do progresso |
 | Garantia estendida (opcional por produto) | Prazo adicional configurável (ex.: 15/30 dias), com critérios claros exibidos antes da compra |
-| Evento cancelado pela APEX | Reembolso integral ou remarcação à escolha do consumidor |
+| Evento cancelado pela ApeX | Reembolso integral ou remarcação à escolha do consumidor |
 | Fora dos prazos | Conforme contrato e legislação, com análise caso a caso (fila do suporte) |
 
 > Racional: a posição mais conservadora e favorável ao consumidor reduz risco jurídico e de *chargeback*; é consistente com os requisitos RF-PAY-010 e RF-PAY-022.
@@ -304,4 +304,5 @@ Todo certificado: **código único + QR + página pública de verificação + po
 ## 6. Evolução
 
 - Novos formatos entram por **tipo de produto + esquema de campos + regra de *entitlement***; o checkout e o ledger não mudam.
-- Formatos candidatos pós-Fase 4: **simulados**, **cursos com projeto avaliado por banca**, **conteúdo patrocinado**, **audiobooks**, **trilhas por IA sob demanda** (com revisão pedagógica).
+- Formatos candidatos pós-Fase 4: **simulados**, **cursos com projeto avaliado por banca**, **conteúdo patrocinado**, **trilhas por IA sob demanda** (com revisão pedagógica).
+- **Decidido em 28–30/12/2026 (Q-07):** **audiobook** (RF-MED-021) e **jogos educacionais por IA** (RF-AIX-043) entram no escopo como *Could*, planejados para a **Fase 4** (a decisão disse "Fase 3 ou 4"; adotada a Fase 4 por depender de IA e mídia já estáveis — ajustar se o patrocinador preferir a Fase 3).

@@ -1,199 +1,229 @@
-# 15 — Identidade Visual APEX
+# 15 — Identidade Visual ApeX
 
-> **APEX Plataforma de Cursos Livres** · Documento 15 · v1.0 · 21/10/2026 · Status: **Proposta criada, pendente de busca de marca (INPI) e revisão de designer**
-> **Brandboard visual (artefato):** <https://claude.ai/artifact/AAF3PDitweqB3kpTZnZHCF> *(privado; compartilhar pelo menu da página)*
-> Arquivos: [`brand/`](brand/) — logotipos SVG, [`tokens.css`](brand/tokens.css), [`tokens.json`](brand/tokens.json), [`brandboard.html`](brand/brandboard.html)
+> **ApeX Plataforma de Cursos Livres** · Documento 15 · v1.2 · 30/12/2026 · Status: **marca única ApeX decidida (Q-06, ADR-012); pendente de busca de marca (INPI) e de validação do dono da marca**
+> Arquivos: [`brand/`](brand/) — símbolo em SVG ([`assets/`](brand/assets/)), [`tokens.css`](brand/tokens.css), [`tokens.json`](brand/tokens.json), [`brandboard.html`](brand/brandboard.html)
+> Fonte da marca: [`docs/brand/README.md`](../brand/README.md) e [`ApeX-Brandbook-v1.0.pdf`](../brand/ApeX-Brandbook-v1.0.pdf) (Manual de Identidade Visual v1.0, 2026)
+
+> **O que mudou na v1.2.** A v1.0 deste documento propunha uma "família compatível" com a ApeX: fundo claro, índigo como cor principal, fonte Sora e a grafia "APEX". A decisão **Q-06 (28–30/12/2026)** foi usar **a mesma marca ApeX**. Por isso este documento **volta** ao fundo carbono, às superfícies grafite, ao laranja reservado à ação e à fonte de títulos Space Grotesk, e **unifica a grafia em "ApeX"**. Índigo, Névoa e Sora foram retirados. O brandboard privado publicado antes (com índigo) está **desatualizado** e não deve ser compartilhado.
 
 ## 1. Contexto e decisões
 
 | Decisão | Escolha | Motivo | Estado |
 |---|---|---|---|
-| **Nome** | **APEX Plataforma de Cursos Livres** (nome completo) · **APEX** (uso corrente) · **APEX Cursos Livres** (descritor em peças formais) | Nome pedido pelo patrocinador; "ápice" traduz a promessa de chegar ao ponto mais alto | Definido |
-| **Relação com a marca "ApeX" existente** | **Família compatível, marca própria.** Mantém o **laranja `#FF6B00`**, as fontes **Inter** e **JetBrains Mono** e o conceito de ápice; troca o fundo carbono por **índigo + claro como padrão** e a fonte de títulos por **Sora** | O repositório já contém o brandbook "ApeX" (portal de RH, estética escura, laranja de ação). A nova marca é educacional (claro, acolhedora) mas pode conviver no mesmo ecossistema | **Proposta — depende da decisão Q-06** |
-| **Conceito** | O **ponto mais alto de quem aprende**: um pico (Λ) com um ponto laranja acima, que também lê como uma **pessoa de braços erguidos** | Uma forma, duas leituras (trajetória + pessoa) | Definido |
+| **Nome** | **ApeX Plataforma de Cursos Livres** (nome completo) · **ApeX** (uso corrente) · **ApeX Cursos Livres** (descritor em peças formais) | Nome pedido pelo patrocinador, agora com a grafia da marca existente | Definido |
+| **Relação com a marca "ApeX" existente** | **Mesma marca.** Paleta, tipografia e sistema de interface do brandbook v1.0, sem variações próprias | Decisão Q-06; evita manter duas marcas e dois registros | **Decidido (ADR-012)** |
+| **Grafia** | **ApeX** (A e X maiúsculos, "pe" minúsculo). Em texto corrido e em nomes de produto: "ApeX Tutor", "ApeX Pass". Identificadores técnicos (arquivos, variáveis, domínios, `--apx-*`) seguem em minúsculas | A grafia do brandbook é "ApeX"; a v1.0 deste documento usava "APEX" | Decidido — reversível (se o dono da marca preferir "APEX", troca-se em um lugar só) |
+| **Conceito** | **Ápice**: o ponto mais alto de competência. O símbolo une a letra **A** a um vetor ascendente que ultrapassa o próprio ápice; o travessão âmbar marca a transição e o ponto no topo representa a medida exata do potencial | Texto do brandbook v1.0 | Definido (brandbook) |
+| **Posicionamento visual** | **Premium escuro** com acentos laranja: alta performance, precisão técnica nos dados, vanguarda | Brandbook v1.0 | Definido (brandbook) |
 | **Tagline** | **"Seu ápice começa aqui."** | Curta, promissora sem prometer resultado | Proposta |
 
-> ⚠️ **Risco de marca (R-10):** "APEX/Apex" é um nome **muito comum**, inclusive em software e tecnologia, e já existe a marca "ApeX" neste projeto. **Nenhuma busca de anterioridade no INPI foi feita.** Antes de investir em domínio, mídia ou registro, é necessário consultar as classes **9** (software), **35** (comércio/publicidade), **41** (educação) e **42** (SaaS/tecnologia), idealmente com um advogado de propriedade intelectual. Disponibilidade de domínio e perfis em redes **não foi verificada**; sugestões como `apexcursoslivres.com.br` são apenas ideias a conferir no Registro.br.
+> ⚠️ **Risco de marca (R-10):** "Apex/ApeX" é um nome **muito comum**, inclusive em software e tecnologia, e a marca já é usada pelo produto de RH deste repositório. Com a decisão de marca única, a **busca de anterioridade no INPI deve ser feita para a marca como um todo**, e não só para a plataforma de cursos. **Nenhuma busca foi feita.** Antes de investir em domínio, mídia ou registro, consultar as classes **9** (software), **35** (comércio/publicidade), **41** (educação) e **42** (SaaS/tecnologia), idealmente com advogado de propriedade intelectual. A decisão de marca única também significa que uma colisão encontrada afeta **os dois produtos**. Disponibilidade de domínio e de perfis em redes **não foi verificada**; `apexcursoslivres.com.br` é só uma ideia a conferir no Registro.br.
+
+> **Risco de posicionamento (a validar com o dono da marca):** o brandbook posiciona a ApeX como "Behavioral Intelligence" para RH. A plataforma de cursos usa a mesma marca com outro descritor ("Plataforma de Cursos Livres"). Isso reaproveita reconhecimento, mas pode confundir quem conhece só um dos produtos. Quando houver pesquisa com clientes (G0), vale perguntar se o descritor basta.
 
 ## 2. Arquitetura de marca
 
 ```text
-APEX Plataforma de Cursos Livres        ← marca-mãe (produto: a plataforma)
-├── APEX Pass            assinatura do catálogo
-├── APEX Certificados    emissão e verificação pública
-├── APEX Tutor           tutor de IA do aluno
-├── APEX Studio          criação de cursos com IA (instrutor)
-├── APEX Radar           analytics conversacional (gestão)
-├── APEX Vendas          assistente comercial de IA
-├── APEX Guardian        compliance (interno; aparece ao instrutor como "Verificação de conformidade")
-└── APEX para Empresas   licenças corporativas (B2B)
+ApeX Plataforma de Cursos Livres        ← marca-mãe (produto: a plataforma)
+├── ApeX Pass            assinatura do catálogo
+├── ApeX Certificados    emissão e verificação pública
+├── ApeX Tutor           tutor de IA do aluno
+├── ApeX Studio          criação de cursos com IA (instrutor)
+├── ApeX Radar           analytics conversacional (gestão)
+├── ApeX Vendas          assistente comercial de IA
+├── ApeX Guardian        compliance (interno; aparece ao instrutor como "Verificação de conformidade")
+└── ApeX para Empresas   licenças corporativas (B2B)
 ```
 
-Regra de nomenclatura: **"APEX" + palavra funcional em português do Brasil, sem criar siglas novas**. Agentes de IA sempre exibem o selo **IA**.
+Regra de nomenclatura: **"ApeX" + palavra funcional em português do Brasil, sem criar siglas novas**. Agentes de IA sempre exibem o selo **IA**.
+
+**Clientes white-label (ADR-001).** Cada cliente da plataforma (empresa ou criador) pode ter **suas cores, logotipo e domínio** (RF-PLT-009). O tema do cliente troca **só** a cor de ação e o logotipo; a cor de ação do cliente passa pela mesma verificação de contraste da marca (ver comentário no topo de [`tokens.css`](brand/tokens.css)). Se a marca ApeX aparece nos ambientes dos clientes (por exemplo, "Feito com ApeX") ou não aparece, é **cláusula do contrato de licença (L-18)** e **ainda não foi decidido**.
 
 ## 3. Logotipo
 
-### 3.1 Construção
+### 3.1 Construção (do brandbook v1.0)
 
-- **Símbolo:** um traço em Λ (pico) de espessura 9 em um quadro 64×64, juntas e terminais arredondados, com um **ponto de diâmetro 13** acima do vértice, em laranja. Arquivo: `apex-symbol.svg`.
-- **Logotipo (wordmark):** as letras **A, P, E, X** desenhadas com o **mesmo traço (espessura 8)** e terminais arredondados; o **A é o próprio pico, sem a barra**, com o ponto flutuando acima. Desenhado em traços geométricos (sem fonte), portanto **independente de fontes instaladas**.
-- **Ícone de app:** quadrado arredondado (raio 28/128) em **índigo**, símbolo branco e ponto laranja. Arquivo: `apex-app-icon.svg`.
-- **Favicon:** versão com traço mais grosso para 32 e 16 px. Arquivo: `apex-favicon.svg`.
+- **Símbolo:** a letra **A** em dois traços paralelos de cantos vivos (junta em ponta), um **traço ascendente** à direita do A (o vetor de crescimento), um **travessão âmbar** no A e um **ponto âmbar** no topo do traço. Cor: A e traço em **laranja `#FF6B00`**; travessão e ponto em **âmbar `#F59E0B`**.
+- **Assinatura horizontal e vertical:** símbolo + palavra **"ApeX"** em Space Grotesk Bold, com **"Ape" em branco** (ou carbono sobre fundo claro) e **"X" em laranja**. No brandbook, a assinatura horizontal leva abaixo uma linha de descritor em JetBrains Mono com espaçamento largo; para esta plataforma o descritor é **"PLATAFORMA DE CURSOS LIVRES"**.
+- **Monograma / favicon / launcher:** símbolo sobre um quadrado arredondado grafite (`#171717`) no brandbook. Os arquivos deste repositório usam fundo carbono `#020202` (ver 3.2).
+- **Versão contorno (neon):** símbolo em traços finos, para uso sobre fotografias.
 
 ### 3.2 Versões e uso
 
 | Arquivo | Uso |
 |---|---|
-| `apex-logo.svg` | Principal: letras índigo `#4338CA` + ponto laranja, sobre claro |
-| `apex-logo-reverse.svg` | Sobre fundos escuros (letras brancas, ponto laranja) |
-| `apex-logo-mono-ink.svg` | Uma cor, sobre claro (Ink `#0B1020`) — documentos, carimbos, impressão P&B |
-| `apex-logo-mono-white.svg` | Uma cor, sobre fundos coloridos (branco) |
-| `apex-symbol.svg` / `apex-symbol-reverse.svg` | Símbolo isolado (avatar, selo, marca d'água) |
-| `apex-app-icon.svg`, `apex-favicon.svg` | Aplicativos, navegador |
+| `assets/apex-symbol.svg` | Símbolo sólido, cores oficiais. Principal, sobre fundos escuros (e sobre claros, conforme o brandbook) |
+| `assets/apex-symbol-outline.svg` | Contorno neon; sobre fotos ou imagens |
+| `assets/apex-symbol-mono-ink.svg` | Uma cor, carbono `#020202`; documentos, carimbos e impressão em preto e branco |
+| `assets/apex-symbol-mono-white.svg` | Uma cor, branco; sobre fundos coloridos ou escuros quando só uma cor é possível |
+| `assets/apex-app-icon.svg` | Ícone de aplicativo / launcher (128 px, cantos 28) |
+| `assets/apex-favicon.svg` | Navegador (32 e 16 px) |
 
-- **Área de respiro:** margem **x** em todos os lados, com **x = diâmetro do ponto** (11,2 unidades na grade do logotipo).
-- **Tamanho mínimo:** logotipo **72 px** de largura (digital) ou **20 mm** (impresso); símbolo **16 px**.
-- **Não fazer:** letras em laranja · esticar ou comprimir · adicionar a barra do A · versão colorida sobre índigo (contraste baixo) · efeitos, sombras e degradês · recolorir fora das versões oficiais · redesenhar.
+- **Área de respiro:** margem mínima equivalente à altura do travessão âmbar em todos os lados (brandbook).
+- **Tamanho mínimo:** **24 px de altura** (símbolo) e **96 px de largura** (assinatura horizontal) — brandbook.
+- **Não fazer (brandbook):** alterar as cores oficiais ou aplicar degradês não previstos · rotacionar, distorcer, espelhar ou adicionar sombras duras · usar o logotipo laranja sobre fundo âmbar ou laranja (contraste insuficiente).
 
-### 3.3 Verificação feita
+### 3.3 Como os arquivos foram feitos e o que não foi feito
 
-Os oito SVGs foram **renderizados em Chromium** sobre fundos claro, escuro, índigo e cinza, e vistos nos tamanhos normal, de app e de favicon (32 e 16 px). Um defeito foi encontrado e corrigido durante a verificação do brandboard: ao reutilizar o logotipo via `<symbol>`, a origem do `viewBox` cortava a barra inferior do "E" (parecia "F"); os arquivos `.svg` isolados nunca tiveram o problema.
+Os seis SVGs **reproduzem a geometria vetorial do símbolo** contida no PDF do brandbook v1.0 (traços e coordenadas lidos do próprio PDF, não redesenhados). Foram **renderizados em Chromium** sobre fundos escuro e claro e conferidos contra a página do brandbook. Limites:
 
-> **Limites:** o desenho das letras é uma proposta construída por geometria; **não passou por revisão de um designer nem por teste de reconhecimento**. Recomenda-se refino tipográfico profissional antes do registro.
+- **Os arquivos-fonte oficiais (Illustrator ou Figma) não estão no repositório.** Os SVGs devem ser **substituídos pelos arquivos oficiais** assim que o dono da marca os fornecer.
+- **Não há SVG da assinatura (símbolo + "ApeX")**: as letras dependem da Space Grotesk Bold convertida em curvas, e esse vetor não está disponível. Até lá, a assinatura é montada com texto em Space Grotesk Bold ao lado do símbolo (como faz o [`brandboard.html`](brand/brandboard.html)).
+- Os arquivos da v1.0 deste documento (símbolo Λ com ponto laranja, letras geométricas e variantes índigo) foram **removidos**.
+- O ícone de aplicativo e o favicon deste repositório usam fundo carbono; o brandbook mostra o monograma sobre grafite. Se o dono da marca preferir o grafite, é uma troca de cor no SVG.
 
 ## 4. Cor
 
-### 4.1 Paleta principal
+### 4.1 Paleta oficial (brandbook v1.0)
 
-| Nome | Hex | Papel | Observação |
+| Nome | Hex | Papel | Token |
 |---|---|---|---|
-| **Índigo Cume** | `#4338CA` | Ação principal, links, logotipo | Texto branco sobre ele: **7,90:1** |
-| **Laranja Ápice** | `#FF6B00` | Ponto do símbolo, conclusão, botão de compra | **Sempre com texto Ink (6,63:1)**; **nunca** como texto sobre claro |
-| **Ink** | `#0B1020` | Texto principal, fundo escuro | 18,93:1 sobre branco |
-| **Névoa** | `#F6F7FB` | Fundo de página | Neutro com viés azul |
-| **Laranja 700** | `#B84700` | Único laranja permitido para **texto** sobre claro | 5,33:1 sobre branco |
-| **Índigo claro** | `#9A9CFF` | Ação e links no **tema escuro** | 8,07:1 sobre `#070A14` |
+| **Carbono Profundo** | `#020202` | Fundo principal, imersão e foco | `--apx-bg` (escuro) |
+| **Grafite de Interface I** | `#0A0A0A` | Cartões e painéis | `--apx-surface` |
+| **Grafite de Interface II** | `#171717` | Divisores, bordas, estado hover | `--apx-surface-2`, `--apx-line` |
+| **Laranja Elétrico** | `#FF6B00` | **Ações primárias**, destaques, ícones ativos. **Reservado à ação.** Texto sobre laranja: `#020202` | `--apx-primary` |
+| **Âmbar de Transição** | `#F59E0B` | Progresso intermediário e alertas suaves. **Nunca em botão primário** | `--apx-progress`, `--apx-warn` |
+| **Branco Puro** | `#FFFFFF` | Texto corrido e alto contraste | `--apx-fg` (escuro) |
+| **Vermelho de Alerta** | `#E5484D` | Erros e estados destrutivos | `--apx-bad` |
 
-Escala completa (índigo 50–950, laranja, neutros) em [`brand/tokens.css`](brand/tokens.css) e [`tokens.json`](brand/tokens.json), **gerados a partir de uma única fonte** (`scripts/gen_tokens.py`), com verificação de que CSS e JSON coincidem.
+**Proporção de uso (brandbook):** 60% carbono · 20% grafite I · 8% grafite II · 7% laranja · 2% âmbar · 3% branco.
 
-### 4.2 Papéis semânticos (claro / escuro)
+Cores **derivadas** para a plataforma (não constam do brandbook e dependem da validação do dono da marca): neutros `#9A9A9A`, `#5B5B5B` e `#3A3A3A` (texto secundário e bordas fortes), os tons claros do tema claro (`#F4F4F4`, `#ECECEC`, `#D8D8D8`, `#B8B8B8`) e os fundos de estado (`#2A1400`, `#2B1D04`, `#230E0F` no escuro; `#FFE8D4`, `#FFF1D6`, `#FDECEA` no claro). A escala completa está em [`tokens.css`](brand/tokens.css) e [`tokens.json`](brand/tokens.json), **gerados de uma única fonte** (`scripts/gen_tokens.py`).
 
-| Papel | Claro | Escuro |
+### 4.2 Papéis semânticos (escuro = padrão / claro)
+
+| Papel | Escuro (padrão) | Claro |
 |---|---|---|
-| Fundo / superfície | `#F6F7FB` / `#FFFFFF` | `#070A14` / `#0F1426` |
-| Texto / texto secundário | `#0B1020` / `#4B5470` | `#EDEFF7` / `#A9B0CC` |
-| Primário / sobre primário | `#4338CA` / `#FFFFFF` | `#9A9CFF` / `#070A14` |
-| Acento / sobre acento | `#FF6B00` / `#0B1020` | `#FF7A1A` / `#070A14` |
-| Sucesso (texto / fundo) | `#0E7C3A` / `#E6F6EC` | `#3DD68C` / `#0E2A1E` |
-| Alerta | `#9A5B00` / `#FFF4DB` | `#FBBF24` / `#2B2208` |
-| Erro | `#C4271B` / `#FDECEA` | `#FF8A80` / `#2E1513` |
-| Informação | `#1D5FD1` / `#E8F0FD` | `#7FB2FF` / `#0F1F3A` |
+| Fundo / superfície / superfície 2 | `#020202` / `#0A0A0A` / `#171717` | `#F4F4F4` / `#FFFFFF` / `#ECECEC` |
+| Texto / texto secundário | `#FFFFFF` / `#9A9A9A` | `#020202` / `#5B5B5B` |
+| Ação / texto sobre ação | `#FF6B00` / `#020202` | `#FF6B00` / `#020202` |
+| Texto de destaque (laranja como texto) | `#FF6B00` | `#A84300` |
+| Progresso / alerta | `#F59E0B` (fundo `#2B1D04`) | `#A94C07` (fundo `#FFF1D6`) |
+| Concluído / ativo | `#FF6B00` (fundo `#2A1400`) | `#A84300` (fundo `#FFE8D4`) |
+| Erro | `#E5484D` (fundo `#230E0F`) | `#C0353A` (fundo `#FDECEA`) |
+| Foco | `#FF6B00` | `#020202` |
+
+**Estados** (brandbook): **laranja = concluído/ativo**, **âmbar = progresso intermediário**, **grafite = neutro**. Não há cor própria de "informação": informação usa texto e superfície neutros.
 
 ### 4.3 Contraste verificado (WCAG 2.2)
 
-**36 pares de texto e fundo** (18 por tema) foram calculados e **todos passam em AA** (≥ 4,5:1); o menor valor é **4,73:1**. Destaques:
+O gerador de tokens **calcula e exige** a razão de contraste de cada par de texto (≥ 4,5:1) e de cada par não textual (≥ 3:1) e **falha** se algum par ficar abaixo. Na versão atual: **19 pares de texto por tema (38 no total)**, mais 2 pares de foco por tema, todos aprovados. **Pior caso: 4,70:1 no tema escuro** (vermelho `#E5484D` sobre o fundo de erro `#230E0F`) e **4,82:1 no tema claro** (vermelho `#C0353A` sobre `#FDECEA`). Destaques:
 
-| Par | Razão | Resultado |
+| Par | Razão |
+|---|---|
+| Branco sobre carbono `#020202` | 20,75:1 |
+| Texto secundário `#9A9A9A` sobre carbono | 7,37:1 |
+| Carbono `#020202` sobre laranja `#FF6B00` (rótulo de botão) | 7,27:1 |
+| Laranja `#FF6B00` como texto sobre carbono / sobre grafite I | 7,27:1 / 6,93:1 |
+| Âmbar `#F59E0B` sobre grafite I | 9,22:1 |
+| Texto `#020202` sobre `#F4F4F4` (tema claro) | 18,86:1 |
+| Texto de destaque `#A84300` sobre branco (tema claro) | 6,06:1 |
+| Foco laranja sobre carbono | 7,27:1 |
+
+Para imprimir a tabela completa: `python3 scripts/gen_tokens.py --table`.
+
+**Combinações que reprovam e estão proibidas:**
+
+| Par | Razão | Regra |
 |---|---|---|
-| Ink sobre branco | 18,93:1 | AA |
-| Índigo `#4338CA` sobre branco / branco sobre índigo | 7,90:1 | AA |
-| Ink sobre laranja `#FF6B00` | 6,63:1 | AA |
-| **Laranja `#FF6B00` sobre branco (texto)** | **2,86:1** | **Reprova — não usar** |
-| **Branco sobre laranja** | **2,86:1** | **Reprova — não usar** |
-| Laranja 700 sobre branco | 5,33:1 | AA |
-| Texto `#EDEFF7` sobre `#070A14` | 17,21:1 | AA |
-| Índigo claro sobre `#070A14` | 8,07:1 | AA |
+| Laranja `#FF6B00` como **texto** sobre branco | 2,86:1 | No tema claro, texto laranja usa `#A84300` |
+| Branco sobre laranja | 2,86:1 | O rótulo sobre laranja é sempre `#020202` |
+| Laranja sobre âmbar, ou âmbar sobre laranja | muito baixo | Já vedado pelo brandbook |
+| Preenchimento laranja contra o fundo claro `#F4F4F4` (limite do botão) | 2,60:1 | O rótulo identifica o controle (7,27:1), mas um botão laranja **isolado** sobre fundo claro deve levar borda de 1 px `#020202`. **Recomendação nossa, não consta do brandbook** |
 
 ### 4.4 Regras de uso
 
-1. **Proporção proposta:** neutros ~70% · índigo ~20% · laranja ≤ 5% · semânticas ~5%.
-2. **Um laranja por tela** (o ponto, o botão de compra ou o selo de conclusão).
+1. **Laranja só para ação** (botão primário, link de ação, ícone ativo, conclusão). Nunca decorativo.
+2. **Âmbar para progresso e alerta suave**; nunca em botão primário.
 3. **Estado nunca é só cor:** sempre cor + texto ou ícone.
-4. **Sem degradês de marca**; cores entram chapadas.
-5. **Tema escuro é de primeira classe:** o índigo clareia (`#9A9CFF`) e o laranja sobe para `#FF7A1A`.
+4. **Sem degradês de marca** além do previsto no brandbook (barra de progresso âmbar → laranja).
+5. **Tema escuro é o padrão da marca.** O tema claro existe para leitura longa (texto de aula, e-mail, certificado impresso) e preserva o laranja como cor de ação.
+6. **Cliente white-label:** só a cor de ação e o logotipo mudam, e a cor nova deve passar nos mesmos testes de contraste.
 
-### 4.5 Paleta para gráficos (verificada para daltonismo)
+### 4.5 Paleta para gráficos
 
-Cores categóricas **para até 5 séries**, escolhidas por busca entre candidatos de marca, medindo a distância de cor (ΔE CIE76) **entre todos os pares**, no olhar normal e simulando protanopia, deuteranopia e tritanopia (matrizes de Machado et al., 2009):
+Cores categóricas **para até 5 séries, tema escuro**, escolhidas por busca entre 16 candidatas, medindo a distância de cor (ΔE CIE76) **entre todos os pares**, na visão normal e simulando protanopia, deuteranopia e tritanopia (matrizes de Machado et al., 2009, severidade 1,0):
 
-| Série | Hex | Contraste gráfico sobre branco (≥ 3:1) |
+| Série | Hex | Contraste sobre grafite I `#0A0A0A` (≥ 3:1) |
 |---|---|---|
-| 1 Índigo | `#4338CA` | 7,90:1 |
-| 2 Azul-céu | `#1D8FD1` | 3,56:1 |
-| 3 Rosa | `#E0457B` | 3,96:1 |
-| 4 Ink | `#0B1020` | 18,93:1 |
-| 5 Dourado | `#B7791F` | 3,64:1 |
+| 1 Laranja (série de destaque) | `#FF6B00` | 6,93:1 |
+| 2 Branco | `#FFFFFF` | 19,80:1 |
+| 3 Verde | `#3DD68C` | 10,55:1 |
+| 4 Violeta | `#B07CFF` | 6,76:1 |
+| 5 Rosa | `#FF7AB6` | 8,21:1 |
 
-**Pior distância entre qualquer par, em qualquer tipo de visão: ΔE ≈ 29,9** (com 4 séries: 37,0). Uma primeira tentativa com 6 cores, incluindo laranja e dourado juntos, **falhou** (ΔE 4,3 entre laranja e dourado na protanopia) e foi descartada.
+**Pior distância entre qualquer par, em qualquer tipo de visão: ΔE ≈ 33,1 com 4 séries e ≈ 23,1 com 5.** Regras: **máximo 5 séries** (preferir 4); rótulo direto na linha ou barra sempre que possível; o laranja é a série que a pessoa deve olhar.
 
-Regras: **máximo 5 séries**; rótulo direto na linha/barra sempre que possível; o **laranja da marca fica reservado ao destaque** (a série que a pessoa deve olhar). **Não validado:** variantes dessas cores para o tema escuro (Ink some sobre fundo noite) — definir e testar na implementação.
+**Pendências e dúvidas desta paleta (a decidir com o dono da marca):** verde, violeta e rosa **não são cores da marca**, só cores de dados. Usar laranja como série contraria, em parte, "laranja reservado à ação"; aqui vale como "destaque". A **variante para o tema claro não foi definida nem testada** (a paleta índigo da v1.0 foi descartada). Os 3:1 de contraste foram verificados só no tema escuro.
 
 ## 5. Tipografia
 
-| Papel | Fonte | Pesos | Uso |
-|---|---|---|---|
-| **Display e títulos** | **Sora** | 600–700 | Títulos, números de destaque, nomes de produto |
-| **Texto e interface** | **Inter** | 400–600 | Corpo, formulários, tabelas |
-| **Dados e rótulos** | **JetBrains Mono** | 400–500 | Códigos (certificado, pedido), KPIs, sobretítulos, marcas de tempo |
+| Nível | Fonte | Peso | Tamanho / entrelinha | Uso |
+|---|---|---|---|---|
+| **H1 / Display** | **Space Grotesk** (alternativa: Outfit) | 700 | 56–104 px / 1,05 em capas; `clamp(40–64 px)` na interface | Títulos de página e capas |
+| **H2** | Space Grotesk | 700 | 32–40 px / 1,15 | Seções e cartões de destaque |
+| **Corpo** | **Inter** | 400–600 | 15–17 px / 1,6 | Texto corrido, formulários, tabelas |
+| **Dados** | **JetBrains Mono** | 500–700 | 12–34 px / 1,3 | KPIs, notas, códigos (certificado, pedido), marcas de tempo |
+| **Sobretítulo** | JetBrains Mono | 500 | 12–13 px, espaçamento 0,3–0,4 em | Kickers e categorias |
 
-Inter e JetBrains Mono são as mesmas da marca ApeX (continuidade); Sora dá aos títulos geometria aberta próxima à do logotipo. As três são de **licença livre (SIL OFL)** e carregadas pelo Google Fonts, com pilha de *fallback* (`system-ui`, etc.).
+As três famílias têm **licença livre (SIL OFL)** e são carregadas pelo Google Fonts, com pilha de *fallback* (`system-ui` etc.). Larguras de leitura de até ~65 caracteres e números tabulares onde há colunas. **Não verificado:** o carregamento das fontes no navegador do leitor; a pilha de *fallback* garante legibilidade se falhar.
 
-**Escala:** Display `clamp(40–64px)/1,05` · H1 `32–44px/1,1` · H2 `28px/1,2` · H3 `20px/1,3` · Corpo-L `18/1,6` · Corpo `16/1,6` · Pequeno `14/1,5` · Legenda `12/1,4` · Sobretítulo `12px`, caixa-alta, espaçamento `0,14em`. Largura de leitura máxima ~65 caracteres. Números tabulares onde há colunas.
+## 6. Dispositivo gráfico
 
-> **Não verificado:** o carregamento das fontes no navegador do viewer (a pré-visualização feita aqui não alcança o Google Fonts). A pilha de *fallback* garante legibilidade se falhar.
-
-## 6. Dispositivo gráfico: "picos aninhados"
-
-A forma do símbolo repetida em **picos concêntricos de traço fino** (curvas de nível) é o motivo gráfico da marca: aparece em capas de curso, fundo do herói, moldura do certificado e estados vazios. O pico mais recente (progresso atual) ganha o índigo; o **ponto laranja** marca o topo. Usar com traços finos e baixa opacidade; **nunca** sobre texto corrido.
+O brandbook v1.0 **não define** um padrão gráfico além do símbolo e do "fio laranja luminoso" citado nas ferramentas de produção (cenários 3D de iluminação escura). A proposta da v1.0 deste documento ("picos aninhados") foi **retirada**. Se o dono da marca quiser um padrão para capas de curso, certificados e estados vazios, o ponto de partida natural é o **traço ascendente do símbolo** repetido em linhas finas e baixa opacidade, **nunca sobre texto corrido**. **Não está desenhado.**
 
 ## 7. Interface (fundamentos)
 
 | Item | Regra |
 |---|---|
-| **Raio** | 8 px (pequeno) · **12 px (controles)** · **16 px (superfícies)** · 24 px (destaques) |
+| **Raio** | **14–16 px** (brandbook, "rounded-xl"); 10 px em controles pequenos; 24 px em destaques |
+| **Superfícies** | Grafite sobre carbono; bordas `#171717`; sombra apenas em camadas flutuantes (menus, diálogos) |
+| **Botões** | Raio 14–16 px · texto `#020202` sobre laranja · **nunca âmbar em primário** · secundário em contorno grafite · terciário só texto |
+| **Tags** | Laranja = concluído/ativo · Âmbar = progresso intermediário · Grafite = neutro |
+| **Campo de entrada** | Foco sinalizado por **borda laranja + halo suave de 15% de opacidade** (`--apx-focus-halo`) |
+| **Barra de progresso** | Transição **âmbar → laranja** indica a aproximação do ápice |
 | **Espaço** | Base 4 px: 4, 8, 12, 16, 20, 24, 32, 40, 48, 64, 80 |
-| **Elevação** | Bordas sutis e superfícies planas; sombra só em camadas flutuantes (menus, diálogos) |
 | **Alvos de toque** | ≥ 44 px |
-| **Foco** | Anel de 2 px em índigo (claro) / índigo claro (escuro), deslocamento de 2 px — sempre visível |
-| **Movimento** | 120/200/320 ms; curva "ascensão" `cubic-bezier(0.2, 0.8, 0.2, 1)`; microcelebração de conclusão discreta; `prefers-reduced-motion` desliga |
-| **Progresso** | Barra índigo com **marcador laranja no ponto atual** (o "ápice" do aluno) |
+| **Movimento** | 120/200/320 ms; curva `cubic-bezier(0.2, 0.8, 0.2, 1)`; `prefers-reduced-motion` desliga |
 | **Ícones** | Traço 1,75 px, cantos arredondados, grade 24 px (conjunto aberto, ex.: Lucide) |
-| **Imagens** | Pessoas reais e diversas do Brasil, em situações de estudo/trabalho; evitar banco de imagens genérico; texto alternativo sempre |
+| **Imagens** | Pessoas reais e diversas do Brasil, em situações de estudo ou trabalho; evitar banco de imagens genérico; texto alternativo sempre |
 
-Componentes de referência (cartão de curso, progresso, tutor, resumo de compra, certificado) estão no brandboard.
+Componentes de referência (botões, tags, progresso, campo) estão no [`brandboard.html`](brand/brandboard.html).
 
 ## 8. Aplicações
 
 ### 8.1 Certificado (modelo)
 
-Elementos **obrigatórios** (derivados do checklist `squads/education/checklists/mec-curso-livre-check.md` e das regras do Guardião):
+O certificado é **impresso ou em PDF**, então usa a **aplicação em fundo claro** do brandbook (símbolo colorido, "Ape" em carbono e "X" em laranja) e o tema claro. Elementos **obrigatórios** (derivados do checklist `squads/education/checklists/mec-curso-livre-check.md` e das regras do Guardian):
 
-1. Marca APEX e **nome do certificado** ("Certificado de Conclusão" ou "de Participação").
+1. Marca ApeX e **nome do certificado** ("Certificado de Conclusão" ou "de Participação").
 2. Selo textual **"CURSO LIVRE"**.
 3. Nome da pessoa, nome do curso e **carga horária**; data.
 4. Texto: *"Este é um certificado de curso livre e não equivale a ensino regulamentado."*
 5. **Código único + QR** para a página pública de verificação.
 6. **Proibidos:** brasão/logotipo do MEC ou de órgãos públicos, expressões "reconhecido pelo MEC", "validade nacional", "diploma", e equivalência com graduação, pós ou técnico.
 
+Em certificados de **clientes white-label**, o emissor e o logotipo são os do cliente (RF-PLT-009); o texto de curso livre e o código de verificação permanecem obrigatórios.
+
 ### 8.2 E-mail, redes e peças
 
-- **E-mail:** cabeçalho com logotipo (versão principal), corpo em 16 px, um botão de ação por e-mail, rodapé com CNPJ, endereço, **descadastro em um clique** e canal de atendimento.
-- **Redes:** fundo Névoa ou Ink, logotipo no canto, uma frase de impacto em Sora, um laranja por peça. Cortes de aula com legenda.
+- **E-mail:** fundo claro para leitura, cabeçalho com a assinatura (versão sobre fundo claro), corpo em 16 px, um botão de ação por e-mail, rodapé com CNPJ, endereço, **descadastro em um clique** e canal de atendimento.
+- **Redes:** fundo carbono, símbolo no canto, uma frase de impacto em Space Grotesk, **um laranja por peça**. Cortes de aula com legenda.
 - **Página de venda:** herói com promessa **sem garantia de resultado**, prova social verificada, garantia de 7 dias, preço final.
 
 ### 8.3 Identidade dos agentes de IA
 
 | Agente | Avatar | Rótulo | Tom |
 |---|---|---|---|
-| APEX Tutor | Símbolo em círculo `primary-soft` | **IA** sempre visível | Paciente, socrático, cita a fonte |
-| APEX Vendas | Símbolo em círculo `surface-2` | **IA** + "Assistente virtual" | Claro, sem pressão, sem promessas |
-| APEX Studio / Guardian | Ícone de ferramenta (sem rosto) | "Assistente de IA" | Técnico, objetivo |
+| ApeX Tutor | Símbolo em círculo grafite `#171717` | **IA** sempre visível | Paciente, socrático, cita a fonte |
+| ApeX Vendas | Símbolo em círculo grafite `#171717` | **IA** + "Assistente virtual" | Claro, sem pressão, sem promessas |
+| ApeX Studio / Guardian | Ícone de ferramenta (sem rosto) | "Assistente de IA" | Técnico, objetivo |
 
-Sem avatares humanos fictícios e sem nomes de pessoa para agentes: evitar a impressão de que se fala com um humano.
+Sem avatares humanos fictícios e sem nomes de pessoa para agentes: evitar a impressão de que se fala com um humano. **Agentes que falam com menores** seguem as salvaguardas do Doc 08 §12 (sem persuasão comercial agressiva, sem coleta além do necessário).
 
 ## 9. Voz e tom
 
-Português do Brasil, tratamento por **"você"**. Direta, calorosa, sem exagero. Dizemos o que acontece e o que fazer. **Não** prometemos resultado, **não** pressionamos e **não** sugerimos que o certificado vale mais do que vale.
+Português do Brasil, tratamento por **"você"**. Direta, precisa e calorosa, sem exagero. Dizemos o que acontece e o que fazer. **Não** prometemos resultado, **não** pressionamos e **não** sugerimos que o certificado vale mais do que vale.
 
 | Diga | Evite |
 |---|---|
@@ -206,19 +236,21 @@ Português do Brasil, tratamento por **"você"**. Direta, calorosa, sem exagero.
 
 ## 10. Acessibilidade da marca
 
-Contraste AA em todos os pares de tokens (§4.3) · foco visível · tema escuro e claro · `prefers-reduced-motion` · alvos de 44 px · texto alternativo no logotipo (`<title>`/`aria-label`: "APEX") · estado nunca apenas por cor · paleta de gráficos verificada para daltonismo (§4.5).
+Contraste AA em todos os pares de tokens (§4.3, verificado pelo gerador) · foco visível (laranja sobre escuro, carbono sobre claro) · tema escuro e claro · `prefers-reduced-motion` · alvos de 44 px · texto alternativo no símbolo (`<title>`/`aria-label`: "ApeX") · estado nunca apenas por cor · paleta de gráficos testada para daltonismo no tema escuro (§4.5). **Fora do que foi testado:** leitor de tela, zoom de 200% e navegação por teclado nos componentes reais — são requisitos da implementação (RNF-ACC-01 a 03).
 
 ## 11. Entregáveis e pendências
 
 | Entregável | Estado |
 |---|---|
-| 8 arquivos SVG (logotipos, símbolo, ícone, favicon) | ✅ criados e renderizados |
-| `tokens.css` e `tokens.json` (claro/escuro) | ✅ gerados e consistentes |
-| Brandboard visual (HTML + artefato) | ✅ publicado (privado) |
-| Busca de anterioridade no INPI (classes 9, 35, 41, 42) | ⬜ **pendente** |
+| Decisão de marca única (Q-06 / ADR-012) | ✅ decidido em 28–30/12/2026 |
+| 6 arquivos SVG do símbolo (sólido, contorno, mono carbono, mono branco, ícone, favicon) | ✅ criados e renderizados — **reprodução da geometria do PDF; substituir pelos arquivos oficiais** |
+| `tokens.css` e `tokens.json` (escuro padrão + claro) | ✅ gerados, consistentes e com contraste verificado |
+| Brandboard (HTML) | ✅ refeito sobre os tokens da ApeX |
+| Busca de anterioridade no INPI (classes 9, 35, 41, 42), **como marca única** | ⬜ **pendente** (B-02) |
 | Verificação de domínio e perfis | ⬜ **pendente** |
-| Decisão sobre a relação com a marca ApeX (Q-06) | ⬜ **pendente** |
-| Revisão do desenho do logotipo por designer; testes de reconhecimento | ⬜ recomendada |
-| Variantes da paleta de gráficos para o tema escuro | ⬜ a definir |
+| Arquivos-fonte oficiais do logotipo (Illustrator/Figma) e vetor da assinatura | ⬜ **a obter do dono da marca** |
+| Descritor "Plataforma de Cursos Livres" e tagline aprovados pelo dono da marca | ⬜ a validar |
+| Definir se a marca ApeX aparece nos ambientes de clientes white-label | ⬜ decidir com a cláusula do contrato de licença (L-18) |
+| Variante da paleta de gráficos para o tema claro; aprovação das cores de dados | ⬜ a definir |
 | Modelos de e-mail, redes e apresentação | ⬜ Fase 1–2 |
 | Biblioteca de ilustrações/ícones e fotografia | ⬜ Fase 1–2 |

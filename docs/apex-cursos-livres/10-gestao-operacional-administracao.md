@@ -1,12 +1,12 @@
 # 10 — Gestão Operacional e Administração (Operação Automatizada)
 
-> **APEX Plataforma de Cursos Livres** · Documento 10 · v1.0 · 21/10/2026 · Status: **Rascunho para validação**
+> **ApeX Plataforma de Cursos Livres** · Documento 10 · v1.0 · 21/10/2026 · Status: **Rascunho para validação**
 > Requisitos: RF-OPS, RF-PAY, RF-DAT no [Doc 05](05-requisitos-funcionais.md) · Agentes: [Doc 08](08-ia-arquitetura-e-agentes.md).
 > **Metas de automação são propostas**, a calibrar com dados reais.
 
 ## 1. Tese: o sistema operacional do negócio
 
-A operação da APEX é desenhada como **eventos → fluxos → ações**, com humanos cuidando de **exceções, decisões e relacionamento**:
+A operação da ApeX é desenhada como **eventos → fluxos → ações**, com humanos cuidando de **exceções, decisões e relacionamento**:
 
 ```mermaid
 flowchart LR
@@ -261,7 +261,7 @@ flowchart LR
 
 ```text
 ┌─────────────────────────────────────────────────────────────────────────┐
-│  APEX Admin        🔎 Buscar…   [⌘K Copiloto Ops]            🔔  👤      │
+│  ApeX Admin        🔎 Buscar…   [⌘K Copiloto Ops]            🔔  👤      │
 ├────────────┬────────────────────────────────────────────────────────────┤
 │ Início     │  SAÚDE DO NEGÓCIO (hoje)                                    │
 │ Aprovações │  Receita · Pedidos · Conversão · Reembolso · Aprov. PSP     │

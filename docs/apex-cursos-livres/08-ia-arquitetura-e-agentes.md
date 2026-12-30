@@ -1,11 +1,11 @@
-# 08 — Inteligência Artificial: Arquitetura e Agentes (APEX Intelligence)
+# 08 — Inteligência Artificial: Arquitetura e Agentes (ApeX Intelligence)
 
-> **APEX Plataforma de Cursos Livres** · Documento 08 · v1.0 · 21/10/2026 · Status: **Rascunho para validação**
+> **ApeX Plataforma de Cursos Livres** · Documento 08 · v1.0 · 21/10/2026 · Status: **Rascunho para validação**
 > Requisitos: RF-AIX no [Doc 05](05-requisitos-funcionais.md) · Qualidade: RNF-AI no [Doc 06](06-requisitos-nao-funcionais.md) · Jurídico: [Doc 16](16-juridico-compliance.md) §6–7.
 
 ## 1. Tese
 
-O mercado já tem IA em três camadas: **assistente do aluno** (Hotmart Tutor, Coursera Coach, Khanmigo, Docebo Harmony Tutor), **IA de criação** (LearnWorlds, Kajabi) e **IA de operação/admin** (Docebo Harmony Copilot) — [Doc 01](01-pesquisa-benchmark.md). A APEX propõe uma quarta: **IA que executa trabalho de negócio com governança** (vender, recuperar, atender, operar), sempre dentro de políticas, orçamentos e trilha de auditoria.
+O mercado já tem IA em três camadas: **assistente do aluno** (Hotmart Tutor, Coursera Coach, Khanmigo, Docebo Harmony Tutor), **IA de criação** (LearnWorlds, Kajabi) e **IA de operação/admin** (Docebo Harmony Copilot) — [Doc 01](01-pesquisa-benchmark.md). A ApeX propõe uma quarta: **IA que executa trabalho de negócio com governança** (vender, recuperar, atender, operar), sempre dentro de políticas, orçamentos e trilha de auditoria.
 
 **Cinco regras que valem para todo agente:**
 
@@ -19,36 +19,36 @@ O mercado já tem IA em três camadas: **assistente do aluno** (Hotmart Tutor, C
 
 | ID | Agente | Quem usa | Objetivo | Ferramentas principais | Autonomia inicial | Fase |
 |---|---|---|---|---|---|---|
-| AG-01 | **APEX Tutor** | Aluno | Tirar dúvidas, explicar, praticar (quiz), planejar estudo, com citação da aula | `search_course_content`, `get_progress`, `create_quiz`, `schedule_reminder`, `handoff_to_human` | 2 (responde e audita) | **1** |
-| AG-02 | **APEX Studio** | Instrutor / conteúdo | Criar curso: objetivos, módulos, roteiros, slides, quizzes, e-book, legendas, capa, descrição de venda | `generate_outline`, `generate_script`, `generate_quiz`, `generate_ebook`, `transcribe`, `translate`, `check_originality` | 0–1 (sempre revisão humana antes de publicar) | **2** |
-| AG-03 | **APEX Guardian** | Todos (portão de publicação e de comunicação) | Barrar termos proibidos, promessas de resultado, alegações de validade, PII e direitos autorais | `scan_text`, `scan_media`, `get_policy`, `open_review` | 1 (bloqueia e abre revisão) | **1** |
-| AG-04 | **APEX Vendas** | Lead / comercial | Qualificar, responder dúvidas comerciais, tratar objeções, gerar link de pagamento, agendar | `get_catalog`, `get_offer`, `create_payment_link`, `schedule_meeting`, `update_crm`, `handoff_to_human` | 1 → 2 após piloto | 3 |
-| AG-05 | **APEX Recuperação** | Comprador com pagamento pendente | Recuperar carrinho/Pix/boleto/cartão com mensagens e reemissão | `get_order`, `reissue_pix`, `create_payment_link`, `send_message`, `create_coupon` (limite) | 1 | 3 |
-| AG-06 | **APEX Suporte** | Aluno / cliente | Resolver tickets: acesso, pagamento, certificado, reembolso (dentro da política) | `get_order`, `get_enrollment`, `resend_access`, `reissue_certificate`, `request_refund` (política), `kb_search`, `handoff_to_human` | 1 → 2 | 3 |
-| AG-07 | **APEX Ops** (copiloto) | Admin / operações | Comandos em linguagem natural: relatórios, criação de fluxos, ajustes de cupom/lote | `query_metrics`, `draft_workflow`, `propose_change`, `create_task` | 0–1 (sempre aprova) | 3 |
-| AG-08 | **APEX Radar** | Gestão | Responder perguntas sobre dados, relatórios semanais, alertas de anomalia | `semantic_query` (camada de métricas), `render_chart`, `schedule_report` | 2 (somente leitura) | 3 |
-| AG-09 | **APEX Moderador** | Comunidade / lives | Pré-moderar posts e chats; sinalizar abuso | `classify_content`, `hide_content`, `open_review` | 1 | 2 |
-| AG-10 | **APEX Acessibilidade** | Conteúdo | Legendas, transcrição, descrição de imagens, resumo em linguagem simples | `transcribe`, `describe_image`, `simplify_text` | 1 | 1–2 |
-| AG-11 | **APEX Trilha** (personalização) | Aluno | Recomendar próximo passo; prever risco de evasão e acionar régua | `get_learning_events`, `recommend`, `trigger_journey` | 1 | 3 |
-| AG-12 | **APEX Growth** | Marketing | Copy, criativos, páginas, SEO, relatórios de campanha, regras de otimização | `draft_page`, `draft_email`, `draft_ad`, `get_campaign_metrics`, `propose_rule` | 0–1 | 3 |
-| AG-13 | **APEX Finance** | Financeiro | Conciliação, anomalias, previsão de caixa, rascunho de lançamentos | `reconcile`, `flag_anomaly`, `forecast_cash` | 1 (propõe) | 3 |
-| AG-14 | **APEX Regulatório** | Jurídico / DPO | Monitorar mudanças normativas e resumir impacto | `fetch_official_sources`, `summarize_change`, `open_task` | 0 | 4 |
+| AG-01 | **ApeX Tutor** | Aluno | Tirar dúvidas, explicar, praticar (quiz), planejar estudo, com citação da aula | `search_course_content`, `get_progress`, `create_quiz`, `schedule_reminder`, `handoff_to_human` | 2 (responde e audita) | **1** |
+| AG-02 | **ApeX Studio** | Instrutor / conteúdo | Criar curso: objetivos, módulos, roteiros, slides, quizzes, e-book, legendas, capa, descrição de venda | `generate_outline`, `generate_script`, `generate_quiz`, `generate_ebook`, `transcribe`, `translate`, `check_originality` | 0–1 (sempre revisão humana antes de publicar) | **2** |
+| AG-03 | **ApeX Guardian** | Todos (portão de publicação e de comunicação) | Barrar termos proibidos, promessas de resultado, alegações de validade, PII e direitos autorais | `scan_text`, `scan_media`, `get_policy`, `open_review` | 1 (bloqueia e abre revisão) | **1** |
+| AG-04 | **ApeX Vendas** | Lead / comercial | Qualificar, responder dúvidas comerciais, tratar objeções, gerar link de pagamento, agendar | `get_catalog`, `get_offer`, `create_payment_link`, `schedule_meeting`, `update_crm`, `handoff_to_human` | 1 → 2 após piloto | 3 |
+| AG-05 | **ApeX Recuperação** | Comprador com pagamento pendente | Recuperar carrinho/Pix/boleto/cartão com mensagens e reemissão | `get_order`, `reissue_pix`, `create_payment_link`, `send_message`, `create_coupon` (limite) | 1 | 3 |
+| AG-06 | **ApeX Suporte** | Aluno / cliente | Resolver tickets: acesso, pagamento, certificado, reembolso (dentro da política) | `get_order`, `get_enrollment`, `resend_access`, `reissue_certificate`, `request_refund` (política), `kb_search`, `handoff_to_human` | 1 → 2 | 3 |
+| AG-07 | **ApeX Ops** (copiloto) | Admin / operações | Comandos em linguagem natural: relatórios, criação de fluxos, ajustes de cupom/lote | `query_metrics`, `draft_workflow`, `propose_change`, `create_task` | 0–1 (sempre aprova) | 3 |
+| AG-08 | **ApeX Radar** | Gestão | Responder perguntas sobre dados, relatórios semanais, alertas de anomalia | `semantic_query` (camada de métricas), `render_chart`, `schedule_report` | 2 (somente leitura) | 3 |
+| AG-09 | **ApeX Moderador** | Comunidade / lives | Pré-moderar posts e chats; sinalizar abuso | `classify_content`, `hide_content`, `open_review` | 1 | 2 |
+| AG-10 | **ApeX Acessibilidade** | Conteúdo | Legendas, transcrição, descrição de imagens, resumo em linguagem simples | `transcribe`, `describe_image`, `simplify_text` | 1 | 1–2 |
+| AG-11 | **ApeX Trilha** (personalização) | Aluno | Recomendar próximo passo; prever risco de evasão e acionar régua | `get_learning_events`, `recommend`, `trigger_journey` | 1 | 3 |
+| AG-12 | **ApeX Growth** | Marketing | Copy, criativos, páginas, SEO, relatórios de campanha, regras de otimização | `draft_page`, `draft_email`, `draft_ad`, `get_campaign_metrics`, `propose_rule` | 0–1 | 3 |
+| AG-13 | **ApeX Finance** | Financeiro | Conciliação, anomalias, previsão de caixa, rascunho de lançamentos | `reconcile`, `flag_anomaly`, `forecast_cash` | 1 (propõe) | 3 |
+| AG-14 | **ApeX Regulatório** | Jurídico / DPO | Monitorar mudanças normativas e resumir impacto | `fetch_official_sources`, `summarize_change`, `open_task` | 0 | 4 |
 | AG-15 | **Assistentes do Instrutor** | Aluno do instrutor | Instrutor cria seu assistente com base própria, tom e regras | (herda Tutor) | 2 | 4 |
 
-> **Reaproveitamento neste repositório:** o squad `squads/education` já codifica frameworks pedagógicos (Bloom, Mayer, Rosenshine, UbD, ARCS, Bjork, Thalheimer, Merrill…), *workflows* de criação de curso (`wf-full-course-creation.yaml`, `wf-lesson-design.yaml`) e checklists de qualidade — incluindo `checklists/mec-curso-livre-check.md`. Esses ativos podem alimentar o **APEX Studio** (regras de revisão pedagógica) e o **APEX Guardian** (regras de curso livre) sem partir do zero. Decisão de integração: ADR-016 (Doc 11).
+> **Reaproveitamento neste repositório:** o squad `squads/education` já codifica frameworks pedagógicos (Bloom, Mayer, Rosenshine, UbD, ARCS, Bjork, Thalheimer, Merrill…), *workflows* de criação de curso (`wf-full-course-creation.yaml`, `wf-lesson-design.yaml`) e checklists de qualidade — incluindo `checklists/mec-curso-livre-check.md`. Esses ativos podem alimentar o **ApeX Studio** (regras de revisão pedagógica) e o **ApeX Guardian** (regras de curso livre) sem partir do zero. Decisão de integração: ADR-016 (Doc 11).
 
 ## 3. Arquitetura
 
 ```mermaid
 flowchart TB
-  subgraph Apps["Aplicações APEX"]
+  subgraph Apps["Aplicações ApeX"]
     A1[Web/PWA do aluno]
     A2[Painéis: instrutor, admin, comercial]
     A3[WhatsApp / e-mail / chat]
     A4[Workflow engine]
   end
 
-  subgraph AIX["APEX Intelligence"]
+  subgraph AIX["ApeX Intelligence"]
     GW[Gateway de IA<br/>autenticação · orçamento · roteamento · cache]
     ORQ[Orquestrador de agentes<br/>políticas · autonomia · HITL]
     GR[Guardrails<br/>entrada e saída]
@@ -182,7 +182,7 @@ flowchart LR
 
 ## 6. Agentes em detalhe
 
-### 6.1 APEX Tutor (AG-01)
+### 6.1 ApeX Tutor (AG-01)
 
 **Modos:** socrático (padrão) · resposta direta (a pedido) · revisão (explique com suas palavras) · quiz · plano de estudo · resumo da aula.
 
@@ -199,7 +199,7 @@ flowchart LR
 
 **Métricas:** CSAT, taxa de ancoragem, taxa de recusa correta, escalonamento a humano, impacto na conclusão (teste A/B), custo por aluno.
 
-### 6.2 APEX Studio (AG-02)
+### 6.2 ApeX Studio (AG-02)
 
 Pipeline assistido (cada etapa gera artefato versionado com revisão humana):
 
@@ -221,7 +221,7 @@ flowchart LR
 - **Rotulagem:** conteúdo gerado/assistido por IA é marcado internamente para auditoria; **revisão humana é obrigatória** antes da publicação (RF-AIX-023).
 - **Voz e imagem de terceiros:** dublagem/avatares só com consentimento expresso e gravado (RF-MED-017).
 
-### 6.3 APEX Guardian (AG-03)
+### 6.3 ApeX Guardian (AG-03)
 
 Camadas de verificação, aplicadas em **títulos, descrições, páginas de venda, e-mails, anúncios, certificados e conteúdo de aula**:
 
@@ -237,9 +237,9 @@ Camadas de verificação, aplicadas em **títulos, descrições, páginas de ven
 
 Toda decisão guarda **motivo, regra e trecho** para auditoria e para treinar o instrutor ("por que foi bloqueado").
 
-### 6.4 APEX Vendas (AG-04)
+### 6.4 ApeX Vendas (AG-04)
 
-**Escopo do canal:** atendimento comercial da APEX (não assistente geral). Isso é relevante porque a Meta passou a restringir, na API do WhatsApp Business, *assistentes de IA de propósito geral*, mantendo permitido o uso de IA para atendimento ao cliente; a regra foi **suspensa para números brasileiros (+55)** após ordem do CADE, mas a investigação segue aberta ([Doc 16](16-juridico-compliance.md) §7). A APEX deve manter o agente estritamente no escopo comercial/suporte, o que é seguro em qualquer cenário.
+**Escopo do canal:** atendimento comercial da ApeX (não assistente geral). Isso é relevante porque a Meta passou a restringir, na API do WhatsApp Business, *assistentes de IA de propósito geral*, mantendo permitido o uso de IA para atendimento ao cliente; a regra foi **suspensa para números brasileiros (+55)** após ordem do CADE, mas a investigação segue aberta ([Doc 16](16-juridico-compliance.md) §7). A ApeX deve manter o agente estritamente no escopo comercial/suporte, o que é seguro em qualquer cenário.
 
 **Fluxo:**
 
@@ -260,12 +260,12 @@ stateDiagram-v2
 
 **Regras duras (testadas em CI de IA):** só ofertas ativas do catálogo · sem promessa de resultado · sem pressão/escassez falsa · identifica-se como assistente virtual · respeita horário e frequência · "parar" encerra imediatamente · dados de pagamento nunca no chat (apenas link do checkout).
 
-### 6.5 APEX Recuperação (AG-05) e APEX Suporte (AG-06)
+### 6.5 ApeX Recuperação (AG-05) e ApeX Suporte (AG-06)
 
 - **Recuperação:** gatilhos por evento (checkout abandonado; Pix expirado; boleto vencendo; cartão recusado). Mensagem curta, link direto, uma oferta de ajuda; cupom só dentro do limite. Máximo de tentativas por pedido.
 - **Suporte:** resolve a maior parte dos tickets via *knowledge base* + ferramentas (consulta de pedido/matrícula, reenvio de acesso, segunda via de certificado, reembolso dentro da política). Escalona com **resumo e contexto** quando não resolve. Após resolver, sugere/atualiza artigo da base de conhecimento (aprovado por humano).
 
-### 6.6 APEX Ops (AG-07) e APEX Radar (AG-08)
+### 6.6 ApeX Ops (AG-07) e ApeX Radar (AG-08)
 
 - **Ops** recebe comandos como *"crie um fluxo que avise o instrutor quando houver 3 dúvidas sem resposta há 24 h"* e devolve um **rascunho de workflow** para aprovação; também faz perguntas contextualizadas por tela (padrão Docebo Harmony Copilot).
 - **Radar** responde perguntas de dados **via camada semântica de métricas** (definições únicas), nunca com SQL livre sobre tabelas sensíveis; entrega gráfico + explicação + ressalvas; produz o **resumo semanal** e alerta de anomalias.
@@ -290,7 +290,7 @@ Cada chamada é registrada com `agent_id`, `agent_version`, `run_id`, `inputs`, 
 
 ## 8. Segurança da IA (mapa para OWASP Top 10 de LLM)
 
-| Risco | Controle APEX |
+| Risco | Controle ApeX |
 |---|---|
 | **Injeção de prompt** (direta e indireta, via conteúdo/PDF/mensagem) | Separar instruções de dados; delimitação; classificadores de entrada; **ferramentas não aceitam argumentos vindos de conteúdo não confiável sem validação**; testes de *red team* por release |
 | **Divulgação de informação sensível** | Redação de PII; contexto mínimo; isolamento por tenant; filtros de saída; retenção curta de *logs* |
@@ -348,7 +348,7 @@ Detalhes no [Doc 16](16-juridico-compliance.md):
 
 - **Transparência:** o usuário sabe que fala com IA; pode pedir humano.
 - **LGPD:** base legal por finalidade; minimização; RIPD para IA e perfilamento; **revisão humana de decisões automatizadas** que afetem interesses (art. 20); transferência internacional com mecanismo válido.
-- **Menores:** nenhuma interação autônoma de IA com menores na Fase 1–2 (público 18+); regras específicas antes de qualquer abertura.
+- **Menores:** desde a decisão Q-02 (28–30/12/2026) criadores podem vender a menores na Fase 1; por isso **nenhum agente de IA interage de forma autônoma com menores** (tutor com escopo restrito ao curso, sem perfilamento, retenção reduzida; sem agentes de venda ou de WhatsApp com menores) — RF-AIX-042; RIPD antes da primeira venda (RF-OPS-040).
 - **Marco legal de IA:** o PL 2338/2023 ainda tramita (fontes divergem sobre o estágio); arquitetura de **inventário de agentes, classificação de risco e relatórios** antecipa obrigações prováveis.
 - **Direitos autorais e de imagem/voz:** conteúdo de terceiros e clonagem de voz/imagem exigem licença/consentimento expressos.
 - **Viés e inclusão:** testes com variações de linguagem e regionalismos; acessibilidade nas respostas.
@@ -369,7 +369,7 @@ Detalhes no [Doc 16](16-juridico-compliance.md):
 **Tutor (esqueleto)**
 
 ```text
-Você é o APEX Tutor, assistente de IA da plataforma APEX Cursos Livres. Você ajuda {{nome_aluno}} a aprender o curso "{{curso}}".
+Você é o ApeX Tutor, assistente de IA da plataforma ApeX Cursos Livres. Você ajuda {{nome_aluno}} a aprender o curso "{{curso}}".
 REGRAS
 1. Responda SOMENTE com base nos trechos fornecidos em <fontes>. Se os trechos não bastarem, diga que não encontrou no curso e ofereça: reformular a pergunta ou falar com um humano. Nunca invente.
 2. Cite sempre a fonte no formato [Aula: título @mm:ss].
@@ -384,7 +384,7 @@ REGRAS
 **Vendas (esqueleto)**
 
 ```text
-Você é o assistente virtual comercial da APEX Cursos Livres. Objetivo: ajudar o contato a escolher o produto adequado e, se ele quiser, concluir a compra.
+Você é o assistente virtual comercial da ApeX Cursos Livres. Objetivo: ajudar o contato a escolher o produto adequado e, se ele quiser, concluir a compra.
 REGRAS
 1. Use apenas ofertas ATIVAS retornadas por get_offer. Nunca invente preço, desconto, prazo, conteúdo ou garantia.
 2. Não prometa resultado financeiro, de emprego ou de aprovação. Descreva o que o produto entrega.

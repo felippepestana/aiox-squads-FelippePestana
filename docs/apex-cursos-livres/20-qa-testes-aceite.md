@@ -1,6 +1,6 @@
 # 20 — Plano de QA, Testes e Aceite
 
-> **APEX Plataforma de Cursos Livres** · Documento 20 · v1.0 · 21/10/2026 · Status: **Rascunho para validação**
+> **ApeX Plataforma de Cursos Livres** · Documento 20 · v1.2 · 30/12/2026 (v1.0: 21/10/2026) · Status: **Rascunho para validação** — testes de menores, *tenants* white-label e *split* incluídos pelas decisões de 28–30/12/2026
 > Requisitos: [Doc 05](05-requisitos-funcionais.md) (inclui Gherkin dos fluxos críticos, §14) · Qualidade: [Doc 06](06-requisitos-nao-funcionais.md) · Critérios de lançamento: [Doc 04](04-prd.md) §9
 
 ## 1. Estratégia
@@ -56,6 +56,7 @@
 | T-PAY-14 | Falha de NFS-e não revoga acesso; vira tarefa/retentativa | Integração | RNF-AVL-05, WF-FIN-07 | 1 | ✔ |
 | T-PAY-15 | Cancelamento de assinatura em ≤ 2 interações; sem nova cobrança | E2E | RF-PAY-033 | 2 | ✔ |
 | T-PAY-16 | *Chargeback*: pacote de evidências montado antes do prazo | Integração | RF-PAY-023 | 2 | ✔ |
+| T-PAY-17 | ***Split* do criador**: venda dividida entre criador e plataforma conforme a regra; reembolso estorna a divisão; repasse só após a garantia; extrato do criador bate com o *ledger* | Integração | RF-PAY-040…043 | 1 | ✔ |
 
 ### 3.2 Aprendizagem e certificado
 
@@ -81,7 +82,14 @@
 | T-IAM-01 | Cadastro com política de senha, verificação de e-mail e proteção contra força bruta | E2E | RF-IAM-001, 018 | 1 | ✔ |
 | T-IAM-02 | 2FA obrigatório para equipe e instrutores | Integração | RF-IAM-005 | 1 | ✔ |
 | T-IAM-03 | Consentimentos granulares, **não pré-marcados**, com prova | E2E | RF-IAM-008 | 1 | ✔ |
-| T-IAM-04 | Cadastro bloqueia menor sem responsável | E2E | RF-IAM-014 | 1 | ✔ |
+| T-IAM-04 | Cadastro **não** conclui para menor sem responsável vinculado e verificado; **autodeclaração isolada não basta** | E2E | RF-IAM-014, 015, 023 | 1 | ✔ |
+| T-IAM-07 | **Menor compra com autorização**: conta de responsável, consentimento parental registrado com prova e compra só após autorização; recusa e revogação funcionam | E2E | RF-IAM-023, RF-PAY-047 | 1 | ✔ |
+| T-IAM-08 | **Faixa etária por produto**: venda a menor de produto restrito é bloqueada e o motivo é explicado | Integração | RF-CAT-027 | 1 | ✔ |
+| T-IAM-09 | **Salvaguardas de IA para menores**: tutor com escopo restrito ao curso, sem perfilamento, sem agentes de venda/WhatsApp, retenção reduzida | Eval/Integração | RF-AIX-042 | 1 | ✔ |
+| T-PLT-01 | **Onboarding de *tenant* white-label**: criar *tenant*, configurar domínio (CNAME + TLS), marca e e-mail do remetente; páginas e e-mails saem com a marca do *tenant* e sem a ApeX | E2E | RF-PLT-009, 019 | 1 | ✔ |
+| T-PLT-02 | **Plano, limite e inadimplência**: *tenant* acima do limite é impedido de exceder; inadimplência dispara bloqueio gradual sem apagar dados; reativação restaura | Integração | RF-PLT-010, 021 | 1 | ✔ |
+| T-PLT-03 | **Console da plataforma**: criar/suspender/encerrar *tenant* com auditoria; operador do *tenant* não acessa o console | E2E/Segurança | RF-PLT-020 | 1 | ✔ |
+| T-PLT-04 | **i18n**: nenhum texto, moeda ou formato fixo no código (verificação no CI); troca de catálogo de mensagens e de moeda de teste não quebra telas | Estático/E2E | RF-PLT-015, RNF-I18-02, 04 | 1 | ✔ |
 | T-IAM-05 | **Isolamento entre tenants**: nenhuma consulta vê dados de outro tenant; sem tenant ⇒ sem linhas | Banco/Segurança | RF-PLT-001 | 1 | ✔ |
 | T-IAM-06 | **BOLA**: acessar pedido/matrícula/certificado de outra pessoa é negado | API/Segurança | RNF-SEC | 1 | ✔ |
 | T-OPS-01 | **DSAR**: exportação e exclusão com exceções legais registradas, no prazo | E2E | RF-IAM-019, RF-OPS-029 | 1 | ✔ |
@@ -212,6 +220,9 @@
 | Acessibilidade WCAG 2.2 AA nas jornadas críticas | Relatório axe + auditoria manual + leitores de tela |
 | Tutor IA aprovado nos *evals* e testes de segurança | T-AIX-01…08 |
 | Isolamento entre tenants e BOLA | T-IAM-05, T-IAM-06 |
+| *White-label*: ≥ 1 empresa e ≥ 1 criador com domínio e marca próprios | T-PLT-01, 02, 03 |
+| *Split* e repasse do criador ponta a ponta | T-PAY-17 |
+| **Menores**: verificação de idade, conta de responsável, consentimento e compra autorizada; **parecer B-03 e RIPD concluídos antes da primeira venda a menores** | T-IAM-04, 07, 08, 09; parecer e RIPD anexos |
 
 ## 9. Gestão de defeitos
 
