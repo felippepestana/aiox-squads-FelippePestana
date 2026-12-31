@@ -82,7 +82,7 @@ Decisões de **28 a 30/12/2026**, em resposta às perguntas de 15/12/2026. **Ain
 | Q-09 | **Fase 0 de 6 semanas**; depois núcleo com **6 engenheiros**, comprando login único, checkout com *split* e suporte; Docs 17 e 19 reestimados | ✅ — nenhum fornecedor escolhido |
 | Q-10 | Modelo e preço da cobrança: licença × comissão *(nova)* | ⏳ **aberta** — validar na Fase 0 |
 
-> **Interpretações a confirmar:** (1) "suporte" em Q-09 foi lido como **ferramenta de atendimento (*helpdesk*)**; se for **atendimento humano terceirizado**, o custo operacional muda (Doc 17). (2) A fase exata de cada item de Q-07 e a equipe de 4 pessoas da Fase 0 são **propostas desta especificação**, não decisões.
+> **Confirmado pelo patrocinador em 31/12/2026:** "suporte" em Q-09 é **ferramenta de atendimento (*helpdesk*)**, e a grafia **"ApeX"** fica. **Continuam sendo propostas desta especificação, não decisões:** a fase exata de cada item de Q-07 e a equipe de 4 pessoas da Fase 0.
 
 ## 8. Próximos passos (primeiras semanas)
 

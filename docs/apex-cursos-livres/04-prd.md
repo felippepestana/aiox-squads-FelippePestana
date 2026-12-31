@@ -222,4 +222,4 @@ gantt
 | Q-09 | Como equilibrar prazo, equipe e escopo da Fase 1? | ✅ | **Fase 0 de 6 semanas** para validar se empresas e criadores pagam; depois **núcleo com 6 engenheiros, comprando login único, checkout com divisão de pagamento e suporte**. **Nenhum fornecedor foi escolhido.** Docs 17 e 19 reestimados para esse escopo. | ADR-003, 004, 006; Docs 17, 19; B-09 |
 | Q-10 | Qual o modelo e o preço da cobrança: licença de software (empresas) × comissão (criadores)? *(nova, derivada de Q-01/Q-04)* | ⏳ | **Aberta:** validar na Fase 0 (H-07, H-08); depende do parecer fiscal (Q-04). | Docs 03 §3.2, 17 |
 
-> **Interpretação a confirmar:** "suporte" em Q-09 foi lido como **ferramenta de atendimento (*helpdesk*)**. Se significar terceirizar o **atendimento humano**, o custo operacional muda (Doc 17).
+> **Confirmado pelo patrocinador em 31/12/2026:** "suporte" em Q-09 é **ferramenta de atendimento (*helpdesk*)**, não atendimento humano terceirizado. Se isso mudar, o custo operacional muda (Doc 17).
