@@ -223,3 +223,21 @@ gantt
 | Q-10 | Qual o modelo e o preço da cobrança: licença de software (empresas) × comissão (criadores)? *(nova, derivada de Q-01/Q-04)* | ⏳ | **Aberta:** validar na Fase 0 (H-07, H-08); depende do parecer fiscal (Q-04). | Docs 03 §3.2, 17 |
 
 > **Confirmado pelo patrocinador em 31/12/2026:** "suporte" em Q-09 é **ferramenta de atendimento (*helpdesk*)**, não atendimento humano terceirizado. Se isso mudar, o custo operacional muda (Doc 17).
+
+### 10.1 O que pode ficar em aberto e o que fechar antes do G0
+
+> **Sugestão desta especificação (31/12/2026), não decisão do patrocinador.** Os pareceres jurídicos e fiscais precisam vir de profissionais; os prazos de cada um dependem de quem for contratado e devem ser pedidos na contratação.
+
+| Pendência | Pode ficar em aberto? | Fechar até | Por quê |
+|---|---|---|---|
+| Endereço da vitrine do Juntos na Escola (B-01) | **Sim** | Sem prazo | Não bloqueia nenhuma decisão de produto; só completa o Doc 02. Sem o endereço, o Doc 02 permanece "vitrine não observada" (R-12). |
+| Q-10 — licença × comissão e preço | **Sim, até o G0** | G0 | É o que a Fase 0 testa. Oferecer as duas formas nos pilotos (B-16) e decidir com os números (H-07, H-08). |
+| Q-04 — parecer do contador (B-10) | **Sim, mas contratar já** | Antes da primeira cobrança real; ideal antes de calibrar o preço no G0 | O contador demora; a pergunta é uma só: enquadramento de licença de software (empresas) e de comissão ou divisão de pagamento (criadores). |
+| Parecer ECA Digital (B-03) e contratos (B-17) | **Sim para construir; não para vender a menores** | Antes da **primeira venda a menores** (com o RIPD) | O parecer não bloqueia o desenvolvimento. Os primeiros produtos podem sair como 18+ e a venda a menores ser liberada por produto (faixa etária por produto) quando o parecer sair; isso preserva a decisão Q-02. Contratar o mesmo escritório para B-03 e B-17. |
+| Fonte vetorial oficial do logotipo | **Sim** | Antes do lançamento | Os SVGs de `brand/assets/` reproduzem a geometria do PDF do brandbook e servem à Fase 0. |
+| Paleta de gráficos do tema claro | **Sim** | Quando houver painel no tema claro | Só o tema escuro foi definido (Doc 15 §4.5). |
+| Migration SQL (domínios por *tenant*, planos, licenças) | **Sim** | Início da Fase 1, depois do G0 | Escrever antes do G0 é trabalho em risco se os pilotos não pagarem (Doc 12 §9). |
+| **Ata das decisões (B-15)** | **Não** | Semana 1 | Só registrar o que já foi decidido, incluindo as propostas ainda não confirmadas: fase de cada item de Q-07, equipe de 4 pessoas da Fase 0 e valor ilustrativo da Fase 0. |
+| **Critério numérico do G0 (N empresas e M criadores)** | **Não** | **Antes de iniciar B-14 e B-16** | Sem critério, "empresas e criadores pagam?" vira opinião, e o G0 decide a contratação dos 6 engenheiros (Doc 17 §6). |
+| **Busca no INPI como marca única (B-02)** | **Não** | Semana 1, antes de investir em domínios e marca | Barata e rápida; o risco R-10 afeta os dois produtos. |
+| **Validação dos diagramas Mermaid** | **Não, para aprovar o PR** | Antes de tirar o PR do rascunho | Rodar `node scripts/validate-mermaid.mjs` em ambiente com acesso ao npm (README §5). |

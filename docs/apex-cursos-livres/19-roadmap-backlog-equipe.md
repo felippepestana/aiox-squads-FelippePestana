@@ -66,6 +66,18 @@ gantt
 | B-16 | **Validação de disposição a pagar**: oferta de licença e de comissão a empresas (P10) e criadores (P4); carta de intenção, pré-venda ou piloto pago; **critério numérico do G0 a calibrar com o patrocinador** | Evidência para H-07/H-08 e o G0 | Produto/Patrocinador | H-07, H-08, Q-10, R-13 |
 | B-17 | **Modelos de contrato**: contrato de licença white-label + DPA com o *tenant* (L-18) e **contrato do criador** (L-08) com responsabilidade por conteúdo, venda a menores e divisão de ECA Digital/LGPD; parecer sobre o enquadramento do *split* | Minutas revisadas por advogado | Jurídico/DPO | Q-02, RJ-13, RJ-14 |
 
+### 3.1 Ordem sugerida da semana 1 e pendências que podem esperar
+
+Sugestão desta especificação (31/12/2026), não decisão. A classificação completa, com o motivo de cada item, está no Doc 04 §10.1.
+
+1. **Ata das decisões (B-15)**, incluindo as propostas ainda não confirmadas (Q-07, equipe de 4 pessoas, valor da Fase 0).
+2. **Critério numérico do G0** (N empresas e M criadores), definido **antes** de iniciar B-14 e B-16.
+3. **Busca no INPI** (B-02), antes de investir em domínios e marca.
+4. **Contador** (B-10): contratar já, com a pergunta única de Q-04; o parecer pode chegar depois, mas antes da primeira cobrança real.
+5. **Advogado** (B-03 e B-17, o mesmo escritório): o parecer só bloqueia a **primeira venda a menores**, não o desenvolvimento.
+
+**Podem ficar em aberto:** endereço da vitrine (B-01); Q-10 até o G0; fonte vetorial do logotipo; paleta de gráficos do tema claro; migration SQL de *tenants*, planos e licenças (início da Fase 1, depois do G0).
+
 ## 4. Backlog da Fase 1
 
 Fonte única: [`backlog/backlog-fase1.csv`](backlog/backlog-fase1.csv). **Núcleo** = o que é indispensável para a **primeira venda e entrega** (cadastro → compra → acesso → aula → certificado → nota fiscal → reembolso → LGPD), agora **dentro de um *tenant* white-label, com *split* para o criador e, para menores, conta de responsável**. **Fora do núcleo** = complementos da Fase 1 (tutor IA e suas salvaguardas para menores, busca, e-book, link público, billing da plataforma etc.).
