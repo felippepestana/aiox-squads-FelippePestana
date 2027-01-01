@@ -156,6 +156,6 @@ mindmap
 | H-05 | Pix Automático reduz inadimplência de assinatura vs. cartão | Piloto ApeX Pass | Churn involuntário |
 | H-06 | Há demanda de empresas por trilhas curtas com faturamento | 10 entrevistas de RH | ≥ 3 pilotos |
 | **H-07** | **Empresas pagam por uma plataforma white-label licenciada** (e a que preço) | Entrevistas (P10) + pré-venda, carta de intenção ou piloto pago | **2 empresas aceitam pagar** (pré-venda ou piloto pago), com licença de referência de R$ 1.500 por mês — critério definido em 01/01/2027 |
-| **H-08** | **Criadores pagam** (licença e/ou comissão) e **aceitam o contrato** de responsabilidades | Entrevistas (P4) + piloto com 5 criadores, com cobrança real | **5 criadores aceitam pagar** (pré-venda ou piloto pago) — critério definido em 01/01/2027; a comissão de referência ainda está em aberto |
+| **H-08** | **Criadores pagam** (licença e/ou comissão) e **aceitam o contrato** de responsabilidades | Entrevistas (P4) + piloto com 5 criadores, com cobrança real | **5 criadores aceitam pagar** (pré-venda ou piloto pago) — critério definido em 01/01/2027; a comissão de referência foi deixada em aberto por decisão do patrocinador e fecha com a Q-10 |
 
 > Os critérios numéricos serão calibrados na Fase 0 (Doc 19).

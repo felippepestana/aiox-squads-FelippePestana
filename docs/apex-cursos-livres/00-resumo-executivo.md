@@ -86,7 +86,7 @@ Decisões de **28 a 30/12/2026**, em resposta às perguntas de 15/12/2026. **Ain
 
 ## 8. Próximos passos (primeiras semanas)
 
-1. **Registrar em ata** as decisões e **fechar as abertas** (B-15): Q-04 (contador), Q-10 (modelo de cobrança) e o endereço da vitrine (B-01). **Nem todas precisam fechar já:** o endereço da vitrine pode esperar e Q-10 pode esperar até o G0; o **critério numérico do G0** já foi definido em 01/01/2027 (falta só a comissão de referência dos criadores) e a **busca no INPI** deve sair na semana 1 (Doc 04 §10.1).
+1. **Registrar em ata** as decisões e **fechar as abertas** (B-15): Q-04 (contador), Q-10 (modelo de cobrança) e o endereço da vitrine (B-01). **Nem todas precisam fechar já:** o endereço da vitrine pode esperar e Q-10 pode esperar até o G0; o **critério numérico do G0** já foi definido em 01/01/2027 (a comissão de referência dos criadores foi deixada em aberto de propósito, junto com a Q-10) e a **busca no INPI** deve sair na semana 1 (Doc 04 §10.1).
 2. **Encomendar** busca INPI como marca única (B-02), **parecer ECA Digital para venda a menores** (B-03), parecer fiscal (B-10) e as minutas de contrato — licença white-label com DPA e contrato do criador (B-17).
 3. **Executar a Fase 0 (6 semanas)** com orçamento aprovado (B-13): entrevistas e pilotos com empresas e criadores (B-06, B-14), validação de disposição a pagar (B-16) e pesquisa de demanda (B-07).
 4. **Executar os *spikes*** S-01…S-12, em especial login único, *split*, suporte e verificação de idade (B-08), e **escolher os fornecedores** (B-09).

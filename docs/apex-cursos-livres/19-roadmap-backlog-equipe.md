@@ -63,7 +63,7 @@ gantt
 | B-13 | **Orçamento da Fase 0** (aprovado; Q-05) e **plano de contratação do núcleo de 6 engenheiros, condicionado ao G0** (Q-09) | Orçamento da Fase 0; plano de contratação condicional | Patrocinador | Doc 17 |
 | B-14 | **Pilotos com clientes**: 1–2 empresas e 3–5 criadores no ambiente de demonstração white-label, com compra simulada ou real | Dados para o portão G0 | Produto/Growth | Doc 17 §6 |
 | B-15 | **Registrar em ata** as decisões de 28–30/12/2026 (Q-01…Q-03, Q-05…Q-09) e **fechar as abertas**: Q-04 (parecer do contador), Q-10 (modelo de cobrança) e o endereço da vitrine (B-01) | Ata de decisões (**rascunho em `atas/ata-01-decisoes-28-30-12-2026.md`; falta revisar e assinar**) | Patrocinador | Doc 04 §10 |
-| B-16 | **Validação de disposição a pagar**: oferta de licença e de comissão a empresas (P10) e criadores (P4); carta de intenção, pré-venda ou piloto pago; **critério numérico do G0 definido em 01/01/2027** (2 empresas e 5 criadores, com pré-venda ou piloto pago, e licença de referência de R$ 1.500 por mês; comissão de referência ainda em aberto) | Evidência para H-07/H-08 e o G0 | Produto/Patrocinador | H-07, H-08, Q-10, R-13 |
+| B-16 | **Validação de disposição a pagar**: oferta de licença e de comissão a empresas (P10) e criadores (P4); carta de intenção, pré-venda ou piloto pago; **critério numérico do G0 definido em 01/01/2027** (2 empresas e 5 criadores, com pré-venda ou piloto pago, e licença de referência de R$ 1.500 por mês; comissão de referência deixada em aberto por decisão do patrocinador; fecha com a Q-10) | Evidência para H-07/H-08 e o G0 | Produto/Patrocinador | H-07, H-08, Q-10, R-13 |
 | B-17 | **Modelos de contrato**: contrato de licença white-label + DPA com o *tenant* (L-18) e **contrato do criador** (L-08) com responsabilidade por conteúdo, venda a menores e divisão de ECA Digital/LGPD; parecer sobre o enquadramento do *split* | Minutas revisadas por advogado | Jurídico/DPO | Q-02, RJ-13, RJ-14 |
 
 ### 3.1 Ordem sugerida da semana 1 e pendências que podem esperar
@@ -71,7 +71,7 @@ gantt
 Sugestão desta especificação (31/12/2026), não decisão. A classificação completa, com o motivo de cada item, está no Doc 04 §10.1.
 
 1. **Ata das decisões (B-15):** o rascunho está em `atas/ata-01-decisoes-28-30-12-2026.md` e já inclui as propostas confirmadas em 01/01/2027 (Q-07, equipe de 4 pessoas, valor de referência da Fase 0). Falta revisar e assinar.
-2. **Critério numérico do G0**, definido **antes** de iniciar B-14 e B-16. **Definido em 01/01/2027:** 2 empresas e 5 criadores, com pré-venda ou piloto pago, e licença de referência de R$ 1.500 por mês. **Falta a comissão de referência dos criadores.**
+2. **Critério numérico do G0**, definido **antes** de iniciar B-14 e B-16. **Definido em 01/01/2027:** 2 empresas e 5 criadores, com pré-venda ou piloto pago, e licença de referência de R$ 1.500 por mês. **A comissão de referência dos criadores foi deixada em aberto por decisão do patrocinador em 01/01/2027; fecha com a Q-10, até o G0.**
 3. **Busca no INPI** (B-02), antes de investir em domínios e marca.
 4. **Contador** (B-10): contratar já, com a pergunta única de Q-04; o parecer pode chegar depois, mas antes da primeira cobrança real.
 5. **Advogado** (B-03 e B-17, o mesmo escritório): o parecer só bloqueia a **primeira venda a menores**, não o desenvolvimento.
