@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-labelledby="t">
+  <title id="t">ApeX</title>
+  <rect width="32" height="32" rx="7" fill="#020202"/>
+  <svg x="6" y="5" width="20" height="22" viewBox="68 58 376 404">
+    <polyline points="110,436 240,142 370,436" fill="none" stroke="#FF6B00" stroke-width="56" stroke-linejoin="miter" stroke-miterlimit="4"/>
+    <line x1="318" y1="330" x2="399" y2="148" stroke="#FF6B00" stroke-width="30"/>
+    <line x1="180" y1="336" x2="300" y2="336" stroke="#F59E0B" stroke-width="30"/>
+    <circle cx="412" cy="122" r="16" fill="#F59E0B"/>
+  </svg>
+</svg>
