@@ -155,7 +155,7 @@ mindmap
 | H-04 | Criadores aderem a um modelo de repasse automático com contrato digital, **inclusive às cláusulas de responsabilidade por conteúdo e venda a menores** | Entrevistas + piloto com 5 criadores | ≥ 3 publicam em 60 dias |
 | H-05 | Pix Automático reduz inadimplência de assinatura vs. cartão | Piloto ApeX Pass | Churn involuntário |
 | H-06 | Há demanda de empresas por trilhas curtas com faturamento | 10 entrevistas de RH | ≥ 3 pilotos |
-| **H-07** | **Empresas pagam por uma plataforma white-label licenciada** (e a que preço) | Entrevistas (P10) + pré-venda, carta de intenção ou piloto pago | **N empresas aceitam pagar** — N a calibrar com o patrocinador no G0 |
-| **H-08** | **Criadores pagam** (licença e/ou comissão) e **aceitam o contrato** de responsabilidades | Entrevistas (P4) + piloto com 5 criadores, com cobrança real | **M criadores aceitam pagar** — M a calibrar no G0 |
+| **H-07** | **Empresas pagam por uma plataforma white-label licenciada** (e a que preço) | Entrevistas (P10) + pré-venda, carta de intenção ou piloto pago | **2 empresas aceitam pagar** (pré-venda ou piloto pago), com licença de referência de R$ 1.500 por mês — critério definido em 01/01/2027 |
+| **H-08** | **Criadores pagam** (licença e/ou comissão) e **aceitam o contrato** de responsabilidades | Entrevistas (P4) + piloto com 5 criadores, com cobrança real | **5 criadores aceitam pagar** (pré-venda ou piloto pago) — critério definido em 01/01/2027; a comissão de referência ainda está em aberto |
 
 > Os critérios numéricos serão calibrados na Fase 0 (Doc 19).

@@ -240,9 +240,9 @@ Custos fixos = equipe × custo por pessoa + ferramentas + jurídico/contábil. M
 
 ### 6.2 Portões de decisão por estágio (propostos)
 
-| Portão | Quando | Pergunta | Critério de passagem (a calibrar com o patrocinador) |
+| Portão | Quando | Pergunta | Critério de passagem (G0 definido em 01/01/2027; os demais são propostos) |
 |---|---|---|---|
-| **G0** | Fim da Fase 0 (6 semanas) | **Empresas e criadores pagam?** | **N empresas e M criadores** aceitam pagar (carta de intenção, pré-venda ou piloto pago) a um preço que cobre o custo fixo da equipe de 8 (grade do §1.1) — **N e M a calibrar com o patrocinador**, ainda sem valor; parecer B-03 e minutas B-17 em andamento; marca ApeX consultada no INPI (B-02); fornecedores a comprar escolhidos (B-09); **orçamento do núcleo aprovado só se o critério for atendido** |
+| **G0** | Fim da Fase 0 (6 semanas) | **Empresas e criadores pagam?** | **2 empresas e 5 criadores** aceitam pagar, com **pré-venda ou piloto pago** (carta de intenção não conta), tendo como referência uma **licença de R$ 1.500 por mês por empresa**; a **comissão de referência dos criadores ainda está em aberto**. **Isso mostra disposição a pagar, não que o caixa fecha:** pela grade do §1.1, a equipe de 8 só fecha com cerca de 118 *tenants* a esse valor (168 com margem de 70%); parecer B-03 e minutas B-17 em andamento; marca ApeX consultada no INPI (B-02); fornecedores a comprar escolhidos (B-09); **orçamento do núcleo aprovado só se o critério for atendido** |
 | **G1** | Fim da Fase 1 (MVP) | O fluxo vende e entrega sozinho? | **RA% ≥ 90%** (receita automatizada); reembolso e NFS-e automáticos; ativação 24 h ≥ 70%; custo de IA por aluno dentro do orçamento |
 | **G2** | Fim da Fase 2 | O crescimento é rentável por cliente? | **LTV/CAC ≥ 3** em ao menos um canal; Pass com churn dentro da meta; webinar/evergreen convertendo |
 | **G3** | Fim da Fase 3 | A operação é enxuta? | ≥ 60% dos tickets resolvidos por IA; equipe ≤ o orçado; pilotos B2B pagantes |
