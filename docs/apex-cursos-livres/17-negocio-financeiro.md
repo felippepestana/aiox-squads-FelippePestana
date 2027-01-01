@@ -31,7 +31,7 @@
 <!-- DECISIONS:START -->
 > **Tudo abaixo é ilustrativo.** Usa as premissas de custo do modelo (R$ 18 mil por pessoa, R$ 20 mil de ferramentas e R$ 12 mil de jurídico/contábil por mês), **sem cotações de fornecedores**. Os pontos de grade (receita média por *tenant*, *take rate*) **não são preços propostos**; o preço e o modelo de cobrança (licença × comissão) são a questão **Q-10**, e o regime tributário (Q-04) ainda depende de parecer do contador — os valores são **antes de impostos**.
 
-**Orçamento da Fase 0 (aprovado em princípio, Q-05; valor a fixar em B-13).** 6 semanas (~1,4 mês) com 4 pessoas: **≈ R$ 144 mil** (pessoas R$ 99 mil; ferramentas e jurídico R$ 44 mil). **Não inclui** pareceres externos (B-03, B-10, B-17), pesquisa, INPI nem fornecedores — nada disso foi cotado.
+**Orçamento da Fase 0 (aprovado em princípio, Q-05; equipe de 4 e valor de referência confirmados em 01/01/2027; valor final a fixar em B-13).** 6 semanas (~1,4 mês) com 4 pessoas: **≈ R$ 144 mil** (pessoas R$ 99 mil; ferramentas e jurídico R$ 44 mil). **Não inclui** pareceres externos (B-03, B-10, B-17), pesquisa, INPI nem fornecedores — nada disso foi cotado.
 
 **O que o G0 destrava (ainda não aprovado).** Equipe de 8 pessoas (6 engenheiros): **R$ 176 mil por mês**. Até a primeira venda (núcleo de ~32 semanas): **≈ R$ 1,3 mi**; Fase 1 completa (~40 semanas): **≈ R$ 1,6 mi**. **Cada mês de atraso custa ≈ R$ 176 mil sem receita.**
 
@@ -97,7 +97,7 @@ Taxas publicadas por **fontes de terceiros** (blogs de comparação/afiliados; *
 
 | Categoria | Como é tratada no modelo | Observação |
 |---|---|---|
-| **Equipe** (inclui construção da plataforma) | Pessoas × custo mensal carregado (R$ 18 mil, ilustrativo); **Fase 0 com 4 (proposta)**; 8→14 (genéricos) ou 5→8 (alvo) | **Custo dominante**; **só a Fase 0 está orçada** (Q-05) |
+| **Equipe** (inclui construção da plataforma) | Pessoas × custo mensal carregado (R$ 18 mil, ilustrativo); **Fase 0 com 4 (confirmada em 01/01/2027)**; 8→14 (genéricos) ou 5→8 (alvo) | **Custo dominante**; **só a Fase 0 está orçada** (Q-05) |
 | **Mídia paga** | Orçamento mensal com crescimento e teto; CPL | Pode ser desligada até provar a economia unitária |
 | **Impostos** | % da receita líquida (placeholder de 6%) | **Depende do regime e do enquadramento — definir com o contador (Q-04)** |
 | **PSP** | 4,5% + R$ 1,50 por transação (placeholder) | Referência de mercado: 4,9–9,9% + R$ 1–2,49; **cotar** |

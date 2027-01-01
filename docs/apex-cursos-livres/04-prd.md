@@ -207,7 +207,7 @@ gantt
 
 ## 10. Decisões e questões abertas
 
-> **Fonte:** decisões do patrocinador tomadas entre **28 e 30/12/2026** e comunicadas ao projeto em 30/12/2026, em resposta às perguntas abertas de 15/12/2026. **A formalização em ata (B-15) ainda deve ser anexada.** Estados: ✅ decidida · ⏳ aberta.
+> **Fonte:** decisões do patrocinador tomadas entre **28 e 30/12/2026** e comunicadas ao projeto em 30/12/2026, em resposta às perguntas abertas de 15/12/2026. **A ata (B-15) está em rascunho em `atas/ata-01-decisoes-28-30-12-2026.md`; falta revisar e assinar.** Estados: ✅ decidida · ⏳ aberta.
 
 | ID | Pergunta | Estado | Decisão ou pendência | Reflexo na especificação |
 |---|---|---|---|---|
@@ -217,7 +217,7 @@ gantt
 | Q-04 | Regime tributário e CNAE da operadora | ⏳ | **Aberta:** depende de parecer de contador. A receita passa a ser **licença de software** e, para criadores, talvez **comissão** — o enquadramento muda conforme o caso. | B-10; Doc 16 §8; Doc 17 |
 | Q-05 | Orçamento e equipe disponíveis | ✅ | **Orçamento só para a Fase 0, por ora.** As fases seguintes **não têm orçamento aprovado** até o portão G0. | Docs 17, 19 |
 | Q-06 | A ApeX se ligará à marca/ecossistema "ApeX"? | ✅ | **Mesma marca ApeX.** O Doc 15 volta ao **fundo carbono** e à **fonte de títulos** da ApeX; grafia do nome unificada ("ApeX"); **busca no INPI como marca única**. | Doc 15; `brand/`; ADR-012; B-02 |
-| Q-07 | Candidatos a RF do Doc 02 §5 e conclusão da análise do site de referência | ✅ (site ⏳) | **Entram:** link público e incorporação de curso, *feeds* de catálogo e exportação SCORM. **Audiobook e jogos por IA:** Fase 3 ou 4 (planejados como *Could* na Fase 4). **Pendente:** o **endereço da vitrine real** do Juntos na Escola. | RF-CAT-026, RF-MKT-026, RF-LMS-041, RF-MED-021, RF-AIX-043; Doc 02 §5; B-01 |
+| Q-07 | Candidatos a RF do Doc 02 §5 e conclusão da análise do site de referência | ✅ (site ⏳) | **Entram:** link público e incorporação de curso, *feeds* de catálogo e exportação SCORM. **Audiobook e jogos por IA:** Fase 3 ou 4. **Fases confirmadas em 01/01/2027:** link público e incorporação na Fase 1 (*Should*); *feeds* e SCORM na Fase 2 (*Should*); audiobook e jogos por IA na Fase 4 (*Could*). **Pendente:** o **endereço da vitrine real** do Juntos na Escola. | RF-CAT-026, RF-MKT-026, RF-LMS-041, RF-MED-021, RF-AIX-043; Doc 02 §5; B-01 |
 | Q-08 | Idiomas/moedas fora do pt-BR/BRL são requisito de curto prazo? | ✅ | **Português e real na Fase 1**, com textos, preços e moeda **separados no código** para traduzir depois. | ADR-019; RF-PLT-015, RF-CAT-025 |
 | Q-09 | Como equilibrar prazo, equipe e escopo da Fase 1? | ✅ | **Fase 0 de 6 semanas** para validar se empresas e criadores pagam; depois **núcleo com 6 engenheiros, comprando login único, checkout com divisão de pagamento e suporte**. **Nenhum fornecedor foi escolhido.** Docs 17 e 19 reestimados para esse escopo. | ADR-003, 004, 006; Docs 17, 19; B-09 |
 | Q-10 | Qual o modelo e o preço da cobrança: licença de software (empresas) × comissão (criadores)? *(nova, derivada de Q-01/Q-04)* | ⏳ | **Aberta:** validar na Fase 0 (H-07, H-08); depende do parecer fiscal (Q-04). | Docs 03 §3.2, 17 |
@@ -237,7 +237,7 @@ gantt
 | Fonte vetorial oficial do logotipo | **Sim** | Antes do lançamento | Os SVGs de `brand/assets/` reproduzem a geometria do PDF do brandbook e servem à Fase 0. |
 | Paleta de gráficos do tema claro | **Sim** | Quando houver painel no tema claro | Só o tema escuro foi definido (Doc 15 §4.5). |
 | Migration SQL (domínios por *tenant*, planos, licenças) | **Sim** | Início da Fase 1, depois do G0 | Escrever antes do G0 é trabalho em risco se os pilotos não pagarem (Doc 12 §9). |
-| **Ata das decisões (B-15)** | **Não** | Semana 1 | Só registrar o que já foi decidido, incluindo as propostas ainda não confirmadas: fase de cada item de Q-07, equipe de 4 pessoas da Fase 0 e valor ilustrativo da Fase 0. |
+| **Ata das decisões (B-15)** | **Não** | Semana 1 | **Rascunho pronto** em `atas/ata-01-decisoes-28-30-12-2026.md`; falta revisar e assinar. Já inclui as propostas confirmadas em 01/01/2027 (fase de cada item de Q-07, equipe de 4 pessoas da Fase 0 e valor de referência da Fase 0, que segue ilustrativo). Os campos N e M do G0, os responsáveis e os prazos estão em branco. |
 | **Critério numérico do G0 (N empresas e M criadores)** | **Não** | **Antes de iniciar B-14 e B-16** | Sem critério, "empresas e criadores pagam?" vira opinião, e o G0 decide a contratação dos 6 engenheiros (Doc 17 §6). |
 | **Busca no INPI como marca única (B-02)** | **Não** | Semana 1, antes de investir em domínios e marca | Barata e rápida; o risco R-10 afeta os dois produtos. |
 | **Validação dos diagramas Mermaid** | **Não, para aprovar o PR** | Antes de tirar o PR do rascunho | Rodar `node scripts/validate-mermaid.mjs` em ambiente com acesso ao npm (README §5). |

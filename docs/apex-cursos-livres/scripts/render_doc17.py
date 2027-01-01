@@ -90,7 +90,7 @@ def build_decisions(m, bl) -> str:
         f"{nf(b.cost_per_head / 1e3)} mil por pessoa, R$ {nf(b.tools_monthly / 1e3)} mil de ferramentas e R$ {nf(b.legal_monthly / 1e3)} mil de jurídico/contábil por mês), "
         "**sem cotações de fornecedores**. Os pontos de grade (receita média por *tenant*, *take rate*) **não são preços propostos**; o preço e o modelo de cobrança (licença × comissão) são a questão **Q-10**, e o regime tributário (Q-04) ainda depende de parecer do contador — os valores são **antes de impostos**.",
         "",
-        f"**Orçamento da Fase 0 (aprovado em princípio, Q-05; valor a fixar em B-13).** {m.PHASE0_WEEKS} semanas (~{nf(months0, 1)} mês) com {m.PHASE0_TEAM} pessoas: **≈ {mil(people0 + other0)}** "
+        f"**Orçamento da Fase 0 (aprovado em princípio, Q-05; equipe de {m.PHASE0_TEAM} e valor de referência confirmados em 01/01/2027; valor final a fixar em B-13).** {m.PHASE0_WEEKS} semanas (~{nf(months0, 1)} mês) com {m.PHASE0_TEAM} pessoas: **≈ {mil(people0 + other0)}** "
         f"(pessoas {mil(people0)}; ferramentas e jurídico {mil(other0)}). **Não inclui** pareceres externos (B-03, B-10, B-17), pesquisa, INPI nem fornecedores — nada disso foi cotado.",
         "",
         f"**O que o G0 destrava (ainda não aprovado).** Equipe de 8 pessoas (6 engenheiros): **{mil(fixed(8))} por mês**. Até a primeira venda (núcleo de ~{nf(bl['weeks_core'])} semanas): **≈ {mi(fixed(8) * core_months)}**; "

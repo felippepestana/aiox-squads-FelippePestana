@@ -283,7 +283,7 @@ Justificativa:
 - [x] Matriz de rastreabilidade preenchida (§5) — **falta revisão do PM**.
 - [ ] **Vitrine do tenant observada**, com ≥ 3 fluxos: (1) descoberta → cadastro, (2) catálogo → compra, (3) aula → avaliação → certificado (§8).
 - [ ] Textos legais do tenant (termos, privacidade, reembolso, claims de certificado) lidos e comparados com o Doc 16.
-- [x] Decisão do patrocinador sobre os **candidatos a RF** (§5, linhas 5, 6, 7, 9 e 18) e sobre **Q-01** — comunicada em 30/12/2026 (fase de cada RF é **proposta da equipe de especificação** para os RFs de Q-07 e deve ser confirmada na ata, B-15).
+- [x] Decisão do patrocinador sobre os **candidatos a RF** (§5, linhas 5, 6, 7, 9 e 18) e sobre **Q-01** — comunicada em 30/12/2026 (a fase de cada RF de Q-07 foi **proposta pela equipe de especificação** e **confirmada pelo patrocinador em 01/01/2027**; a ata, B-15, está em rascunho).
 - [ ] **Endereço da vitrine real do Juntos na Escola** (continua em aberto; B-01).
 
 > Evidências brutas (HTML, JS, CSS e capturas) **não** foram adicionadas ao repositório: são conteúdo de terceiros. Este documento registra data, rota e método.
